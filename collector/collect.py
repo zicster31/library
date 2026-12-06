@@ -89,6 +89,14 @@ def load_config(path: Path) -> dict:
         if m["id"] in ids:
             raise ValueError(f"id duplicado: {m['id']}")
         ids.add(m["id"])
+    pids = set()
+    for p in cfg.get("portales", []):
+        for k in ("id", "nombre", "url", "categoria"):
+            if not p.get(k):
+                raise ValueError(f"Portal sin '{k}': {p}")
+        if p["id"] in pids:
+            raise ValueError(f"id de portal duplicado: {p['id']}")
+        pids.add(p["id"])
     return cfg
 
 
@@ -427,6 +435,7 @@ def build_outputs(cfg, ofertas, statuses, today):
                     "fuentes_total": len(statuses)},
         "fuentes": statuses,
         "manuales": cfg.get("manuales", []),
+        "portales": cfg.get("portales", []),
     }
     return out_ofertas, out_estado
 

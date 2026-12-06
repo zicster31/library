@@ -220,3 +220,29 @@ def test_boe_excluye_concesiones_convenios_y_correcciones():
 def test_diputacion_permanente_es_congreso_no_senado():
     from collector.adapters import reconocida
     assert reconocida("CORTES GENERALES", "Acuerdo de la Mesa de la Diputación Permanente, becas") == "Congreso de los Diputados"
+
+
+# --- Instituciones prioritarias y caché con versión -------------------------- #
+def _src_prio(**kw):
+    s = {"id": "x", "nombre": "X", "institucion": "Inst", "ubicacion": "internacional", "tipo": "html", "url": "https://x.test/"}
+    s.update(kw)
+    return s
+
+
+def test_prioritaria_acepta_sin_ambito_y_marca_exige_titulo():
+    from datetime import date
+    from collector import collect
+    c = {"titulo": "Short Term Internship 2027 - Administration", "url": "https://x.test/1",
+         "texto": "Monthly allowance of 1,593 CHF. Deadline: 01/11/2027. You must hold a bachelor's degree. English or French."}
+    o, motivo = collect.process_candidate(c, _src_prio(prioritaria=True), date(2026, 12, 6))
+    assert o is not None, motivo
+    assert o["admite_estudiantes"] == "titulo"
+    o2, motivo2 = collect.process_candidate(c, _src_prio(), date(2026, 12, 6))
+    assert o2 is None and motivo2 in ("ambito", "exige_titulo")
+
+
+def test_cache_con_otra_version_se_descarta(tmp_path):
+    import json
+    from collector import collect
+    (tmp_path / "cache_descartadas.json").write_text(json.dumps({"_reglas": "0", "https://a.test/": "2026-12-01"}))
+    assert collect.REGLAS_VERSION != "0"

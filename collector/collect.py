@@ -137,6 +137,10 @@ def _iso(d: date | None) -> str | None:
     return d.isoformat() if d else None
 
 
+# súbelo cuando cambien las reglas de descarte: invalida la caché de descartadas
+REGLAS_VERSION = "3"
+
+
 def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str]:
     """Aplica las reglas de la usuaria. Devuelve (oferta|None, motivo_de_descarte)."""
     titulo, url, texto = c["titulo"], c["url"], c.get("texto", "")
@@ -160,6 +164,10 @@ def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str
     elif not ambitos:
         if src.get("ambito_por_defecto"):
             ambitos = list(src["ambito_por_defecto"])
+        elif src.get("prioritaria"):
+            # instituciones de primer nivel: se muestran todas sus prácticas, aunque no
+            # mencionen archivos/bibliotecas (p. ej. «Short Term Internship - Administration»)
+            ambitos = ["General (revisar si encaja)"]
         else:
             return None, "ambito"
 
@@ -169,7 +177,11 @@ def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str
 
     elig = src.get("admite_estudiantes") or student_eligibility(full)
     if elig == "no":
-        return None, "exige_titulo"
+        if not src.get("prioritaria"):
+            return None, "exige_titulo"
+        # instituciones de primer nivel: se muestra con aviso, porque quien está en último
+        # curso puede tener el título antes de la fecha de inicio y debe comprobarlo
+        elig = "titulo"
 
     pay, importe = pay_status(full)
     if src.get("remunerada") is True and pay != "no":
@@ -417,11 +429,12 @@ def main(argv=None) -> int:
     prev_estado = read_json(datos / "estado_fuentes.json", {})
 
     cache = read_json(datos / "cache_descartadas.json", {})
-    if not isinstance(cache, dict):
-        cache = {}
+    if not isinstance(cache, dict) or cache.get("_reglas") != REGLAS_VERSION:
+        cache = {}  # las reglas cambiaron: lo descartado con las reglas antiguas se reevalúa
+    cache.pop("_reglas", None)
     http = Http(delay=args.pausa)
     ofertas, statuses = run(cfg, prev_ofertas, prev_estado, http, today, set(args.solo) if args.solo else None, cache)
-    write_json(datos / "cache_descartadas.json", dict(sorted(cache.items())))
+    write_json(datos / "cache_descartadas.json", {"_reglas": REGLAS_VERSION, **dict(sorted(cache.items()))})
     out_ofertas, out_estado = build_outputs(cfg, ofertas, statuses, today)
     write_json(datos / "ofertas.json", out_ofertas)
     write_json(datos / "estado_fuentes.json", out_estado)

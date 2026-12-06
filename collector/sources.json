@@ -18,7 +18,8 @@
       "lugar": "Ginebra, Suiza",
       "tipo": "smartrecruiters",
       "empresa": "CERN",
-      "nota": "Identificador de empresa sin verificar."
+      "nota": "Identificador de empresa sin verificar.",
+      "prioritaria": true
     },
     {
       "id": "oecd_sr",
@@ -29,7 +30,8 @@
       "tipo": "smartrecruiters",
       "empresa": "OECD",
       "abierta_todo_el_ano": true,
-      "nota": "Identificador de empresa sin verificar."
+      "nota": "Identificador de empresa sin verificar.",
+      "prioritaria": true
     },
     {
       "id": "bsc",
@@ -64,7 +66,8 @@
       "url": "https://careers.ema.europa.eu/content/Traineeship/",
       "tipo_por_defecto": "traineeship",
       "nota": "Portal con JavaScript; puede no devolver enlaces.",
-      "excluir_regex": "(?i)rules|faq|guidelines|privacy"
+      "excluir_regex": "(?i)rules|faq|guidelines|privacy",
+      "prioritaria": true
     },
     {
       "id": "ecb",
@@ -76,7 +79,8 @@
       "url": "https://talent.ecb.europa.eu/careers",
       "incluir_regex": "(?i)traineeship|JobDetail",
       "remunerada": true,
-      "nota": "Portal posiblemente con JavaScript."
+      "nota": "Portal posiblemente con JavaScript.",
+      "prioritaria": true
     },
     {
       "id": "parlament",
@@ -91,7 +95,8 @@
         "Documentación"
       ],
       "remunerada": true,
-      "excluir_regex": "(?i)funcionaris|aspirants|bases generals|llista|nomenats|tribunal"
+      "excluir_regex": "(?i)funcionaris|aspirants|bases generals|llista|nomenats|tribunal",
+      "prioritaria": true
     },
     {
       "id": "feina_activa",
@@ -478,6 +483,134 @@
       "meses": [],
       "idiomas": "No indicado",
       "nota": "La dirección de convocatorias automática devolvía 404; revisa la web del centro. Poca relación con la titulación."
+    },
+    {
+      "id": "m_ce_bluebook",
+      "nombre": "Comisión Europea · Blue Book traineeships",
+      "institucion": "Comisión Europea",
+      "ubicacion": "internacional",
+      "lugar": "Bruselas / Luxemburgo",
+      "url": "https://traineeships.ec.europa.eu/",
+      "admite_estudiantes": "verificar",
+      "remunerada": "Beca mensual (importe no verificado)",
+      "meses": [
+        7,
+        8,
+        9
+      ],
+      "idiomas": "Inglés, francés o alemán + otra lengua UE",
+      "nota": "Dos sesiones al año (marzo y octubre). Suele exigir título universitario ya obtenido: comprueba si lo tendrás al presentar la solicitud. La convocatoria de la sesión de marzo de 2027 se abrió en julio de 2026. Plazos no verificados."
+    },
+    {
+      "id": "m_consejo_ue",
+      "nombre": "Consejo de la UE · prácticas remuneradas",
+      "institucion": "Consejo de la Unión Europea",
+      "ubicacion": "internacional",
+      "lugar": "Bruselas",
+      "url": "https://eu-careers.europa.eu/en/trainee/council-european-union-paid-traineeships",
+      "admite_estudiantes": "verificar",
+      "remunerada": "Beca mensual (importe no verificado)",
+      "meses": [],
+      "idiomas": "Una lengua UE + inglés o francés",
+      "nota": "Dos sesiones al año. Normalmente exige título universitario terminado; confirma los requisitos y las fechas en la convocatoria vigente."
+    },
+    {
+      "id": "m_tjue",
+      "nombre": "Tribunal de Justicia de la UE · prácticas",
+      "institucion": "Tribunal de Justicia de la Unión Europea",
+      "ubicacion": "internacional",
+      "lugar": "Luxemburgo",
+      "url": "https://curia.europa.eu/site/jcms/d2_5152/en/traineeships",
+      "admite_estudiantes": "verificar",
+      "remunerada": "Beca mensual (importe no verificado)",
+      "meses": [],
+      "idiomas": "Francés habitual; confirmar",
+      "nota": "La web anuncia la sesión de marzo-julio de 2027 con solicitudes abiertas (consulta el plazo en la web). Hay plazas en servicios como biblioteca y archivos. Requisitos de título y de idioma sin verificar."
+    },
+    {
+      "id": "m_haeu",
+      "nombre": "Archivos Históricos de la UE (EUI, Florencia) · prácticas",
+      "institucion": "Instituto Universitario Europeo · Historical Archives of the EU",
+      "ubicacion": "internacional",
+      "lugar": "Florencia, Italia",
+      "url": "https://eui.eu/About/JobOpportunities/Traineeships",
+      "admite_estudiantes": "verificar",
+      "remunerada": "No verificado",
+      "meses": [],
+      "idiomas": "Inglés",
+      "nota": "Prácticas en archivística y gestión documental. La web publica convocatorias puntuales; comprueba importe, plazo y requisitos en cada una."
+    },
+    {
+      "id": "m_bce",
+      "nombre": "BCE · traineeships (incluye Information Governance, archivos y biblioteca)",
+      "institucion": "Banco Central Europeo",
+      "ubicacion": "internacional",
+      "lugar": "Fráncfort, Alemania",
+      "url": "https://www.ecb.europa.eu/careers/what-we-offer/traineeship",
+      "admite_estudiantes": "verificar",
+      "remunerada": "≈1.170 €/mes + ayuda de alojamiento (convocatoria anterior)",
+      "meses": [],
+      "idiomas": "Inglés C1 + otra lengua UE B1",
+      "nota": "Se publican como ofertas sueltas en talent.ecb.europa.eu (también la Information Governance Division y la biblioteca). Piden grado o estar matriculado en un posgrado: comprueba si lo tendrás al presentar la solicitud."
+    },
+    {
+      "id": "m_cern_sti",
+      "nombre": "CERN · Short Term Internship",
+      "institucion": "CERN",
+      "ubicacion": "internacional",
+      "lugar": "Ginebra, Suiza",
+      "url": "https://careers.cern/?p=749",
+      "admite_estudiantes": "si",
+      "remunerada": "1.593 CHF/mes",
+      "meses": [],
+      "abierta_todo_el_ano": true,
+      "idiomas": "Inglés o francés",
+      "nota": "De 1 a 6 meses. Exige estar matriculado en un grado (técnico, grado o máster). Se publican ofertas por área (Administración, Recursos Humanos, Data Science…); el recopilador lee las ofertas del CERN y esta ficha sirve de recordatorio."
+    },
+    {
+      "id": "m_bne",
+      "nombre": "Biblioteca Nacional de España · becas de formación y especialización",
+      "institucion": "Biblioteca Nacional de España",
+      "ubicacion": "espana",
+      "lugar": "Madrid",
+      "url": "https://www.bne.es/sites/default/files/repositorio-archivos/becas_bne_2025_2026_resolucion_convocatoria.pdf",
+      "admite_estudiantes": "verificar",
+      "remunerada": "Beca (importe no verificado)",
+      "meses": [
+        9,
+        10
+      ],
+      "idiomas": "Español",
+      "nota": "Convocatoria anual; la de 2025-26 se publicó en el BOE el 9 de septiembre de 2025. El enlace es el de la convocatoria anterior: sirve para ver requisitos y modalidades. El BOE lo vigila el recopilador."
+    },
+    {
+      "id": "m_congreso",
+      "nombre": "Congreso de los Diputados · becas de formación práctica",
+      "institucion": "Congreso de los Diputados",
+      "ubicacion": "espana",
+      "lugar": "Madrid",
+      "url": "https://www.congreso.es/cem/Becas",
+      "admite_estudiantes": "verificar",
+      "remunerada": "Beca (importe no verificado)",
+      "meses": [
+        4,
+        5
+      ],
+      "idiomas": "Español",
+      "nota": "Becas anuales, entre ellas la de documentación, biblioteconomía y archivística (la última se convocó en abril de 2026). El BOE las recoge cuando se convocan."
+    },
+    {
+      "id": "m_erasmus_practicas",
+      "nombre": "Erasmus+ · prácticas para estudiantes y recién titulados",
+      "institucion": "SEPIE / tu universidad",
+      "ubicacion": "internacional",
+      "lugar": "Países participantes",
+      "url": "https://sepie.es/",
+      "admite_estudiantes": "si",
+      "remunerada": "Ayuda mensual según país (importe no verificado)",
+      "meses": [],
+      "idiomas": "Según destino",
+      "nota": "Se solicitan a través de la oficina de relaciones internacionales de tu universidad. Permite hacer prácticas en bibliotecas, archivos y otras instituciones europeas, incluso tras graduarse. Dime tu universidad y añado su convocatoria."
     }
   ]
 }

@@ -329,6 +329,7 @@
     var v = o.admite_estudiantes;
     if (v === 'si') return 'Admite estudiantes';
     if (v === 'depende') return 'Depende de tu situación';
+    if (v === 'titulo') return ['Exige título', h('small', { text: 'Comprueba si lo tendrás antes de empezar' })];
     return ['Por comprobar', h('small', { text: 'Verifica si admite no titulados' })];
   }
 
@@ -441,7 +442,7 @@
       field('Tipo', makeSelect('tipo')),
       field('Institución', makeSelect('institucion')),
       field('Idioma', makeSelect('idioma')),
-      field('Requisitos', makeSelect('estudiantes', [['', 'Todos'], ['si', 'Admite estudiantes'], ['verificar', 'Por comprobar']])),
+      field('Requisitos', makeSelect('estudiantes', [['', 'Todos'], ['si', 'Admite estudiantes'], ['verificar', 'Por comprobar'], ['titulo', 'Exige título']])),
       field('Fecha límite', makeSelect('fecha', [['', 'Cualquiera'], ['7', 'Próximos 7 días'], ['30', 'Próximos 30 días'], ['90', 'Próximos 90 días'], ['sin', 'Sin fecha límite']])),
       field('Ordenar por', makeSelect('orden', [['fecha', 'Fecha límite'], ['recientes', 'Más recientes'], ['institucion', 'Institución'], ['titulo', 'Título']])),
       h('div', { class: 'field actions' }, reset)

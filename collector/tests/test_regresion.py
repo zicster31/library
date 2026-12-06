@@ -248,3 +248,26 @@ def test_cache_con_otra_version_se_descarta(tmp_path):
     from collector import collect
     (tmp_path / "cache_descartadas.json").write_text(json.dumps({"_reglas": "0", "https://a.test/": "2026-12-01"}))
     assert collect.REGLAS_VERSION != "0"
+
+
+def test_agregador_solo_acepta_instituciones_reconocidas():
+    from datetime import date
+    from collector import collect
+    src = _src_prio(solo_reconocidas=True, tipo_por_defecto="internship")
+    ok = {"titulo": "Internship - Information Governance", "url": "https://a.test/1", "texto": "European Central Bank. Monthly allowance 1,000 euro. Students. Deadline: 01/03/2027. English."}
+    mal = {"titulo": "Internship - Information Governance", "url": "https://a.test/2", "texto": "Small lobbying consultancy in Brussels. Monthly allowance 1,000 euro. Students. Deadline: 01/03/2027. English."}
+    assert collect.process_candidate(ok, src, date(2026, 12, 6))[0] is not None
+    assert collect.process_candidate(mal, src, date(2026, 12, 6))[1] == "no_reconocida"
+
+
+def test_nuevas_palabras_clave_en_ingles():
+    from collector.textutils import detect_ambitos
+    assert detect_ambitos("Internship in Special Collections")
+    assert detect_ambitos("Traineeship - Digital Asset Management team")
+    assert detect_ambitos("Information Governance Division")
+
+
+def test_siglas_no_se_confunden_con_palabras_comunes():
+    from collector.collect import es_internacional_reconocida as r
+    assert not r("Those who apply should send esa carta to a small NGO")
+    assert r("Internship at WHO in Geneva") and r("Traineeship, European Central Bank")

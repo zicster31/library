@@ -18,6 +18,7 @@ import json
 import os
 import sys
 from collections import Counter, defaultdict
+import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
@@ -137,8 +138,28 @@ def _iso(d: date | None) -> str | None:
     return d.isoformat() if d else None
 
 
+# instituciones internacionales de primer nivel: los agregadores (EuroBrussels, Impactpool…)
+# traen ofertas de todo tipo de organizaciones y solo se aceptan las de esta lista
+INTL_NOMBRES = re.compile(
+    r"\b(european (?:commission|parliament|council|court|central bank|investment bank|data protection supervisor|"
+    r"external action service|medicines agency|patent office|space agency|southern observatory)|"
+    r"council of the european union|court of justice of the european union|eurostat|publications office of the european union|"
+    r"united nations|unesco|unhcr|unicef|cern|oecd|ocde|nato|otan|international monetary fund|world bank|"
+    r"world trade organization|world intellectual property|international labour|world health organization|"
+    r"international atomic energy|international telecommunication|food and agriculture organization|"
+    r"european molecular biology|library of congress|british library|biblioth[eè]que nationale)\b",
+    re.I,
+)
+# siglas: solo en mayúsculas, para no confundir WHO con «who» ni ESA con «esa»
+INTL_SIGLAS = re.compile(r"\b(?:UN|UNDP|UNOG|ECB|EIB|EEAS|EUIPO|ESA|ESO|EMBL|WHO|WTO|WIPO|ILO|IAEA|ITU|FAO|IMF|EMA|ECDC|EDPS)\b")
+
+
+def es_internacional_reconocida(texto: str) -> bool:
+    return bool(INTL_NOMBRES.search(texto) or INTL_SIGLAS.search(texto))
+
+
 # súbelo cuando cambien las reglas de descarte: invalida la caché de descartadas
-REGLAS_VERSION = "4"
+REGLAS_VERSION = "5"
 
 
 def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str]:
@@ -170,6 +191,9 @@ def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str
             ambitos = ["General (revisar si encaja)"]
         else:
             return None, "ambito"
+
+    if src.get("solo_reconocidas") and not es_internacional_reconocida(f"{titulo} {c.get('institucion') or ''} {texto[:1200]}"):
+        return None, "no_reconocida"
 
     idiomas, lang_drop = language_check(full)
     if lang_drop:

@@ -108,6 +108,34 @@
       "url_publica": "https://feinaactiva.gencat.cat/",
       "nota": "Endpoint documentado en datos.gob.es; estructura sin verificar.",
       "max_bytes": 40000000
+    },
+    {
+      "id": "eurobrussels",
+      "nombre": "EuroBrussels · internships",
+      "institucion": "EuroBrussels (agregador)",
+      "ubicacion": "internacional",
+      "lugar": "Bruselas / UE",
+      "tipo": "html",
+      "url": "https://www.eurobrussels.com/job_search/keyword/internship",
+      "incluir_regex": "/job_display/",
+      "tipo_por_defecto": "internship",
+      "solo_reconocidas": true,
+      "max_detalle": 40,
+      "nota": "Agregador: solo se aceptan ofertas de instituciones internacionales de primer nivel. Dirección del listado sin verificar."
+    },
+    {
+      "id": "impactpool",
+      "nombre": "Impactpool · internships",
+      "institucion": "Impactpool (agregador)",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://www.impactpool.org/search?q=internship",
+      "incluir_regex": "/jobs/\\d+",
+      "tipo_por_defecto": "internship",
+      "solo_reconocidas": true,
+      "max_detalle": 40,
+      "nota": "Agregador con JavaScript: puede no devolver enlaces. Solo instituciones de primer nivel."
     }
   ],
   "manuales": [
@@ -510,6 +538,19 @@
       "meses": [],
       "idiomas": "Según destino",
       "nota": "Se solicitan a través de la oficina de relaciones internacionales de tu universidad. Permite hacer prácticas en bibliotecas, archivos y otras instituciones europeas, incluso tras graduarse. Dime tu universidad y añado su convocatoria."
+    },
+    {
+      "id": "m_ufi",
+      "nombre": "UFI (Ministerio de Asuntos Exteriores) · tabla de internships de organismos internacionales",
+      "institucion": "Unidad de Funcionarios Internacionales (MAEC)",
+      "ubicacion": "internacional",
+      "lugar": "Varios",
+      "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/OportunidadesEnOrganizacionesInternacionales/Documents/UFI/Tabla_Internships.pdf",
+      "admite_estudiantes": "verificar",
+      "remunerada": "Varía (la tabla indica si hay remuneración)",
+      "meses": [],
+      "idiomas": "Varía",
+      "nota": "Tabla oficial de programas de prácticas de organismos internacionales, con requisitos y si son remunerados. Útil para descubrir instituciones: filtra por las remuneradas y que no exijan título."
     }
   ]
 }

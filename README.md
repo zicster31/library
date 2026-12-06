@@ -39,6 +39,10 @@ A partir de ahí se ejecuta solo cada día (~08:30 hora de Madrid, cuando el BOE
 
 > El repositorio debe ser **público** para usar Pages gratis. Las ofertas del JSON son visibles para cualquiera; tus marcas (descartadas, guardadas, aplicadas) **no**: viven solo en tu navegador.
 
+## Portales para buscar a mano
+
+Son útiles, pero no se leen automáticamente (listan sobre todo empleo, tienen alertas por correo o exigen registro): **Impactpool**, **Erala** (instituciones UE), **MultiLateralJobs**, **EURAXESS** (investigación y datos), **EURES**, **Eurodesk Opportunity Finder**, **UFI** (Ministerio de Exteriores; vacantes y alertas semanales), **IFLA LIBJOBS** (lista de correo) y el apartado de empleo de la Facultat de Biblioteconomia de la UB. Palabras clave en inglés: *librarian, cataloguing, special collections, archivist, records management, digital preservation, information/knowledge management, information governance, data governance, data steward, metadata management, research data management, data curation, open science, repository manager, digital asset management*, combinadas con *internship, traineeship, student, placement*.
+
 ## Uso diario
 
 - **Nuevas**: ofertas por revisar. **Guardadas / Aplicadas / Descartadas**: tus marcas. Pulsa otra vez el botón activo para devolver la oferta a «Nuevas». Tras cada acción aparece «Deshacer».

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T17:20:09+01:00",
+ "generado": "2026-12-06T17:26:16+01:00",
  "fecha": "2026-12-06",
  "resumen": {
   "ofertas": 2,
@@ -18,8 +18,8 @@
    "tipo": "boe",
    "nota": "Cubre las convocatorias de organismos estatales reconocidos (Cortes, CSIC, INE, Ministerio de Cultura, museos nacionales…). API de datos abiertos; sin comprobar en vivo.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:18:52+01:00",
-   "ultimo_ok": "2026-12-06T17:18:52+01:00",
+   "ultima_lectura": "2026-12-06T17:25:41+01:00",
+   "ultimo_ok": "2026-12-06T17:25:41+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -36,15 +36,14 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:18:52+01:00",
-   "ultimo_ok": "2026-12-06T17:18:52+01:00",
+   "ultima_lectura": "2026-12-06T17:25:41+01:00",
+   "ultimo_ok": "2026-12-06T17:25:41+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 64,
    "validas": 1,
    "descartadas": {
-    "tipo": 47,
-    "ambito": 16
+    "en_cache": 63
    }
   },
   {
@@ -56,15 +55,14 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:18:52+01:00",
-   "ultimo_ok": "2026-12-06T17:18:52+01:00",
+   "ultima_lectura": "2026-12-06T17:25:41+01:00",
+   "ultimo_ok": "2026-12-06T17:25:41+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 24,
    "validas": 0,
    "descartadas": {
-    "tipo": 22,
-    "idioma": 2
+    "en_cache": 24
    }
   },
   {
@@ -76,14 +74,14 @@
    "tipo": "html",
    "nota": "La web tiene protección anti-bots; puede fallar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:18:52+01:00",
-   "ultimo_ok": "2026-12-06T17:18:52+01:00",
+   "ultima_lectura": "2026-12-06T17:25:41+01:00",
+   "ultimo_ok": "2026-12-06T17:25:41+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 36,
    "validas": 0,
    "descartadas": {
-    "tipo": 36
+    "en_cache": 36
    }
   },
   {
@@ -95,15 +93,14 @@
    "tipo": "wp_json",
    "nota": "Mezcla ofertas cerradas; solo se aceptan las que tienen fecha futura.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:18:52+01:00",
-   "ultimo_ok": "2026-12-06T17:18:52+01:00",
+   "ultima_lectura": "2026-12-06T17:25:41+01:00",
+   "ultimo_ok": "2026-12-06T17:25:41+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 150,
    "validas": 0,
    "descartadas": {
-    "tipo": 149,
-    "ambito": 1
+    "en_cache": 150
    }
   },
   {
@@ -115,14 +112,14 @@
    "tipo": "html",
    "nota": "Portal con JavaScript; puede no devolver enlaces.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:18:52+01:00",
-   "ultimo_ok": "2026-12-06T17:18:52+01:00",
+   "ultima_lectura": "2026-12-06T17:25:41+01:00",
+   "ultimo_ok": "2026-12-06T17:25:41+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 24,
    "validas": 0,
    "descartadas": {
-    "ambito": 24
+    "en_cache": 24
    }
   },
   {
@@ -134,15 +131,14 @@
    "tipo": "html",
    "nota": "Portal posiblemente con JavaScript.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:18:52+01:00",
-   "ultimo_ok": "2026-12-06T17:18:52+01:00",
+   "ultima_lectura": "2026-12-06T17:25:41+01:00",
+   "ultimo_ok": "2026-12-06T17:25:41+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 11,
    "validas": 0,
    "descartadas": {
-    "tipo": 9,
-    "exige_titulo": 2
+    "en_cache": 11
    }
   },
   {
@@ -154,14 +150,14 @@
    "tipo": "html",
    "nota": "",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:18:52+01:00",
-   "ultimo_ok": "2026-12-06T17:18:52+01:00",
+   "ultima_lectura": "2026-12-06T17:25:41+01:00",
+   "ultimo_ok": "2026-12-06T17:25:41+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 2,
    "validas": 1,
    "descartadas": {
-    "idioma": 1
+    "en_cache": 1
    }
   },
   {
@@ -173,14 +169,14 @@
    "tipo": "xml",
    "nota": "Endpoint documentado en datos.gob.es; estructura sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:18:52+01:00",
-   "ultimo_ok": "2026-12-06T17:18:52+01:00",
+   "ultima_lectura": "2026-12-06T17:25:41+01:00",
+   "ultimo_ok": "2026-12-06T17:25:41+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 2,
    "validas": 0,
    "descartadas": {
-    "tipo": 2
+    "en_cache": 2
    }
   }
  ],

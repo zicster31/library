@@ -66,7 +66,7 @@ class Http:
             time.sleep(self.delay - gap)
         self._last[host] = time.time()
 
-    def get(self, url, *, headers=None, params=None, robots=True, allow_404=False):
+    def get(self, url, *, headers=None, params=None, robots=True, allow_404=False, max_bytes=None):
         if robots and not self.allowed(url):
             raise FetchError("robots.txt no permite leer esta página")
         last_exc: Exception | None = None
@@ -80,7 +80,7 @@ class Http:
                 if r.status_code == 404 and allow_404:
                     return None
                 if r.status_code == 200:
-                    if len(r.content) > MAX_BYTES:
+                    if len(r.content) > (max_bytes or MAX_BYTES):
                         raise FetchError("respuesta demasiado grande")
                     return r
                 last_exc = FetchError(f"HTTP {r.status_code}")
@@ -172,6 +172,9 @@ def fetch_html(src: dict, http: Http, known_urls: set[str]) -> list[dict]:
         n += 1
         try:
             d = http.get(c["url"])
+            ctype = str((getattr(d, "headers", None) or {}).get("content-type", "")).lower()
+            if "pdf" in ctype or c["url"].lower().split("?")[0].endswith(".pdf"):
+                continue  # un PDF no es texto legible: se queda solo con el título
             c["texto"] = clean(c["texto"] + " " + html_to_text(d.text))
         except FetchError:
             continue  # el detalle es opcional; el candidato sigue con lo que tiene
@@ -316,7 +319,7 @@ def _flatten(el: ET.Element) -> dict[str, str]:
 
 
 def fetch_xml_generic(src: dict, http: Http, known_urls: set[str]) -> list[dict]:
-    r = http.get(src["url"], robots=False)
+    r = http.get(src["url"], robots=False, max_bytes=int(src.get("max_bytes", 40_000_000)))
     try:
         root = ET.fromstring(r.content)
     except ET.ParseError as e:
@@ -359,7 +362,8 @@ BOE_TITLE = re.compile(
 BOE_TITLE_EXCLUDE = re.compile(
     r"(libros? de texto|comedor|transporte escolar|vivienda|alquiler|erasmus|predoctoral|contratos? predoctoral|"
     r"\bFPU\b|\bFPI\b|doctorado|doctoral|licitacion|oposicion|bolsa de empleo|adjudicacion|"
-    r"por la que se (?:conceden|adjudican|resuelve|aprueba la relacion|publica la (?:concesion|relacion|resolucion))|"
+    r"por (?:la|el) que se (?:conceden|adjudican|resuelve|aprueba la relacion|publica la (?:concesion|relacion|resolucion))|"
+    r"corrigen errores|publica el convenio|convenio (?:con|de colaboracion)|"
     r"se publica la (?:concesion|resolucion de adjudicacion)|becas? (?:concedidas|adjudicadas)|"
     r"relacion de (?:admitid|beneficiari)|lista de admitid|correccion de errores|modificacion de la convocatoria)",
     re.I,
@@ -367,8 +371,9 @@ BOE_TITLE_EXCLUDE = re.compile(
 
 # (regex sobre departamento+título plegado, nombre a mostrar)
 RECONOCIDAS = [
-    (r"cortes generales|senado", "Senado (Cortes Generales)"),
-    (r"congreso de los diputados", "Congreso de los Diputados"),
+    (r"congreso de los diputados|diputacion permanente", "Congreso de los Diputados"),
+    (r"\bsenado\b", "Senado"),
+    (r"cortes generales", "Cortes Generales"),
     (r"tribunal constitucional", "Tribunal Constitucional"),
     (r"consejo de estado", "Consejo de Estado"),
     (r"tribunal de cuentas", "Tribunal de Cuentas"),

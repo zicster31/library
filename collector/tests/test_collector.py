@@ -190,7 +190,7 @@ def test_parse_boe_sumario_solo_secciones_utiles():
 
 
 def test_reconocida():
-    assert reconocida("CORTES GENERALES", "becas del Senado") == "Senado (Cortes Generales)"
+    assert reconocida("CORTES GENERALES", "becas del Senado") == "Senado"
     assert reconocida("UNIVERSIDADES", "Universidad de Murcia") is None
 
 
@@ -218,7 +218,7 @@ class FakeHttp:
                 return v
         raise FetchError("HTTP 404")
 
-    def get(self, url, *, headers=None, params=None, robots=True, allow_404=False):
+    def get(self, url, *, headers=None, params=None, robots=True, allow_404=False, max_bytes=None):
         self.calls.append(url)
         try:
             v = self._find(url)
@@ -368,7 +368,7 @@ def test_boe_extrae_recorta_y_calcula_plazo():
     ofertas, st = run_one(src, http)
     assert len(ofertas) == 1
     o = ofertas[0]
-    assert o["institucion"] == "Senado (Cortes Generales)"
+    assert o["institucion"] == "Senado"
     assert o["fecha_aprox"] is True and o["fecha_limite"] > "2026-12-20"
     assert o["remunerada"] == "si" and "1.300" in o["importe"]
     assert o["admite_estudiantes"] == "si"

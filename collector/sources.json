@@ -44,17 +44,6 @@
       "nota": "La web tiene protección anti-bots; puede fallar."
     },
     {
-      "id": "crm",
-      "nombre": "Centre de Recerca Matemàtica · convocatorias",
-      "institucion": "Centre de Recerca Matemàtica",
-      "ubicacion": "cataluna",
-      "lugar": "Bellaterra",
-      "tipo": "html",
-      "url": "https://www.crm.cat/call/",
-      "incluir_regex": "/call/\\d+",
-      "requiere_fecha": true
-    },
-    {
       "id": "ibec",
       "nombre": "IBEC · ofertas (WordPress)",
       "institucion": "IBEC",
@@ -74,7 +63,8 @@
       "tipo": "html",
       "url": "https://careers.ema.europa.eu/content/Traineeship/",
       "tipo_por_defecto": "traineeship",
-      "nota": "Portal con JavaScript; puede no devolver enlaces."
+      "nota": "Portal con JavaScript; puede no devolver enlaces.",
+      "excluir_regex": "(?i)rules|faq|guidelines|privacy"
     },
     {
       "id": "ecb",
@@ -97,8 +87,11 @@
       "tipo": "html",
       "url": "https://www.parlament.cat/web/actualitat/concursos-oposicions/index.html",
       "incluir_regex": "(?i)pr[aà]ctiques|becas?|beques",
-      "ambito_por_defecto": ["Documentación"],
-      "remunerada": true
+      "ambito_por_defecto": [
+        "Documentación"
+      ],
+      "remunerada": true,
+      "excluir_regex": "(?i)funcionaris|aspirants|bases generals|llista|nomenats|tribunal"
     },
     {
       "id": "feina_activa",
@@ -108,33 +101,383 @@
       "tipo": "xml",
       "url": "https://feinaactiva.gencat.cat/api/offers/offers-xml",
       "url_publica": "https://feinaactiva.gencat.cat/",
-      "nota": "Endpoint documentado en datos.gob.es; estructura sin verificar."
+      "nota": "Endpoint documentado en datos.gob.es; estructura sin verificar.",
+      "max_bytes": 40000000
     }
   ],
   "manuales": [
-    {"id": "m_ocde", "nombre": "OCDE · programa de prácticas", "institucion": "OCDE", "ubicacion": "internacional", "lugar": "París", "url": "https://www.oecd.org/en/about/careers/internships.html", "admite_estudiantes": "si", "remunerada": "1.000 €/mes", "meses": [], "abierta_todo_el_ano": true, "idiomas": "Inglés o francés", "nota": "Exige estar matriculado a tiempo completo durante todo el periodo. 1-6 meses."},
-    {"id": "m_otan", "nombre": "OTAN · internship (Bruselas)", "institucion": "OTAN", "ubicacion": "internacional", "lugar": "Bruselas", "url": "https://www.nato.int/cps/en/natohq/71194.htm", "admite_estudiantes": "si", "remunerada": "≈1.217 €/mes", "meses": [4, 5], "idiomas": "Inglés o francés", "nota": "Una convocatoria al año (abril-mayo) para empezar en marzo o septiembre del año siguiente. Mín. 21 años; 2 años de universidad completados."},
-    {"id": "m_bei", "nombre": "Banco Europeo de Inversiones · prácticas", "institucion": "Banco Europeo de Inversiones", "ubicacion": "internacional", "lugar": "Luxemburgo", "url": "https://www.eib.org/en/about/careers/categories/traineeships/", "admite_estudiantes": "si", "remunerada": "≈2.100 €/mes", "meses": [3, 4, 9, 10], "idiomas": "Inglés o francés", "nota": "Admite último curso universitario. Dos convocatorias al año (fechas orientativas)."},
-    {"id": "m_ompi", "nombre": "OMPI/WIPO · programa de prácticas", "institucion": "OMPI (WIPO)", "ubicacion": "internacional", "lugar": "Ginebra", "url": "https://www.wipo.int/en/web/working-at-wipo/internship-program", "admite_estudiantes": "si", "remunerada": "1.645 CHF/mes (cat. I)", "meses": [], "abierta_todo_el_ano": true, "idiomas": "Inglés o francés", "nota": "Categoría I admite estudiantes de 3.º o 4.º curso. Revisión continua."},
-    {"id": "m_bm", "nombre": "Banco Mundial · internship", "institucion": "Banco Mundial", "ubicacion": "internacional", "lugar": "Washington D. C.", "url": "https://www.worldbank.org/en/about/careers/programs-and-internships/internship", "admite_estudiantes": "si", "remunerada": "Salario por hora", "meses": [1, 2, 7, 8], "idiomas": "Inglés", "nota": "Pide último año de grado o máster/doctorado en curso. Ciclo primavera-verano: enero-febrero."},
-    {"id": "m_unicef", "nombre": "UNICEF · internships", "institucion": "UNICEF", "ubicacion": "internacional", "url": "https://www.unicef.org/careers/internships?ch=1", "admite_estudiantes": "si", "remunerada": "Estipendio mensual", "meses": [], "abierta_todo_el_ano": true, "idiomas": "Inglés, francés o español", "nota": "Todo el año, de 6 a 26 semanas. Importe no verificado."},
-    {"id": "m_fao", "nombre": "FAO · internship programme", "institucion": "FAO", "ubicacion": "internacional", "lugar": "Roma", "url": "https://www.fao.org/employment/young-talent-programme/internship-programme/faqs/en", "admite_estudiantes": "si", "remunerada": "Hasta 700 USD/mes", "meses": [], "idiomas": "Inglés, francés o español", "nota": "Menor de 31 años y estudiante universitario. Convocatorias por oferta."},
-    {"id": "m_cern", "nombre": "CERN · Administrative Studentship", "institucion": "CERN", "ubicacion": "internacional", "lugar": "Ginebra", "url": "https://careers.cern/programmes/administrative-studentship/", "admite_estudiantes": "si", "remunerada": "≈3.486 CHF/mes", "meses": [], "idiomas": "Inglés o francés", "nota": "Estudiante a tiempo completo con 18 meses de estudios en el campo. El CERN tiene biblioteca, archivo y repositorio de datos. Sin plazas abiertas en la última comprobación."},
-    {"id": "m_pe", "nombre": "Parlamento Europeo · prácticas Schuman", "institucion": "Parlamento Europeo", "ubicacion": "internacional", "lugar": "Bruselas / Luxemburgo", "url": "https://www.europarl.europa.eu/at-your-service/en/work-with-us/traineeships", "admite_estudiantes": "depende", "remunerada": "≈1.536 €/mes", "meses": [5, 10], "idiomas": "Una lengua UE a fondo y otra bien", "nota": "Se puede solicitar sin el diploma, pero hay que aportar una declaración oficial al menos 3 meses antes del inicio. Plazos habituales: 1-31 octubre (inicio en marzo) y 1-31 mayo (inicio en octubre)."},
-    {"id": "m_cdr", "nombre": "Comité de las Regiones · prácticas (Cicero)", "institucion": "Comité Europeo de las Regiones", "ubicacion": "internacional", "lugar": "Bruselas", "url": "https://cor.europa.eu/en/about/work-us/traineeships", "admite_estudiantes": "si", "remunerada": "≈1.538 €/mes", "meses": [1, 2, 3, 7, 8, 9], "idiomas": "Lengua UE + inglés o francés", "nota": "Admite haber completado al menos el 3.er año. Sesión de otoño: 6 ene-31 mar; sesión de primavera: 1 jul-1 oct."},
-    {"id": "m_tce", "nombre": "Tribunal de Cuentas Europeo · prácticas", "institucion": "Tribunal de Cuentas Europeo", "ubicacion": "internacional", "lugar": "Luxemburgo", "url": "https://eu-careers.europa.eu/en/trainee/traineeships-court-auditors", "admite_estudiantes": "si", "remunerada": "≈1.600 €/mes", "meses": [], "idiomas": "No indicado", "nota": "Admite título o al menos 4 semestres cursados. Inicio el 1 de abril y el 1 de octubre; plazos no verificados."},
-    {"id": "m_cese", "nombre": "CESE · prácticas de corta duración", "institucion": "Comité Económico y Social Europeo", "ubicacion": "internacional", "lugar": "Bruselas", "url": "https://www.eesc.europa.eu/en/work-with-us/traineeships/frequently-asked-questions", "admite_estudiantes": "depende", "remunerada": "Beca de manutención", "meses": [1, 2, 3], "idiomas": "No indicado", "nota": "La modalidad corta solo admite estudiantes cuando las prácticas son obligatorias en su plan de estudios (confírmalo con tu facultad)."},
-    {"id": "m_ema", "nombre": "EMA · traineeship", "institucion": "Agencia Europea de Medicamentos", "ubicacion": "internacional", "lugar": "Ámsterdam", "url": "https://careers.ema.europa.eu/content/Traineeship/", "admite_estudiantes": "depende", "remunerada": "≈2.050 €/mes", "meses": [], "idiomas": "Inglés + otra lengua UE", "nota": "Admite estudiantes Erasmus+ o similar. Hay plazas de documentación de procesos, transparencia y datos. Inicio 1 oct o 1 mar."},
-    {"id": "m_euipo", "nombre": "EUIPO · programa PES / Young Professionals", "institucion": "EUIPO", "ubicacion": "internacional", "lugar": "Alicante", "url": "https://www.euipo.europa.eu/", "admite_estudiantes": "depende", "remunerada": "≈1.200 €/mes", "meses": [], "idiomas": "B1 en un idioma de trabajo", "nota": "El programa PES (para quienes se gradúan ese curso) solo vale si tu universidad es socia: pregúntalo en tu facultad."},
-    {"id": "m_loc", "nombre": "Biblioteca del Congreso de EE. UU. · Junior Fellows", "institucion": "Library of Congress", "ubicacion": "internacional", "lugar": "Washington D. C.", "url": "https://www.loc.gov/internships-and-fellowships/overview/junior-fellows-program/", "admite_estudiantes": "depende", "remunerada": "Remunerada (10 semanas de verano)", "meses": [], "idiomas": "Inglés", "nota": "Colecciones, archivos digitales y metadatos. Comprueba fechas y requisitos de nacionalidad/visado."},
-    {"id": "m_ine", "nombre": "INE · becas de formación", "institucion": "Instituto Nacional de Estadística", "ubicacion": "espana", "lugar": "Madrid", "url": "https://ine.es/dyngs/FYE/es/index.htm?cid=1802", "admite_estudiantes": "si", "remunerada": "958,07 €/mes", "meses": [1], "idiomas": "Español", "nota": "Admite quien pueda obtener el grado (la concesión queda condicionada a obtenerlo). Convocatoria en el BOE en enero."},
-    {"id": "m_jae", "nombre": "CSIC · JAE Intro ICU", "institucion": "CSIC", "ubicacion": "espana", "lugar": "Varios centros", "url": "https://www.convocatorias.csic.es/convoca/", "admite_estudiantes": "si", "remunerada": "Beca (importe en la convocatoria)", "meses": [2, 3, 9], "idiomas": "Español", "nota": "Matrícula en grado con al menos el 50 % de ECTS superados. Busca fichas de centros con perfil de documentación o biblioteca. Extracto en el BOE en febrero."},
-    {"id": "m_fecyt", "nombre": "FECYT · becas", "institucion": "FECYT", "ubicacion": "espana", "lugar": "Madrid", "url": "https://fecyt.es/", "admite_estudiantes": "depende", "remunerada": "≈800 €/mes", "meses": [1, 2], "idiomas": "Inglés B2", "nota": "Convocatorias puntuales en enero-febrero; vigila si salen perfiles de ciencia abierta."},
-    {"id": "m_parlament", "nombre": "Parlament de Catalunya · pràctiques universitàries", "institucion": "Parlament de Catalunya", "ubicacion": "cataluna", "lugar": "Barcelona", "url": "https://www.parlament.cat/web/actualitat/concursos-oposicions/index.html", "admite_estudiantes": "si", "remunerada": "10 €/hora", "meses": [11], "idiomas": "No indicado", "nota": "Convocatoria anual en noviembre (la de 2026 cerró el 2 de diciembre). Incluye el departamento de Gestió Documental i Recursos d'Informació."},
-    {"id": "m_ub", "nombre": "UB · beques de col·laboració (CRAI y otros)", "institucion": "Universitat de Barcelona", "ubicacion": "cataluna", "lugar": "Barcelona", "url": "https://seu.ub.edu/", "admite_estudiantes": "si", "remunerada": "260-649 €/mes", "meses": [4, 5], "idiomas": "Catalán o castellano", "nota": "Matrícula en grado con 30 ECTS superados. Solicitudes habituales en abril-mayo."},
-    {"id": "m_xam", "nombre": "Diputació de Barcelona · becas en archivos municipales (XAM)", "institucion": "Diputació de Barcelona", "ubicacion": "cataluna", "lugar": "Malgrat de Mar, Sant Just Desvern…", "url": "https://xam.diba.cat/", "admite_estudiantes": "depende", "remunerada": "Beca dotada (9 meses, 25 h/semana)", "meses": [5, 6], "idiomas": "No indicado", "nota": "Convocatoria anual (mayo-junio). Requisitos en el BOPB: compruébalos."},
-    {"id": "m_bcat", "nombre": "Biblioteca de Catalunya · beques de pràctiques", "institucion": "Biblioteca de Catalunya", "ubicacion": "cataluna", "lugar": "Barcelona", "url": "https://web.gencat.cat/es/tramits/tramits-temes/Beques-per-fer-practiques-a-la-Biblioteca-de-Catalunya", "admite_estudiantes": "depende", "remunerada": "Sin verificar", "meses": [], "idiomas": "Catalán (probable)", "nota": "Importe, requisitos y plazos sin verificar. Probablemente exige el grado terminado."},
-    {"id": "m_cobdc", "nombre": "COBDC · borsa de treball", "institucion": "Col·legi de Bibliotecaris-Documentalistes de Catalunya", "ubicacion": "cataluna", "lugar": "Barcelona", "url": "https://www.cobdc.org/", "admite_estudiantes": "depende", "remunerada": "Varía", "meses": [], "abierta_todo_el_ano": true, "idiomas": "Varía", "nota": "Bolsa de trabajo del sector. No se pudo leer automáticamente: revísala a mano."},
-    {"id": "m_feina", "nombre": "Feina Activa · ofertas de la Generalitat", "institucion": "Servei Públic d'Ocupació de Catalunya", "ubicacion": "cataluna", "lugar": "Cataluña", "url": "https://feinaactiva.gencat.cat/", "admite_estudiantes": "depende", "remunerada": "Varía", "meses": [], "abierta_todo_el_ano": true, "idiomas": "Varía", "nota": "Portal general de empleo; filtra por prácticas o becas."}
+    {
+      "id": "m_ocde",
+      "nombre": "OCDE · programa de prácticas",
+      "institucion": "OCDE",
+      "ubicacion": "internacional",
+      "lugar": "París",
+      "url": "https://www.oecd.org/en/about/careers/internships.html",
+      "admite_estudiantes": "si",
+      "remunerada": "1.000 €/mes",
+      "meses": [],
+      "abierta_todo_el_ano": true,
+      "idiomas": "Inglés o francés",
+      "nota": "Exige estar matriculado a tiempo completo durante todo el periodo. 1-6 meses."
+    },
+    {
+      "id": "m_otan",
+      "nombre": "OTAN · internship (Bruselas)",
+      "institucion": "OTAN",
+      "ubicacion": "internacional",
+      "lugar": "Bruselas",
+      "url": "https://www.nato.int/cps/en/natohq/71194.htm",
+      "admite_estudiantes": "si",
+      "remunerada": "≈1.217 €/mes",
+      "meses": [
+        4,
+        5
+      ],
+      "idiomas": "Inglés o francés",
+      "nota": "Una convocatoria al año (abril-mayo) para empezar en marzo o septiembre del año siguiente. Mín. 21 años; 2 años de universidad completados."
+    },
+    {
+      "id": "m_bei",
+      "nombre": "Banco Europeo de Inversiones · prácticas",
+      "institucion": "Banco Europeo de Inversiones",
+      "ubicacion": "internacional",
+      "lugar": "Luxemburgo",
+      "url": "https://www.eib.org/en/about/careers/categories/traineeships/",
+      "admite_estudiantes": "si",
+      "remunerada": "≈2.100 €/mes",
+      "meses": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "idiomas": "Inglés o francés",
+      "nota": "Admite último curso universitario. Dos convocatorias al año (fechas orientativas)."
+    },
+    {
+      "id": "m_ompi",
+      "nombre": "OMPI/WIPO · programa de prácticas",
+      "institucion": "OMPI (WIPO)",
+      "ubicacion": "internacional",
+      "lugar": "Ginebra",
+      "url": "https://www.wipo.int/en/web/working-at-wipo/internship-program",
+      "admite_estudiantes": "si",
+      "remunerada": "1.645 CHF/mes (cat. I)",
+      "meses": [],
+      "abierta_todo_el_ano": true,
+      "idiomas": "Inglés o francés",
+      "nota": "Categoría I admite estudiantes de 3.º o 4.º curso. Revisión continua."
+    },
+    {
+      "id": "m_bm",
+      "nombre": "Banco Mundial · internship",
+      "institucion": "Banco Mundial",
+      "ubicacion": "internacional",
+      "lugar": "Washington D. C.",
+      "url": "https://www.worldbank.org/en/about/careers/programs-and-internships/internship",
+      "admite_estudiantes": "si",
+      "remunerada": "Salario por hora",
+      "meses": [
+        1,
+        2,
+        7,
+        8
+      ],
+      "idiomas": "Inglés",
+      "nota": "Pide último año de grado o máster/doctorado en curso. Ciclo primavera-verano: enero-febrero."
+    },
+    {
+      "id": "m_unicef",
+      "nombre": "UNICEF · internships",
+      "institucion": "UNICEF",
+      "ubicacion": "internacional",
+      "url": "https://www.unicef.org/careers/internships?ch=1",
+      "admite_estudiantes": "si",
+      "remunerada": "Estipendio mensual",
+      "meses": [],
+      "abierta_todo_el_ano": true,
+      "idiomas": "Inglés, francés o español",
+      "nota": "Todo el año, de 6 a 26 semanas. Importe no verificado."
+    },
+    {
+      "id": "m_fao",
+      "nombre": "FAO · internship programme",
+      "institucion": "FAO",
+      "ubicacion": "internacional",
+      "lugar": "Roma",
+      "url": "https://www.fao.org/employment/young-talent-programme/internship-programme/faqs/en",
+      "admite_estudiantes": "si",
+      "remunerada": "Hasta 700 USD/mes",
+      "meses": [],
+      "idiomas": "Inglés, francés o español",
+      "nota": "Menor de 31 años y estudiante universitario. Convocatorias por oferta."
+    },
+    {
+      "id": "m_cern",
+      "nombre": "CERN · Administrative Studentship",
+      "institucion": "CERN",
+      "ubicacion": "internacional",
+      "lugar": "Ginebra",
+      "url": "https://careers.cern/programmes/administrative-studentship/",
+      "admite_estudiantes": "si",
+      "remunerada": "≈3.486 CHF/mes",
+      "meses": [],
+      "idiomas": "Inglés o francés",
+      "nota": "Estudiante a tiempo completo con 18 meses de estudios en el campo. El CERN tiene biblioteca, archivo y repositorio de datos. Sin plazas abiertas en la última comprobación."
+    },
+    {
+      "id": "m_pe",
+      "nombre": "Parlamento Europeo · prácticas Schuman",
+      "institucion": "Parlamento Europeo",
+      "ubicacion": "internacional",
+      "lugar": "Bruselas / Luxemburgo",
+      "url": "https://www.europarl.europa.eu/at-your-service/en/work-with-us/traineeships",
+      "admite_estudiantes": "depende",
+      "remunerada": "≈1.536 €/mes",
+      "meses": [
+        5,
+        10
+      ],
+      "idiomas": "Una lengua UE a fondo y otra bien",
+      "nota": "Se puede solicitar sin el diploma, pero hay que aportar una declaración oficial al menos 3 meses antes del inicio. Plazos habituales: 1-31 octubre (inicio en marzo) y 1-31 mayo (inicio en octubre)."
+    },
+    {
+      "id": "m_cdr",
+      "nombre": "Comité de las Regiones · prácticas (Cicero)",
+      "institucion": "Comité Europeo de las Regiones",
+      "ubicacion": "internacional",
+      "lugar": "Bruselas",
+      "url": "https://cor.europa.eu/en/about/work-us/traineeships",
+      "admite_estudiantes": "si",
+      "remunerada": "≈1.538 €/mes",
+      "meses": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9
+      ],
+      "idiomas": "Lengua UE + inglés o francés",
+      "nota": "Admite haber completado al menos el 3.er año. Sesión de otoño: 6 ene-31 mar; sesión de primavera: 1 jul-1 oct."
+    },
+    {
+      "id": "m_tce",
+      "nombre": "Tribunal de Cuentas Europeo · prácticas",
+      "institucion": "Tribunal de Cuentas Europeo",
+      "ubicacion": "internacional",
+      "lugar": "Luxemburgo",
+      "url": "https://eu-careers.europa.eu/en/trainee/traineeships-court-auditors",
+      "admite_estudiantes": "si",
+      "remunerada": "≈1.600 €/mes",
+      "meses": [],
+      "idiomas": "No indicado",
+      "nota": "Admite título o al menos 4 semestres cursados. Inicio el 1 de abril y el 1 de octubre; plazos no verificados."
+    },
+    {
+      "id": "m_cese",
+      "nombre": "CESE · prácticas de corta duración",
+      "institucion": "Comité Económico y Social Europeo",
+      "ubicacion": "internacional",
+      "lugar": "Bruselas",
+      "url": "https://www.eesc.europa.eu/en/work-with-us/traineeships/frequently-asked-questions",
+      "admite_estudiantes": "depende",
+      "remunerada": "Beca de manutención",
+      "meses": [
+        1,
+        2,
+        3
+      ],
+      "idiomas": "No indicado",
+      "nota": "La modalidad corta solo admite estudiantes cuando las prácticas son obligatorias en su plan de estudios (confírmalo con tu facultad)."
+    },
+    {
+      "id": "m_ema",
+      "nombre": "EMA · traineeship",
+      "institucion": "Agencia Europea de Medicamentos",
+      "ubicacion": "internacional",
+      "lugar": "Ámsterdam",
+      "url": "https://careers.ema.europa.eu/content/Traineeship/",
+      "admite_estudiantes": "depende",
+      "remunerada": "≈2.050 €/mes",
+      "meses": [],
+      "idiomas": "Inglés + otra lengua UE",
+      "nota": "Admite estudiantes Erasmus+ o similar. Hay plazas de documentación de procesos, transparencia y datos. Inicio 1 oct o 1 mar."
+    },
+    {
+      "id": "m_euipo",
+      "nombre": "EUIPO · programa PES / Young Professionals",
+      "institucion": "EUIPO",
+      "ubicacion": "internacional",
+      "lugar": "Alicante",
+      "url": "https://www.euipo.europa.eu/",
+      "admite_estudiantes": "depende",
+      "remunerada": "≈1.200 €/mes",
+      "meses": [],
+      "idiomas": "B1 en un idioma de trabajo",
+      "nota": "El programa PES (para quienes se gradúan ese curso) solo vale si tu universidad es socia: pregúntalo en tu facultad."
+    },
+    {
+      "id": "m_loc",
+      "nombre": "Biblioteca del Congreso de EE. UU. · Junior Fellows",
+      "institucion": "Library of Congress",
+      "ubicacion": "internacional",
+      "lugar": "Washington D. C.",
+      "url": "https://www.loc.gov/internships-and-fellowships/overview/junior-fellows-program/",
+      "admite_estudiantes": "depende",
+      "remunerada": "Remunerada (10 semanas de verano)",
+      "meses": [],
+      "idiomas": "Inglés",
+      "nota": "Colecciones, archivos digitales y metadatos. Comprueba fechas y requisitos de nacionalidad/visado."
+    },
+    {
+      "id": "m_ine",
+      "nombre": "INE · becas de formación",
+      "institucion": "Instituto Nacional de Estadística",
+      "ubicacion": "espana",
+      "lugar": "Madrid",
+      "url": "https://ine.es/dyngs/FYE/es/index.htm?cid=1802",
+      "admite_estudiantes": "si",
+      "remunerada": "958,07 €/mes",
+      "meses": [
+        1
+      ],
+      "idiomas": "Español",
+      "nota": "Admite quien pueda obtener el grado (la concesión queda condicionada a obtenerlo). Convocatoria en el BOE en enero."
+    },
+    {
+      "id": "m_jae",
+      "nombre": "CSIC · JAE Intro ICU",
+      "institucion": "CSIC",
+      "ubicacion": "espana",
+      "lugar": "Varios centros",
+      "url": "https://www.convocatorias.csic.es/convoca/",
+      "admite_estudiantes": "si",
+      "remunerada": "Beca (importe en la convocatoria)",
+      "meses": [
+        2,
+        3,
+        9
+      ],
+      "idiomas": "Español",
+      "nota": "Matrícula en grado con al menos el 50 % de ECTS superados. Busca fichas de centros con perfil de documentación o biblioteca. Extracto en el BOE en febrero."
+    },
+    {
+      "id": "m_fecyt",
+      "nombre": "FECYT · becas",
+      "institucion": "FECYT",
+      "ubicacion": "espana",
+      "lugar": "Madrid",
+      "url": "https://fecyt.es/",
+      "admite_estudiantes": "depende",
+      "remunerada": "≈800 €/mes",
+      "meses": [
+        1,
+        2
+      ],
+      "idiomas": "Inglés B2",
+      "nota": "Convocatorias puntuales en enero-febrero; vigila si salen perfiles de ciencia abierta."
+    },
+    {
+      "id": "m_parlament",
+      "nombre": "Parlament de Catalunya · pràctiques universitàries",
+      "institucion": "Parlament de Catalunya",
+      "ubicacion": "cataluna",
+      "lugar": "Barcelona",
+      "url": "https://www.parlament.cat/web/actualitat/concursos-oposicions/index.html",
+      "admite_estudiantes": "si",
+      "remunerada": "10 €/hora",
+      "meses": [
+        11
+      ],
+      "idiomas": "No indicado",
+      "nota": "Convocatoria anual en noviembre (la de 2026 cerró el 2 de diciembre). Incluye el departamento de Gestió Documental i Recursos d'Informació."
+    },
+    {
+      "id": "m_ub",
+      "nombre": "UB · beques de col·laboració (CRAI y otros)",
+      "institucion": "Universitat de Barcelona",
+      "ubicacion": "cataluna",
+      "lugar": "Barcelona",
+      "url": "https://seu.ub.edu/",
+      "admite_estudiantes": "si",
+      "remunerada": "260-649 €/mes",
+      "meses": [
+        4,
+        5
+      ],
+      "idiomas": "Catalán o castellano",
+      "nota": "Matrícula en grado con 30 ECTS superados. Solicitudes habituales en abril-mayo."
+    },
+    {
+      "id": "m_xam",
+      "nombre": "Diputació de Barcelona · becas en archivos municipales (XAM)",
+      "institucion": "Diputació de Barcelona",
+      "ubicacion": "cataluna",
+      "lugar": "Malgrat de Mar, Sant Just Desvern…",
+      "url": "https://xam.diba.cat/",
+      "admite_estudiantes": "depende",
+      "remunerada": "Beca dotada (9 meses, 25 h/semana)",
+      "meses": [
+        5,
+        6
+      ],
+      "idiomas": "No indicado",
+      "nota": "Convocatoria anual (mayo-junio). Requisitos en el BOPB: compruébalos."
+    },
+    {
+      "id": "m_bcat",
+      "nombre": "Biblioteca de Catalunya · beques de pràctiques",
+      "institucion": "Biblioteca de Catalunya",
+      "ubicacion": "cataluna",
+      "lugar": "Barcelona",
+      "url": "https://web.gencat.cat/es/tramits/tramits-temes/Beques-per-fer-practiques-a-la-Biblioteca-de-Catalunya",
+      "admite_estudiantes": "depende",
+      "remunerada": "Sin verificar",
+      "meses": [],
+      "idiomas": "Catalán (probable)",
+      "nota": "Importe, requisitos y plazos sin verificar. Probablemente exige el grado terminado."
+    },
+    {
+      "id": "m_cobdc",
+      "nombre": "COBDC · borsa de treball",
+      "institucion": "Col·legi de Bibliotecaris-Documentalistes de Catalunya",
+      "ubicacion": "cataluna",
+      "lugar": "Barcelona",
+      "url": "https://www.cobdc.org/",
+      "admite_estudiantes": "depende",
+      "remunerada": "Varía",
+      "meses": [],
+      "abierta_todo_el_ano": true,
+      "idiomas": "Varía",
+      "nota": "Bolsa de trabajo del sector. No se pudo leer automáticamente: revísala a mano."
+    },
+    {
+      "id": "m_feina",
+      "nombre": "Feina Activa · ofertas de la Generalitat",
+      "institucion": "Servei Públic d'Ocupació de Catalunya",
+      "ubicacion": "cataluna",
+      "lugar": "Cataluña",
+      "url": "https://feinaactiva.gencat.cat/",
+      "admite_estudiantes": "depende",
+      "remunerada": "Varía",
+      "meses": [],
+      "abierta_todo_el_ano": true,
+      "idiomas": "Varía",
+      "nota": "Portal general de empleo; filtra por prácticas o becas."
+    },
+    {
+      "id": "m_crm",
+      "nombre": "Centre de Recerca Matemàtica · convocatorias",
+      "institucion": "Centre de Recerca Matemàtica",
+      "ubicacion": "cataluna",
+      "lugar": "Bellaterra",
+      "url": "https://www.crm.cat/",
+      "admite_estudiantes": "verificar",
+      "remunerada": "No indicado",
+      "meses": [],
+      "idiomas": "No indicado",
+      "nota": "La dirección de convocatorias automática devolvía 404; revisa la web del centro. Poca relación con la titulación."
+    }
   ]
 }

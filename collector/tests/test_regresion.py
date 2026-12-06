@@ -271,3 +271,9 @@ def test_siglas_no_se_confunden_con_palabras_comunes():
     from collector.collect import es_internacional_reconocida as r
     assert not r("Those who apply should send esa carta to a small NGO")
     assert r("Internship at WHO in Geneva") and r("Traineeship, European Central Bank")
+
+
+def test_bibliotecas_de_renombre_cuentan_como_reconocidas():
+    from collector.collect import es_internacional_reconocida as r
+    assert r("Library Internship, Bodleian Libraries") and r("Archives intern at the Smithsonian")
+    assert not r("Internship at a regional public library")

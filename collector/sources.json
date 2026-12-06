@@ -18,7 +18,8 @@
       "lugar": "Ginebra, Suiza",
       "tipo": "smartrecruiters",
       "empresa": "CERN",
-      "nota": "Identificador de empresa sin verificar."
+      "nota": "Identificador de empresa sin verificar.",
+      "prioritaria": true
     },
     {
       "id": "oecd_sr",
@@ -29,7 +30,8 @@
       "tipo": "smartrecruiters",
       "empresa": "OECD",
       "abierta_todo_el_ano": true,
-      "nota": "Identificador de empresa sin verificar."
+      "nota": "Identificador de empresa sin verificar.",
+      "prioritaria": true
     },
     {
       "id": "bsc",
@@ -64,7 +66,8 @@
       "url": "https://careers.ema.europa.eu/content/Traineeship/",
       "tipo_por_defecto": "traineeship",
       "nota": "Portal con JavaScript; puede no devolver enlaces.",
-      "excluir_regex": "(?i)rules|faq|guidelines|privacy"
+      "excluir_regex": "(?i)rules|faq|guidelines|privacy",
+      "prioritaria": true
     },
     {
       "id": "ecb",
@@ -76,7 +79,8 @@
       "url": "https://talent.ecb.europa.eu/careers",
       "incluir_regex": "(?i)traineeship|JobDetail",
       "remunerada": true,
-      "nota": "Portal posiblemente con JavaScript."
+      "nota": "Portal posiblemente con JavaScript.",
+      "prioritaria": true
     },
     {
       "id": "parlament",
@@ -91,7 +95,8 @@
         "Documentación"
       ],
       "remunerada": true,
-      "excluir_regex": "(?i)funcionaris|aspirants|bases generals|llista|nomenats|tribunal"
+      "excluir_regex": "(?i)funcionaris|aspirants|bases generals|llista|nomenats|tribunal",
+      "prioritaria": true
     },
     {
       "id": "feina_activa",
@@ -103,6 +108,34 @@
       "url_publica": "https://feinaactiva.gencat.cat/",
       "nota": "Endpoint documentado en datos.gob.es; estructura sin verificar.",
       "max_bytes": 40000000
+    },
+    {
+      "id": "eurobrussels",
+      "nombre": "EuroBrussels · internships",
+      "institucion": "EuroBrussels (agregador)",
+      "ubicacion": "internacional",
+      "lugar": "Bruselas / UE",
+      "tipo": "html",
+      "url": "https://www.eurobrussels.com/job_search/keyword/internship",
+      "incluir_regex": "/job_display/",
+      "tipo_por_defecto": "internship",
+      "solo_reconocidas": true,
+      "max_detalle": 40,
+      "nota": "Agregador: solo se aceptan ofertas de instituciones internacionales de primer nivel. Dirección del listado sin verificar."
+    },
+    {
+      "id": "impactpool",
+      "nombre": "Impactpool · internships",
+      "institucion": "Impactpool (agregador)",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://www.impactpool.org/search?q=internship",
+      "incluir_regex": "/jobs/\\d+",
+      "tipo_por_defecto": "internship",
+      "solo_reconocidas": true,
+      "max_detalle": 40,
+      "nota": "Agregador con JavaScript: puede no devolver enlaces. Solo instituciones de primer nivel."
     }
   ],
   "manuales": [
@@ -478,6 +511,46 @@
       "meses": [],
       "idiomas": "No indicado",
       "nota": "La dirección de convocatorias automática devolvía 404; revisa la web del centro. Poca relación con la titulación."
+    },
+    {
+      "id": "m_cern_sti",
+      "nombre": "CERN · Short Term Internship",
+      "institucion": "CERN",
+      "ubicacion": "internacional",
+      "lugar": "Ginebra, Suiza",
+      "url": "https://careers.cern/?p=749",
+      "admite_estudiantes": "si",
+      "remunerada": "1.593 CHF/mes",
+      "meses": [],
+      "abierta_todo_el_ano": true,
+      "idiomas": "Inglés o francés",
+      "nota": "De 1 a 6 meses. Exige estar matriculado en un grado (técnico, grado o máster). Se publican ofertas por área (Administración, Recursos Humanos, Data Science…); el recopilador lee las ofertas del CERN y esta ficha sirve de recordatorio."
+    },
+    {
+      "id": "m_erasmus_practicas",
+      "nombre": "Erasmus+ · prácticas para estudiantes y recién titulados",
+      "institucion": "SEPIE / tu universidad",
+      "ubicacion": "internacional",
+      "lugar": "Países participantes",
+      "url": "https://sepie.es/",
+      "admite_estudiantes": "si",
+      "remunerada": "Ayuda mensual según país (importe no verificado)",
+      "meses": [],
+      "idiomas": "Según destino",
+      "nota": "Se solicitan a través de la oficina de relaciones internacionales de tu universidad. Permite hacer prácticas en bibliotecas, archivos y otras instituciones europeas, incluso tras graduarse. Dime tu universidad y añado su convocatoria."
+    },
+    {
+      "id": "m_ufi",
+      "nombre": "UFI (Ministerio de Asuntos Exteriores) · tabla de internships de organismos internacionales",
+      "institucion": "Unidad de Funcionarios Internacionales (MAEC)",
+      "ubicacion": "internacional",
+      "lugar": "Varios",
+      "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/OportunidadesEnOrganizacionesInternacionales/Documents/UFI/Tabla_Internships.pdf",
+      "admite_estudiantes": "verificar",
+      "remunerada": "Varía (la tabla indica si hay remuneración)",
+      "meses": [],
+      "idiomas": "Varía",
+      "nota": "Tabla oficial de programas de prácticas de organismos internacionales, con requisitos y si son remunerados. Útil para descubrir instituciones: filtra por las remuneradas y que no exijan título."
     }
   ]
 }

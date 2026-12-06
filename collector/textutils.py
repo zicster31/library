@@ -579,17 +579,17 @@ def detect_tipo(title: str, text: str = "") -> str | None:
 
 
 AMBITOS = {
-    "Archivos": r"archiv\w*|arxiu\w*|arxiv\w*|archives?|archivist\w*|fondos? documental\w*|records? (?:and information )?management|records? officer",
-    "Bibliotecas": r"bibliotec\w*|library|libraries|librarian\w*",
-    "Documentación": r"documentaci\w*|documentalist\w*|documentation|gestion documental|gestio documental|document management|documentary",
+    "Archivos": r"archiv\w*|arxiu\w*|arxiv\w*|archives?|archivist\w*|fondos? documental\w*|records? (?:and information )?management|records? officer|special collections?|information governance|gobernanza de la informacion",
+    "Bibliotecas": r"bibliotec\w*|library|libraries|librarian\w*|digital librar\w*|reading room",
+    "Documentación": r"documentaci\w*|documentalist\w*|documentation|gestion documental|gestio documental|document management|documentary|digital asset management|content curation",
     "Datos": (
         r"data (?:management|governance|steward\w*|curation|curator\w*|quality|manager|analyst|librarian|protection|catalog\w*|asset\w*)|"
         r"gestion de datos|gestio de dades|gobernanza|governanca|gouvernance|datos abiertos|dades obertes|open data|master data|"
         r"bases? de datos|bases? de dades|big data|data science|ciencia de datos|ciencia de dades|datos? de investigacion|dades de recerca|"
-        r"research data|proteccion de datos|protecció de dades|proteccio de dades|data protection|data engineer\w*|"
+        r"research data|proteccion de datos|protecció de dades|proteccio de dades|data protection|data engineer\w*|data repositor\w*|data stewardship|data literacy|"
         r"estadistic\w*|statistic\w*"
     ),
-    "Metadatos y catalogación": r"metadat\w*|metadata|catalogu?\w*|catalogacio\w*|taxonom\w*|ontolog\w*|thesaur\w*|linked data|semantic\w*|knowledge graph|vocabular\w*|indexaci\w*|indexing",
+    "Metadatos y catalogación": r"metadat\w*|metadata|catalogu?\w*|bibliographic\w*|bibliografi\w*|catalogacio\w*|taxonom\w*|ontolog\w*|thesaur\w*|linked data|semantic\w*|knowledge graph|vocabular\w*|indexaci\w*|indexing",
     "Preservación digital": r"digital preservation|preservacion digital|preservacio digital|digitali[sz]ation|digitalizacion|digitalitzacio|conservacion digital|digital curation|digital archiv\w*",
     "Repositorios y ciencia abierta": r"repositor\w*|open science|ciencia abierta|ciencia oberta|open access|acceso abierto|acces obert|\bFAIR\b|scholarly communication|bibliometr\w*|cientometr\w*|\bCRIS\b|research information|recolecta",
     "Información y conocimiento": r"information (?:management|science|specialist|officer|services)|gestion de la informacion|gestio de la informacio|knowledge management|gestion del conocimiento|gestio del coneixement|content management|gestion de contenidos|gestio de continguts|digital content|information professional|infodemic|vigilancia tecnologica|competitive intelligence",

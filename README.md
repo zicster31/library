@@ -12,7 +12,8 @@ Cada oferta tiene tres botones: **Descartar**, **Guardar** y **Aplicado**. La of
 |---|---|
 | Tipo | Solo prácticas, becas, traineeships, internships (no empleo, no postdoc, no «senior»). |
 | Remuneración | Se descartan las **claramente no remuneradas**. Si no se puede comprobar, se muestra con la etiqueta «Sin confirmar». |
-| Título | Se descartan las que **exigen el título ya terminado**. Si no queda claro, se muestra como «Por comprobar». |
+| Título | Se descartan **siempre** las que exigen el título ya terminado (también en las instituciones de primer nivel). Si no queda claro, se muestra como «Por comprobar». |
+| Ámbito | En las instituciones de primer nivel se muestran **todas** sus prácticas, aunque no mencionen archivos o bibliotecas (etiqueta «General»). En el resto debe haber relación con la titulación. |
 | Idioma | Solo español, catalán o inglés. Se descarta si exige otro idioma (salvo alternativas tipo «inglés o francés» o idiomas «valorables»). |
 | Ubicación | Cataluña: todo. Resto de España: solo organismos reconocidos. Internacional: solo instituciones de primer nivel. |
 | Fecha | Solo plazos no vencidos. Las convocatorias abiertas todo el año salen como «Sin fecha límite». Al pasar el plazo, la oferta desaparece de «Nuevas»; en **Guardadas** se queda marcada como *Caducada* y en **Aplicadas** se conserva siempre. |
@@ -37,6 +38,10 @@ Cada oferta tiene tres botones: **Descartar**, **Guardar** y **Aplicado**. La of
 A partir de ahí se ejecuta solo cada día (~08:30 hora de Madrid, cuando el BOE ya ha publicado) y publica la web actualizada.
 
 > El repositorio debe ser **público** para usar Pages gratis. Las ofertas del JSON son visibles para cualquiera; tus marcas (descartadas, guardadas, aplicadas) **no**: viven solo en tu navegador.
+
+## Portales para buscar a mano
+
+Son útiles, pero no se leen automáticamente (listan sobre todo empleo, tienen alertas por correo o exigen registro): **Impactpool**, **Erala** (instituciones UE), **MultiLateralJobs**, **EURAXESS** (investigación y datos), **EURES**, **Eurodesk Opportunity Finder**, **UFI** (Ministerio de Exteriores; vacantes y alertas semanales), **IFLA LIBJOBS** (lista de correo) y el apartado de empleo de la Facultat de Biblioteconomia de la UB. Palabras clave en inglés: *librarian, cataloguing, special collections, archivist, records management, digital preservation, information/knowledge management, information governance, data governance, data steward, metadata management, research data management, data curation, open science, repository manager, digital asset management*, combinadas con *internship, traineeship, student, placement*.
 
 ## Uso diario
 

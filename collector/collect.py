@@ -18,6 +18,7 @@ import json
 import os
 import sys
 from collections import Counter, defaultdict
+import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
@@ -137,6 +138,30 @@ def _iso(d: date | None) -> str | None:
     return d.isoformat() if d else None
 
 
+# instituciones internacionales de primer nivel: los agregadores (EuroBrussels, Impactpool…)
+# traen ofertas de todo tipo de organizaciones y solo se aceptan las de esta lista
+INTL_NOMBRES = re.compile(
+    r"\b(european (?:commission|parliament|council|court|central bank|investment bank|data protection supervisor|"
+    r"external action service|medicines agency|patent office|space agency|southern observatory)|"
+    r"council of the european union|court of justice of the european union|eurostat|publications office of the european union|"
+    r"united nations|unesco|unhcr|unicef|cern|oecd|ocde|nato|otan|international monetary fund|world bank|"
+    r"world trade organization|world intellectual property|international labour|world health organization|"
+    r"international atomic energy|international telecommunication|food and agriculture organization|"
+    r"european molecular biology|library of congress|british library|biblioth[eè]que nationale)\b",
+    re.I,
+)
+# siglas: solo en mayúsculas, para no confundir WHO con «who» ni ESA con «esa»
+INTL_SIGLAS = re.compile(r"\b(?:UN|UNDP|UNOG|ECB|EIB|EEAS|EUIPO|ESA|ESO|EMBL|WHO|WTO|WIPO|ILO|IAEA|ITU|FAO|IMF|EMA|ECDC|EDPS)\b")
+
+
+def es_internacional_reconocida(texto: str) -> bool:
+    return bool(INTL_NOMBRES.search(texto) or INTL_SIGLAS.search(texto))
+
+
+# súbelo cuando cambien las reglas de descarte: invalida la caché de descartadas
+REGLAS_VERSION = "5"
+
+
 def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str]:
     """Aplica las reglas de la usuaria. Devuelve (oferta|None, motivo_de_descarte)."""
     titulo, url, texto = c["titulo"], c["url"], c.get("texto", "")
@@ -160,8 +185,15 @@ def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str
     elif not ambitos:
         if src.get("ambito_por_defecto"):
             ambitos = list(src["ambito_por_defecto"])
+        elif src.get("prioritaria"):
+            # instituciones de primer nivel: se muestran todas sus prácticas, aunque no
+            # mencionen archivos/bibliotecas (p. ej. «Short Term Internship - Administration»)
+            ambitos = ["General (revisar si encaja)"]
         else:
             return None, "ambito"
+
+    if src.get("solo_reconocidas") and not es_internacional_reconocida(f"{titulo} {c.get('institucion') or ''} {texto[:1200]}"):
+        return None, "no_reconocida"
 
     idiomas, lang_drop = language_check(full)
     if lang_drop:
@@ -169,7 +201,7 @@ def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str
 
     elig = src.get("admite_estudiantes") or student_eligibility(full)
     if elig == "no":
-        return None, "exige_titulo"
+        return None, "exige_titulo"  # solo se muestran las que se pueden pedir sin el título
 
     pay, importe = pay_status(full)
     if src.get("remunerada") is True and pay != "no":
@@ -417,11 +449,12 @@ def main(argv=None) -> int:
     prev_estado = read_json(datos / "estado_fuentes.json", {})
 
     cache = read_json(datos / "cache_descartadas.json", {})
-    if not isinstance(cache, dict):
-        cache = {}
+    if not isinstance(cache, dict) or cache.get("_reglas") != REGLAS_VERSION:
+        cache = {}  # las reglas cambiaron: lo descartado con las reglas antiguas se reevalúa
+    cache.pop("_reglas", None)
     http = Http(delay=args.pausa)
     ofertas, statuses = run(cfg, prev_ofertas, prev_estado, http, today, set(args.solo) if args.solo else None, cache)
-    write_json(datos / "cache_descartadas.json", dict(sorted(cache.items())))
+    write_json(datos / "cache_descartadas.json", {"_reglas": REGLAS_VERSION, **dict(sorted(cache.items()))})
     out_ofertas, out_estado = build_outputs(cfg, ofertas, statuses, today)
     write_json(datos / "ofertas.json", out_ofertas)
     write_json(datos / "estado_fuentes.json", out_estado)

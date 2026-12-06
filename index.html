@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal de prácticas</title>
+  <meta name="robots" content="noindex">
+  <script>
+    /* Aplica el tema antes de pintar para evitar el parpadeo. */
+    (function () {
+      try {
+        var t = localStorage.getItem('portal-practicas-theme');
+        if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-root="./" data-page="home">
+  <div class="shell">
+    <div class="frame">
+      <div id="site-header">
+        <header class="site-header">
+          <a class="brand" href="#nuevas">
+            <span class="brand-title">Portal de prácticas
+              <small>Gestión de la Información y Documentación Digital</small>
+            </span>
+          </a>
+          <nav class="nav" id="nav" aria-label="Secciones"></nav>
+          <div class="controls">
+            <button class="icon-btn" id="theme-btn" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+              </svg>
+            </button>
+          </div>
+        </header>
+      </div>
+      <hr class="divider">
+      <main id="main" tabindex="-1">
+        <noscript><p class="notice">Esta página necesita JavaScript para mostrar las ofertas.</p></noscript>
+        <p class="lead" id="lead"></p>
+        <div id="view"><p class="meta-line">Cargando…</p></div>
+
+        <h2>Copia de seguridad</h2>
+        <p>Tus marcas (guardadas, aplicadas y descartadas) se guardan solo en este navegador. Descárgalas de vez en cuando por si borras los datos del navegador, o para pasarlas a otro equipo.</p>
+        <div class="backup-row">
+          <button class="btn secondary" id="export-btn" type="button">Exportar mis marcas</button>
+          <button class="btn secondary" id="import-btn" type="button">Importar marcas</button>
+          <input class="visually-hidden" id="import-file" type="file" accept="application/json,.json" tabindex="-1" aria-label="Archivo de marcas a importar">
+        </div>
+      </main>
+    </div>
+    <div id="site-footer"><footer class="site-footer" id="footer"></footer></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-06T17:11:13+01:00",
+ "generado": "2026-12-06T17:20:09+01:00",
  "fecha": "2026-12-06",
  "resumen": {
-  "ofertas": 14,
-  "fuentes_ok": 8,
-  "fuentes_error": 2,
+  "ofertas": 2,
+  "fuentes_ok": 9,
+  "fuentes_error": 0,
   "fuentes_sin_resultados": 0,
-  "fuentes_total": 10
+  "fuentes_total": 9
  },
  "fuentes": [
   {
@@ -18,12 +18,12 @@
    "tipo": "boe",
    "nota": "Cubre las convocatorias de organismos estatales reconocidos (Cortes, CSIC, INE, Ministerio de Cultura, museos nacionales…). API de datos abiertos; sin comprobar en vivo.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:10:43+01:00",
-   "ultimo_ok": "2026-12-06T17:10:43+01:00",
+   "ultima_lectura": "2026-12-06T17:18:52+01:00",
+   "ultimo_ok": "2026-12-06T17:18:52+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
-   "validas": 8,
+   "validas": 0,
    "descartadas": {},
    "ultimo_dia_leido": "2026-12-05"
   },
@@ -36,14 +36,15 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:10:43+01:00",
-   "ultimo_ok": "2026-12-06T17:10:43+01:00",
+   "ultima_lectura": "2026-12-06T17:18:52+01:00",
+   "ultimo_ok": "2026-12-06T17:18:52+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 64,
    "validas": 1,
    "descartadas": {
-    "en_cache": 63
+    "tipo": 47,
+    "ambito": 16
    }
   },
   {
@@ -55,14 +56,15 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:10:43+01:00",
-   "ultimo_ok": "2026-12-06T17:10:43+01:00",
+   "ultima_lectura": "2026-12-06T17:18:52+01:00",
+   "ultimo_ok": "2026-12-06T17:18:52+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 24,
    "validas": 0,
    "descartadas": {
-    "en_cache": 24
+    "tipo": 22,
+    "idioma": 2
    }
   },
   {
@@ -74,32 +76,15 @@
    "tipo": "html",
    "nota": "La web tiene protección anti-bots; puede fallar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:10:43+01:00",
-   "ultimo_ok": "2026-12-06T17:10:43+01:00",
+   "ultima_lectura": "2026-12-06T17:18:52+01:00",
+   "ultimo_ok": "2026-12-06T17:18:52+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 36,
    "validas": 0,
    "descartadas": {
-    "en_cache": 36
+    "tipo": 36
    }
-  },
-  {
-   "id": "crm",
-   "nombre": "Centre de Recerca Matemàtica · convocatorias",
-   "institucion": "Centre de Recerca Matemàtica",
-   "ubicacion": "cataluna",
-   "url": "https://www.crm.cat/call/",
-   "tipo": "html",
-   "nota": "",
-   "estado": "error",
-   "ultima_lectura": "2026-12-06T17:10:43+01:00",
-   "ultimo_ok": null,
-   "fallos_consecutivos": 3,
-   "error": "FetchError: HTTP 404",
-   "encontradas": 0,
-   "validas": 0,
-   "descartadas": {}
   },
   {
    "id": "ibec",
@@ -110,14 +95,15 @@
    "tipo": "wp_json",
    "nota": "Mezcla ofertas cerradas; solo se aceptan las que tienen fecha futura.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:10:43+01:00",
-   "ultimo_ok": "2026-12-06T17:10:43+01:00",
+   "ultima_lectura": "2026-12-06T17:18:52+01:00",
+   "ultimo_ok": "2026-12-06T17:18:52+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 150,
    "validas": 0,
    "descartadas": {
-    "en_cache": 150
+    "tipo": 149,
+    "ambito": 1
    }
   },
   {
@@ -129,14 +115,14 @@
    "tipo": "html",
    "nota": "Portal con JavaScript; puede no devolver enlaces.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:10:43+01:00",
-   "ultimo_ok": "2026-12-06T17:10:43+01:00",
+   "ultima_lectura": "2026-12-06T17:18:52+01:00",
+   "ultimo_ok": "2026-12-06T17:18:52+01:00",
    "fallos_consecutivos": 0,
    "error": null,
-   "encontradas": 26,
-   "validas": 1,
+   "encontradas": 24,
+   "validas": 0,
    "descartadas": {
-    "en_cache": 25
+    "ambito": 24
    }
   },
   {
@@ -148,14 +134,15 @@
    "tipo": "html",
    "nota": "Portal posiblemente con JavaScript.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:10:43+01:00",
-   "ultimo_ok": "2026-12-06T17:10:43+01:00",
+   "ultima_lectura": "2026-12-06T17:18:52+01:00",
+   "ultimo_ok": "2026-12-06T17:18:52+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 11,
    "validas": 0,
    "descartadas": {
-    "en_cache": 11
+    "tipo": 9,
+    "exige_titulo": 2
    }
   },
   {
@@ -167,14 +154,14 @@
    "tipo": "html",
    "nota": "",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:10:43+01:00",
-   "ultimo_ok": "2026-12-06T17:10:43+01:00",
+   "ultima_lectura": "2026-12-06T17:18:52+01:00",
+   "ultimo_ok": "2026-12-06T17:18:52+01:00",
    "fallos_consecutivos": 0,
    "error": null,
-   "encontradas": 5,
-   "validas": 4,
+   "encontradas": 2,
+   "validas": 1,
    "descartadas": {
-    "en_cache": 1
+    "idioma": 1
    }
   },
   {
@@ -185,14 +172,16 @@
    "url": "https://feinaactiva.gencat.cat/api/offers/offers-xml",
    "tipo": "xml",
    "nota": "Endpoint documentado en datos.gob.es; estructura sin verificar.",
-   "estado": "error",
-   "ultima_lectura": "2026-12-06T17:10:43+01:00",
-   "ultimo_ok": null,
-   "fallos_consecutivos": 3,
-   "error": "FetchError: respuesta demasiado grande",
-   "encontradas": 0,
+   "estado": "ok",
+   "ultima_lectura": "2026-12-06T17:18:52+01:00",
+   "ultimo_ok": "2026-12-06T17:18:52+01:00",
+   "fallos_consecutivos": 0,
+   "error": null,
+   "encontradas": 2,
    "validas": 0,
-   "descartadas": {}
+   "descartadas": {
+    "tipo": 2
+   }
   }
  ],
  "manuales": [
@@ -555,6 +544,19 @@
    "abierta_todo_el_ano": true,
    "idiomas": "Varía",
    "nota": "Portal general de empleo; filtra por prácticas o becas."
+  },
+  {
+   "id": "m_crm",
+   "nombre": "Centre de Recerca Matemàtica · convocatorias",
+   "institucion": "Centre de Recerca Matemàtica",
+   "ubicacion": "cataluna",
+   "lugar": "Bellaterra",
+   "url": "https://www.crm.cat/",
+   "admite_estudiantes": "verificar",
+   "remunerada": "No indicado",
+   "meses": [],
+   "idiomas": "No indicado",
+   "nota": "La dirección de convocatorias automática devolvía 404; revisa la web del centro. Poca relación con la titulación."
   }
  ]
 }

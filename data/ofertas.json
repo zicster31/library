@@ -1,6 +1,57 @@
 {
-  "generado": "2026-12-06T13:38:13+01:00",
-  "fecha": "2026-12-06",
-  "total": 14,
-  "ofertas": []
+ "generado": "2026-12-06T17:20:09+01:00",
+ "fecha": "2026-12-06",
+ "total": 2,
+ "ofertas": [
+  {
+   "id": "d9821915a1f8",
+   "titulo": "Short Term Internship 2027 - Data Science, AI & Analytics",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159629244",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Datos"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "969bad69acd8",
+   "titulo": "Resolució 128/2026 de la Secretaria General, de convocatòria de processos selectius per a la realització de pràctiques universitàries remunerades al Parlament de Catalunya",
+   "url": "https://www.parlament.cat/document/concursos-oposicions/455304920.pdf",
+   "institucion": "Parlament de Catalunya",
+   "lugar": "Barcelona",
+   "ubicacion": "cataluna",
+   "tipo": "practicas",
+   "ambitos": [
+    "Documentación"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "parlament",
+   "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T23:17:10+01:00",
+ "generado": "2026-12-06T23:19:29+01:00",
  "fecha": "2026-12-06",
  "resumen": {
   "ofertas": 47,
@@ -18,8 +18,8 @@
    "tipo": "boe",
    "nota": "Cubre las convocatorias de organismos estatales reconocidos (Cortes, CSIC, INE, Ministerio de Cultura, museos nacionales…). API de datos abiertos; sin comprobar en vivo.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -36,14 +36,14 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 64,
    "validas": 17,
    "descartadas": {
-    "tipo": 47
+    "en_cache": 47
    }
   },
   {
@@ -55,15 +55,14 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 24,
    "validas": 0,
    "descartadas": {
-    "tipo": 22,
-    "idioma": 2
+    "en_cache": 24
    }
   },
   {
@@ -75,14 +74,14 @@
    "tipo": "html",
    "nota": "La web tiene protección anti-bots; puede fallar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 36,
    "validas": 0,
    "descartadas": {
-    "tipo": 36
+    "en_cache": 36
    }
   },
   {
@@ -94,15 +93,14 @@
    "tipo": "wp_json",
    "nota": "Mezcla ofertas cerradas; solo se aceptan las que tienen fecha futura.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 150,
    "validas": 0,
    "descartadas": {
-    "tipo": 149,
-    "ambito": 1
+    "en_cache": 150
    }
   },
   {
@@ -114,8 +112,8 @@
    "tipo": "html",
    "nota": "Portal con JavaScript; puede no devolver enlaces.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 24,
@@ -131,15 +129,14 @@
    "tipo": "html",
    "nota": "Portal posiblemente con JavaScript.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 11,
    "validas": 0,
    "descartadas": {
-    "tipo": 9,
-    "exige_titulo": 2
+    "en_cache": 11
    }
   },
   {
@@ -151,14 +148,14 @@
    "tipo": "html",
    "nota": "",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 2,
    "validas": 1,
    "descartadas": {
-    "idioma": 1
+    "en_cache": 1
    }
   },
   {
@@ -170,14 +167,14 @@
    "tipo": "xml",
    "nota": "Endpoint documentado en datos.gob.es; estructura sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 2,
    "validas": 0,
    "descartadas": {
-    "tipo": 2
+    "en_cache": 2
    }
   },
   {
@@ -189,16 +186,14 @@
    "tipo": "html",
    "nota": "Agregador: solo se aceptan ofertas de instituciones internacionales de primer nivel. Dirección del listado sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 42,
    "validas": 3,
    "descartadas": {
-    "ambito": 27,
-    "no_reconocida": 11,
-    "exige_titulo": 1
+    "en_cache": 39
    }
   },
   {
@@ -210,16 +205,14 @@
    "tipo": "html",
    "nota": "Agregador con JavaScript: puede no devolver enlaces. Solo instituciones de primer nivel.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 40,
    "validas": 2,
    "descartadas": {
-    "idioma": 2,
-    "ambito": 31,
-    "no_reconocida": 5
+    "en_cache": 38
    }
   },
   {
@@ -231,14 +224,14 @@
    "tipo": "html",
    "nota": "Solo se leen enlaces que mencionan «beca». Dirección sin verificar; si no devuelve nada, revisa la web.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
    "validas": 0,
    "descartadas": {
-    "exige_titulo": 1
+    "en_cache": 1
    }
   },
   {
@@ -250,14 +243,14 @@
    "tipo": "html",
    "nota": "Solo se leen enlaces que mencionan «beca». Dirección sin verificar; si no devuelve nada, revisa la web.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
    "validas": 0,
    "descartadas": {
-    "tipo": 1
+    "en_cache": 1
    }
   },
   {
@@ -269,9 +262,9 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "error",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
    "ultimo_ok": null,
-   "fallos_consecutivos": 1,
+   "fallos_consecutivos": 2,
    "error": "FetchError: HTTP 403",
    "encontradas": 0,
    "validas": 0,
@@ -286,15 +279,14 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 77,
    "validas": 1,
    "descartadas": {
-    "tipo": 73,
-    "no_reconocida": 3
+    "en_cache": 76
    }
   },
   {
@@ -306,9 +298,9 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "sin_resultados",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
    "ultimo_ok": null,
-   "fallos_consecutivos": 1,
+   "fallos_consecutivos": 2,
    "error": "La fuente respondió pero no devolvió ninguna oferta utilizable (¿ha cambiado la web?). Se mantienen las ofertas anteriores.",
    "encontradas": 0,
    "validas": 0,
@@ -323,9 +315,9 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "error",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
    "ultimo_ok": null,
-   "fallos_consecutivos": 1,
+   "fallos_consecutivos": 2,
    "error": "FetchError: HTTP 404",
    "encontradas": 0,
    "validas": 0,
@@ -340,9 +332,9 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "error",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
    "ultimo_ok": null,
-   "fallos_consecutivos": 1,
+   "fallos_consecutivos": 2,
    "error": "FetchError: HTTP 403",
    "encontradas": 0,
    "validas": 0,
@@ -357,15 +349,14 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
-   "ultimo_ok": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
+   "ultimo_ok": "2026-12-06T23:18:27+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 51,
    "validas": 0,
    "descartadas": {
-    "tipo": 49,
-    "ambito": 2
+    "en_cache": 51
    }
   },
   {
@@ -377,9 +368,9 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "error",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
    "ultimo_ok": null,
-   "fallos_consecutivos": 1,
+   "fallos_consecutivos": 2,
    "error": "FetchError: HTTP 404",
    "encontradas": 0,
    "validas": 0,
@@ -394,9 +385,9 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "error",
-   "ultima_lectura": "2026-12-06T23:14:36+01:00",
+   "ultima_lectura": "2026-12-06T23:18:27+01:00",
    "ultimo_ok": null,
-   "fallos_consecutivos": 1,
+   "fallos_consecutivos": 2,
    "error": "FetchError: SSLError: HTTPSConnectionPool(host='ufi.maec.es', port=443): Max retries exceeded with url: /vacantes/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
    "encontradas": 0,
    "validas": 0,

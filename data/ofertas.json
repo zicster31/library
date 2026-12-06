@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-06T23:04:55+01:00",
+ "generado": "2026-12-06T23:17:10+01:00",
  "fecha": "2026-12-06",
- "total": 44,
+ "total": 47,
  "ofertas": [
   {
    "id": "8c389ef9c5b3",
@@ -25,6 +25,32 @@
    ],
    "admite_estudiantes": "verificar",
    "descripcion": "Back to search results Previous job Next job Saved Save this Job Search Previous Next Saved Save Internships in the Intellectual Property, Government Procurement and Competition Division WTO - World Trade Organisation Geneva, Switzerland The intern will work collaboratively with colleagues throughout the Division,…",
+   "fuente": "eurobrussels",
+   "fuente_nombre": "EuroBrussels · internships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "56414375d26b",
+   "titulo": "Traineeship at the EU Permanent Mission to the World Trade Organization",
+   "url": "https://www.eurobrussels.com/job_display/300009/Traineeship_at_the_EU_Permanent_Mission_to_the_World_Trade_Organization_EEAS_European_External_Action_Service_Geneva_Switzerland",
+   "institucion": "EuroBrussels (agregador)",
+   "lugar": "Bruselas / UE",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "Datos"
+   ],
+   "fecha_limite": "2026-12-15",
+   "fecha_estado": "fecha",
+   "fecha_aprox": true,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "si",
+   "descripcion": "Back to search results Previous job Next job Saved Save this Job Search Previous Next Saved Save Traineeship at the EU Permanent Mission to the World Trade Organization EEAS - European External Action Service Geneva, Switzerland Main tasks: Research and analysis relating to the legal, economic and political aspects of…",
    "fuente": "eurobrussels",
    "fuente_nombre": "EuroBrussels · internships",
    "primera_vez": "2026-12-06",
@@ -81,6 +107,34 @@
    "descripcion": "Engineering & Technology Internship ESO - European Southern Observatory Munich Both national and international Internship level Speaks English Advanced degree (Masters level) or higher Application deadline: December 31, 2026 (25 days) Apply Summary by Impactpool ESO's engineering internships offer hands-on experience…",
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "e2f50efec254",
+   "titulo": "Job/Residency/Internship Listings",
+   "url": "https://www.arl.org/jobs/job-listings/",
+   "institucion": "ARL",
+   "lugar": "Internacional",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Archivos",
+    "Bibliotecas",
+    "Datos",
+    "Metadatos y catalogación",
+    "Patrimonio y museos"
+   ],
+   "fecha_limite": "2027-01-04",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Below are current job, residency, and internship opportunities submitted by academic and research libraries and related institutions. Newest job postings are at the top of the list. Sort the announcements by library, institution, state/province, application deadline, or date submitted by clicking the corresponding…",
+   "fuente": "arl_jobs",
+   "fuente_nombre": "ARL · job, residency and internship listings",
    "primera_vez": "2026-12-06",
    "ultima_vez": "2026-12-06"
   },
@@ -619,6 +673,30 @@
    "descripcion": "",
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "372c18766dee",
+   "titulo": "Digital & Consumer Policy and Big Tech Trainee",
+   "url": "https://www.eurobrussels.com/job_display/299438/Digital_Consumer_Policy_and_Big_Tech_Trainee_The_Greens_EFA_Group_in_the_European_Parliament_Brussels_Belgium",
+   "institucion": "EuroBrussels (agregador)",
+   "lugar": "Bruselas / UE",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "Datos"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": "€ 1890",
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Back to search results Previous job Next job Saved Save this Job Search Previous Next Saved Save Digital & Consumer Policy and Big Tech Trainee The Greens/EFA Group in the European Parliament Brussels, Belgium € 1890 per month About the traineeship This traineeship offers an opportunity to gain hands-on experience in…",
+   "fuente": "eurobrussels",
+   "fuente_nombre": "EuroBrussels · internships",
    "primera_vez": "2026-12-06",
    "ultima_vez": "2026-12-06"
   },

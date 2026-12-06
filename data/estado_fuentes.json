@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-06T12:37:04+01:00",
+ "generado": "2026-12-06T13:38:13+01:00",
  "fecha": "2026-12-06",
  "resumen": {
-  "ofertas": 10,
-  "fuentes_ok": 7,
-  "fuentes_error": 3,
+  "ofertas": 14,
+  "fuentes_ok": 8,
+  "fuentes_error": 2,
   "fuentes_sin_resultados": 0,
   "fuentes_total": 10
  },
@@ -18,21 +18,13 @@
    "tipo": "boe",
    "nota": "Cubre las convocatorias de organismos estatales reconocidos (Cortes, CSIC, INE, Ministerio de Cultura, museos nacionales…). API de datos abiertos; sin comprobar en vivo.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T12:32:01+01:00",
-   "ultimo_ok": "2026-12-06T12:32:01+01:00",
+   "ultima_lectura": "2026-12-06T13:37:17+01:00",
+   "ultimo_ok": "2026-12-06T13:37:17+01:00",
    "fallos_consecutivos": 0,
    "error": null,
-   "encontradas": 88,
+   "encontradas": 0,
    "validas": 8,
-   "descartadas": {
-    "exige_titulo": 2,
-    "idioma": 2,
-    "no_reconocida": 60,
-    "no_remunerada": 7,
-    "ambito": 6,
-    "tipo": 2,
-    "caducada": 1
-   },
+   "descartadas": {},
    "ultimo_dia_leido": "2026-12-05"
   },
   {
@@ -44,15 +36,14 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T12:32:01+01:00",
-   "ultimo_ok": "2026-12-06T12:32:01+01:00",
+   "ultima_lectura": "2026-12-06T13:37:17+01:00",
+   "ultimo_ok": "2026-12-06T13:37:17+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 64,
    "validas": 1,
    "descartadas": {
-    "tipo": 47,
-    "ambito": 16
+    "en_cache": 63
    }
   },
   {
@@ -64,15 +55,15 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T12:32:01+01:00",
-   "ultimo_ok": "2026-12-06T12:32:01+01:00",
+   "ultima_lectura": "2026-12-06T13:37:17+01:00",
+   "ultimo_ok": "2026-12-06T13:37:17+01:00",
    "fallos_consecutivos": 0,
    "error": null,
-   "encontradas": 23,
+   "encontradas": 24,
    "validas": 0,
    "descartadas": {
-    "tipo": 21,
-    "idioma": 2
+    "tipo": 1,
+    "en_cache": 23
    }
   },
   {
@@ -84,14 +75,14 @@
    "tipo": "html",
    "nota": "La web tiene protección anti-bots; puede fallar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T12:32:01+01:00",
-   "ultimo_ok": "2026-12-06T12:32:01+01:00",
+   "ultima_lectura": "2026-12-06T13:37:17+01:00",
+   "ultimo_ok": "2026-12-06T13:37:17+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 36,
    "validas": 0,
    "descartadas": {
-    "tipo": 36
+    "en_cache": 36
    }
   },
   {
@@ -103,9 +94,9 @@
    "tipo": "html",
    "nota": "",
    "estado": "error",
-   "ultima_lectura": "2026-12-06T12:32:01+01:00",
+   "ultima_lectura": "2026-12-06T13:37:17+01:00",
    "ultimo_ok": null,
-   "fallos_consecutivos": 1,
+   "fallos_consecutivos": 2,
    "error": "FetchError: HTTP 404",
    "encontradas": 0,
    "validas": 0,
@@ -120,15 +111,14 @@
    "tipo": "wp_json",
    "nota": "Mezcla ofertas cerradas; solo se aceptan las que tienen fecha futura.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T12:32:01+01:00",
-   "ultimo_ok": "2026-12-06T12:32:01+01:00",
+   "ultima_lectura": "2026-12-06T13:37:17+01:00",
+   "ultimo_ok": "2026-12-06T13:37:17+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 150,
    "validas": 0,
    "descartadas": {
-    "tipo": 149,
-    "ambito": 1
+    "en_cache": 150
    }
   },
   {
@@ -140,14 +130,14 @@
    "tipo": "html",
    "nota": "Portal con JavaScript; puede no devolver enlaces.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T12:32:01+01:00",
-   "ultimo_ok": "2026-12-06T12:32:01+01:00",
+   "ultima_lectura": "2026-12-06T13:37:17+01:00",
+   "ultimo_ok": "2026-12-06T13:37:17+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 26,
    "validas": 1,
    "descartadas": {
-    "ambito": 25
+    "en_cache": 25
    }
   },
   {
@@ -159,15 +149,14 @@
    "tipo": "html",
    "nota": "Portal posiblemente con JavaScript.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T12:32:01+01:00",
-   "ultimo_ok": "2026-12-06T12:32:01+01:00",
+   "ultima_lectura": "2026-12-06T13:37:17+01:00",
+   "ultimo_ok": "2026-12-06T13:37:17+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 11,
    "validas": 0,
    "descartadas": {
-    "tipo": 9,
-    "exige_titulo": 2
+    "en_cache": 11
    }
   },
   {
@@ -178,14 +167,16 @@
    "url": "https://www.parlament.cat/web/actualitat/concursos-oposicions/index.html",
    "tipo": "html",
    "nota": "",
-   "estado": "error",
-   "ultima_lectura": "2026-12-06T12:32:01+01:00",
-   "ultimo_ok": null,
-   "fallos_consecutivos": 1,
-   "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='www.parlament.cat', port=443): Max retries exceeded with url: /web/actualitat/concursos-oposicions/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.parlament.cat', port=443) at 0x766d2c37ec90>, 'Connection to www.parlament.cat",
-   "encontradas": 0,
-   "validas": 0,
-   "descartadas": {}
+   "estado": "ok",
+   "ultima_lectura": "2026-12-06T13:37:17+01:00",
+   "ultimo_ok": "2026-12-06T13:37:17+01:00",
+   "fallos_consecutivos": 0,
+   "error": null,
+   "encontradas": 5,
+   "validas": 4,
+   "descartadas": {
+    "idioma": 1
+   }
   },
   {
    "id": "feina_activa",
@@ -196,9 +187,9 @@
    "tipo": "xml",
    "nota": "Endpoint documentado en datos.gob.es; estructura sin verificar.",
    "estado": "error",
-   "ultima_lectura": "2026-12-06T12:32:01+01:00",
+   "ultima_lectura": "2026-12-06T13:37:17+01:00",
    "ultimo_ok": null,
-   "fallos_consecutivos": 1,
+   "fallos_consecutivos": 2,
    "error": "FetchError: respuesta demasiado grande",
    "encontradas": 0,
    "validas": 0,

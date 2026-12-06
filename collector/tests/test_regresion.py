@@ -199,3 +199,24 @@ def test_ventana_de_solicitudes_otan_y_parlamento_europeo():
     assert extract_deadline("Applications open from 1 April 2027 to 31 May 2027.", HOY) == date(2027, 5, 31)
     assert extract_deadline("Applications from 1 to 31 October 2027", HOY) == date(2027, 10, 31)
     assert extract_deadline("Solicitudes del 29/5/2027 al 17/6/2027", HOY) == date(2027, 6, 17)
+
+
+# --- Regresiones de la primera ejecución real (falsos positivos) ------------ #
+def test_boe_excluye_concesiones_convenios_y_correcciones():
+    from collector.adapters import BOE_TITLE, BOE_TITLE_EXCLUDE
+    from collector.textutils import fold
+    malos = [
+        "Acuerdo de la Mesa del Congreso de los Diputados, por el que se conceden becas para la formación práctica en documentación.",
+        "Resolución por la que se publica el Convenio con la Universidad Pompeu Fabra, para la realización de prácticas externas.",
+        "Resolución por la que se corrigen errores en el Acuerdo de la Mesa por la que se convocan becas de formación práctica.",
+    ]
+    for t in malos:
+        f = fold(t)
+        assert BOE_TITLE.search(f) and BOE_TITLE_EXCLUDE.search(f), t
+    bueno = fold("Acuerdo de la Mesa de la Diputación Permanente, por la que se convocan becas de formación práctica sobre comunicación institucional.")
+    assert BOE_TITLE.search(bueno) and not BOE_TITLE_EXCLUDE.search(bueno)
+
+
+def test_diputacion_permanente_es_congreso_no_senado():
+    from collector.adapters import reconocida
+    assert reconocida("CORTES GENERALES", "Acuerdo de la Mesa de la Diputación Permanente, becas") == "Congreso de los Diputados"

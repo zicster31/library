@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-06T17:26:16+01:00",
+ "generado": "2026-12-06T23:04:55+01:00",
  "fecha": "2026-12-06",
  "resumen": {
-  "ofertas": 2,
-  "fuentes_ok": 9,
+  "ofertas": 44,
+  "fuentes_ok": 11,
   "fuentes_error": 0,
   "fuentes_sin_resultados": 0,
-  "fuentes_total": 9
+  "fuentes_total": 11
  },
  "fuentes": [
   {
@@ -18,8 +18,8 @@
    "tipo": "boe",
    "nota": "Cubre las convocatorias de organismos estatales reconocidos (Cortes, CSIC, INE, Ministerio de Cultura, museos nacionales…). API de datos abiertos; sin comprobar en vivo.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:25:41+01:00",
-   "ultimo_ok": "2026-12-06T17:25:41+01:00",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -36,14 +36,14 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:25:41+01:00",
-   "ultimo_ok": "2026-12-06T17:25:41+01:00",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 64,
-   "validas": 1,
+   "validas": 17,
    "descartadas": {
-    "en_cache": 63
+    "tipo": 47
    }
   },
   {
@@ -55,14 +55,15 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:25:41+01:00",
-   "ultimo_ok": "2026-12-06T17:25:41+01:00",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 24,
    "validas": 0,
    "descartadas": {
-    "en_cache": 24
+    "tipo": 22,
+    "idioma": 2
    }
   },
   {
@@ -74,14 +75,14 @@
    "tipo": "html",
    "nota": "La web tiene protección anti-bots; puede fallar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:25:41+01:00",
-   "ultimo_ok": "2026-12-06T17:25:41+01:00",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 36,
    "validas": 0,
    "descartadas": {
-    "en_cache": 36
+    "tipo": 36
    }
   },
   {
@@ -93,14 +94,15 @@
    "tipo": "wp_json",
    "nota": "Mezcla ofertas cerradas; solo se aceptan las que tienen fecha futura.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:25:41+01:00",
-   "ultimo_ok": "2026-12-06T17:25:41+01:00",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 150,
    "validas": 0,
    "descartadas": {
-    "en_cache": 150
+    "tipo": 149,
+    "ambito": 1
    }
   },
   {
@@ -112,15 +114,13 @@
    "tipo": "html",
    "nota": "Portal con JavaScript; puede no devolver enlaces.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:25:41+01:00",
-   "ultimo_ok": "2026-12-06T17:25:41+01:00",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 24,
-   "validas": 0,
-   "descartadas": {
-    "en_cache": 24
-   }
+   "validas": 24,
+   "descartadas": {}
   },
   {
    "id": "ecb",
@@ -131,14 +131,15 @@
    "tipo": "html",
    "nota": "Portal posiblemente con JavaScript.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:25:41+01:00",
-   "ultimo_ok": "2026-12-06T17:25:41+01:00",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 11,
    "validas": 0,
    "descartadas": {
-    "en_cache": 11
+    "tipo": 9,
+    "exige_titulo": 2
    }
   },
   {
@@ -150,14 +151,14 @@
    "tipo": "html",
    "nota": "",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:25:41+01:00",
-   "ultimo_ok": "2026-12-06T17:25:41+01:00",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 2,
    "validas": 1,
    "descartadas": {
-    "en_cache": 1
+    "idioma": 1
    }
   },
   {
@@ -169,14 +170,55 @@
    "tipo": "xml",
    "nota": "Endpoint documentado en datos.gob.es; estructura sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-06T17:25:41+01:00",
-   "ultimo_ok": "2026-12-06T17:25:41+01:00",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 2,
    "validas": 0,
    "descartadas": {
-    "en_cache": 2
+    "tipo": 2
+   }
+  },
+  {
+   "id": "eurobrussels",
+   "nombre": "EuroBrussels · internships",
+   "institucion": "EuroBrussels (agregador)",
+   "ubicacion": "internacional",
+   "url": "https://www.eurobrussels.com/job_search/keyword/internship",
+   "tipo": "html",
+   "nota": "Agregador: solo se aceptan ofertas de instituciones internacionales de primer nivel. Dirección del listado sin verificar.",
+   "estado": "ok",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
+   "fallos_consecutivos": 0,
+   "error": null,
+   "encontradas": 42,
+   "validas": 1,
+   "descartadas": {
+    "ambito": 30,
+    "no_reconocida": 11
+   }
+  },
+  {
+   "id": "impactpool",
+   "nombre": "Impactpool · internships",
+   "institucion": "Impactpool (agregador)",
+   "ubicacion": "internacional",
+   "url": "https://www.impactpool.org/search?q=internship",
+   "tipo": "html",
+   "nota": "Agregador con JavaScript: puede no devolver enlaces. Solo instituciones de primer nivel.",
+   "estado": "ok",
+   "ultima_lectura": "2026-12-06T23:02:39+01:00",
+   "ultimo_ok": "2026-12-06T23:02:39+01:00",
+   "fallos_consecutivos": 0,
+   "error": null,
+   "encontradas": 40,
+   "validas": 2,
+   "descartadas": {
+    "idioma": 2,
+    "ambito": 31,
+    "no_reconocida": 5
    }
   }
  ],
@@ -553,6 +595,46 @@
    "meses": [],
    "idiomas": "No indicado",
    "nota": "La dirección de convocatorias automática devolvía 404; revisa la web del centro. Poca relación con la titulación."
+  },
+  {
+   "id": "m_cern_sti",
+   "nombre": "CERN · Short Term Internship",
+   "institucion": "CERN",
+   "ubicacion": "internacional",
+   "lugar": "Ginebra, Suiza",
+   "url": "https://careers.cern/?p=749",
+   "admite_estudiantes": "si",
+   "remunerada": "1.593 CHF/mes",
+   "meses": [],
+   "abierta_todo_el_ano": true,
+   "idiomas": "Inglés o francés",
+   "nota": "De 1 a 6 meses. Exige estar matriculado en un grado (técnico, grado o máster). Se publican ofertas por área (Administración, Recursos Humanos, Data Science…); el recopilador lee las ofertas del CERN y esta ficha sirve de recordatorio."
+  },
+  {
+   "id": "m_erasmus_practicas",
+   "nombre": "Erasmus+ · prácticas para estudiantes y recién titulados",
+   "institucion": "SEPIE / tu universidad",
+   "ubicacion": "internacional",
+   "lugar": "Países participantes",
+   "url": "https://sepie.es/",
+   "admite_estudiantes": "si",
+   "remunerada": "Ayuda mensual según país (importe no verificado)",
+   "meses": [],
+   "idiomas": "Según destino",
+   "nota": "Se solicitan a través de la oficina de relaciones internacionales de tu universidad. Permite hacer prácticas en bibliotecas, archivos y otras instituciones europeas, incluso tras graduarse. Dime tu universidad y añado su convocatoria."
+  },
+  {
+   "id": "m_ufi",
+   "nombre": "UFI (Ministerio de Asuntos Exteriores) · tabla de internships de organismos internacionales",
+   "institucion": "Unidad de Funcionarios Internacionales (MAEC)",
+   "ubicacion": "internacional",
+   "lugar": "Varios",
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/OportunidadesEnOrganizacionesInternacionales/Documents/UFI/Tabla_Internships.pdf",
+   "admite_estudiantes": "verificar",
+   "remunerada": "Varía (la tabla indica si hay remuneración)",
+   "meses": [],
+   "idiomas": "Varía",
+   "nota": "Tabla oficial de programas de prácticas de organismos internacionales, con requisitos y si son remunerados. Útil para descubrir instituciones: filtra por las remuneradas y que no exijan título."
   }
  ]
 }

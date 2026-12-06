@@ -1,8 +1,219 @@
 {
- "generado": "2026-12-06T17:26:16+01:00",
+ "generado": "2026-12-06T23:04:55+01:00",
  "fecha": "2026-12-06",
- "total": 2,
+ "total": 44,
  "ofertas": [
+  {
+   "id": "8c389ef9c5b3",
+   "titulo": "Internships in the Intellectual Property, Government Procurement and Competition Division",
+   "url": "https://www.eurobrussels.com/job_display/300004/Internships_in_the_Intellectual_Property_Government_Procurement_and_Competition_Division_WTO_World_Trade_Organisation_Geneva_Switzerland",
+   "institucion": "EuroBrussels (agregador)",
+   "lugar": "Bruselas / UE",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Datos"
+   ],
+   "fecha_limite": "2026-12-13",
+   "fecha_estado": "fecha",
+   "fecha_aprox": true,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [
+    "en",
+    "es"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Back to search results Previous job Next job Saved Save this Job Search Previous Next Saved Save Internships in the Intellectual Property, Government Procurement and Competition Division WTO - World Trade Organisation Geneva, Switzerland The intern will work collaboratively with colleagues throughout the Division,…",
+   "fuente": "eurobrussels",
+   "fuente_nombre": "EuroBrussels · internships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "dc8629a589c6",
+   "titulo": "New job: Internship on Reintegration for Migrant Workers Project ILO - International Labour Organization Dhaka Internship - Internship",
+   "url": "https://www.impactpool.org/jobs/1251760",
+   "institucion": "Impactpool (agregador)",
+   "lugar": "Internacional",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Documentación",
+    "Información y conocimiento"
+   ],
+   "fecha_limite": "2026-12-16",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Internship on Reintegration for Migrant Workers Project ILO - International Labour Organization Dhaka Both national and international Internship level Speaks Bengali, English PhD or higher Application deadline: December 16, 2026 (10 days) Apply Summary by Impactpool The ILO is offering an internship for the…",
+   "fuente": "impactpool",
+   "fuente_nombre": "Impactpool · internships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "35a8ccead7c3",
+   "titulo": "Engineering & Technology Internship ESO - European Southern Observatory Munich Internship - Internship",
+   "url": "https://www.impactpool.org/jobs/1247381",
+   "institucion": "Impactpool (agregador)",
+   "lugar": "Internacional",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Preservación digital",
+    "Información y conocimiento"
+   ],
+   "fecha_limite": "2026-12-31",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Engineering & Technology Internship ESO - European Southern Observatory Munich Both national and international Internship level Speaks English Advanced degree (Masters level) or higher Application deadline: December 31, 2026 (25 days) Apply Summary by Impactpool ESO's engineering internships offer hands-on experience…",
+   "fuente": "impactpool",
+   "fuente_nombre": "Impactpool · internships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "0c32df3805e3",
+   "titulo": "Short Term Internship 2027 - Administration",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159634601",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "54c03fbe4772",
+   "titulo": "Short Term Internship 2027 - Applied Physics",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159422712",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "0fdf980d13ee",
+   "titulo": "Short Term Internship 2027 - Chemical, Materials & Process Engineering",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159627309",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "1378cc989f20",
+   "titulo": "Short Term Internship 2027 - Civil Engineering",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159628329",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "501c2da619d1",
+   "titulo": "Short Term Internship 2027 - Communication & Stakeholder Engagement",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159636610",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
   {
    "id": "d9821915a1f8",
    "titulo": "Short Term Internship 2027 - Data Science, AI & Analytics",
@@ -30,6 +241,604 @@
    "ultima_vez": "2026-12-06"
   },
   {
+   "id": "7856a367f782",
+   "titulo": "Short Term Internship 2027 - Electrical Engineering",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159628364",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "8d0af3bc0ab7",
+   "titulo": "Short Term Internship 2027 - Electronics Engineering",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159632039",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "e3dd450be5a8",
+   "titulo": "Short Term Internship 2027 - Experimental Physics",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159619519",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "11a63db1fd13",
+   "titulo": "Short Term Internship 2027 - Facilities & Infrastructure Management",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159636901",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "55fd1ab8ea35",
+   "titulo": "Short Term Internship 2027 - Finance, Control & Audit",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159636711",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "7daeba1eaaac",
+   "titulo": "Short Term Internship 2027 - Health, Safety, Environment & Sustainability",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159633159",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "d1a267989de4",
+   "titulo": "Short Term Internship 2027 - Human Resources",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159638100",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "5d91c4952e24",
+   "titulo": "Short Term Internship 2027 - Information Technologies",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159634239",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "26a4686bad50",
+   "titulo": "Short Term Internship 2027 - LEGAL",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000161308760",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "5c67eefb6e07",
+   "titulo": "Short Term Internship 2027 - Logistics & Transport",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159640320",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "99d74be4eadd",
+   "titulo": "Short Term Internship 2027 - Mechanical Engineering",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000159635099",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": "2027-11-01",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll take your first steps into the world of work at CERN — a place where learning and discovery go hand in hand. You’ll join a team of experts and contribute to real projects that connect science, technology and innovation. Every day will bring opportunities to learn new skills, explore your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "164be6c286b8",
+   "titulo": "Collaborating Expert",
+   "url": "https://careers.ema.europa.eu/content/Collaborating-Expert/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "4754e2accfe6",
+   "titulo": "Common European Framework for Languages.",
+   "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "e0ba0e70731f",
+   "titulo": "Contact us",
+   "url": "https://www.ema.europa.eu/en/about-us/contact/send-question-european-medicines-agency ",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "1e4c9c676c52",
+   "titulo": "Corporate support jobs",
+   "url": "https://careers.ema.europa.eu/go/Corporate-support-jobs/4015001/",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "2104715f5624",
+   "titulo": "Diversity and Inclusion",
+   "url": "https://careers.ema.europa.eu/content/Diversity-and-Inclusion/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "ed376163bdf4",
+   "titulo": "EMA Careers user guide",
+   "url": "https://www.ema.europa.eu/en/documents/recruitment/careers-ema-user-guide_en.pdf",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "7564b3cdfd5f",
+   "titulo": "EMA's guidance on how to prepare for assessments",
+   "url": "https://emastage.valhalla12.stage.jobs2web.com/content/Application-process-for-Temporary-Agents-and-Contract-Agents/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "7e9ec523ddb7",
+   "titulo": "First days with us",
+   "url": "https://careers.ema.europa.eu/content/Joining-EMA/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "e345424057e7",
+   "titulo": "How to apply",
+   "url": "https://careers.ema.europa.eu/content/Application-process-for-Temporary-Agents-and-Contract-Agents/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "91713f5ecfa1",
+   "titulo": "How to find us",
+   "url": "https://www.ema.europa.eu/en/about-us/contact/how-find-us",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "4e09abfea4e7",
+   "titulo": "Interims",
+   "url": "https://careers.ema.europa.eu/content/Interims/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "d53063249992",
+   "titulo": "Moving to the Netherlands",
+   "url": "https://careers.ema.europa.eu/content/Moving-to-the-Netherlands/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "2c2377b8779f",
+   "titulo": "Opens in a new tab.",
+   "url": "https://www.linkedin.com/company/european-medicines-agency/",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
    "id": "969bad69acd8",
    "titulo": "Resolució 128/2026 de la Secretaria General, de convocatòria de processos selectius per a la realització de pràctiques universitàries remunerades al Parlament de Catalunya",
    "url": "https://www.parlament.cat/document/concursos-oposicions/455304920.pdf",
@@ -50,6 +859,248 @@
    "descripcion": "",
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "830328a578fc",
+   "titulo": "Scientific jobs",
+   "url": "https://careers.ema.europa.eu/go/Scientific-jobs/4014801/",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "2ede0e1b7647",
+   "titulo": "Seconded National Experts",
+   "url": "https://careers.ema.europa.eu/content/Seconded-National-Experts/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "97df65a5c69e",
+   "titulo": "Skip to main content",
+   "url": "https://careers.ema.europa.eu/content/Traineeship/",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "af0ef9e7c9f7",
+   "titulo": "Stay connected",
+   "url": "https://careers.ema.europa.eu/talentcommunity/subscribe/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "dc4927f92b71",
+   "titulo": "Trainees",
+   "url": "https://careers.ema.europa.eu/content/Traineeship/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": "€2,049.77",
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "hip Skip to main content Home Working for EMA Why work with us? What do we offer? Diversity and Inclusion Vacancies How to apply Scientific jobs IT jobs Corporate support jobs View all jobs Upcoming vacancies Other opportunities Seconded National Experts Interims Trainees Collaborating Expert Starting at EMA Your…",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "fc9b8ebf7a3c",
+   "titulo": "Upcoming vacancies",
+   "url": "https://careers.ema.europa.eu/content/upcomingselections/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "09124108a611",
+   "titulo": "View all jobs",
+   "url": "https://careers.ema.europa.eu/search/",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "00a4f7cc6cc9",
+   "titulo": "What do we offer?",
+   "url": "https://careers.ema.europa.eu/content/Contracts-and-Salary/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "105d952acfce",
+   "titulo": "Why work with us?",
+   "url": "https://careers.ema.europa.eu/content/Life-at-EMA/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06"
+  },
+  {
+   "id": "fe8f083a0a12",
+   "titulo": "Your journey to join us",
+   "url": "https://careers.ema.europa.eu/content/Onboarding-Road-Map/?locale=en_GB",
+   "institucion": "Agencia Europea de Medicamentos (EMA)",
+   "lugar": "Ámsterdam, Países Bajos",
+   "ubicacion": "internacional",
+   "tipo": "traineeship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "",
+   "fuente": "ema",
+   "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
    "ultima_vez": "2026-12-06"
   }

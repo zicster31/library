@@ -136,6 +136,140 @@
       "solo_reconocidas": true,
       "max_detalle": 40,
       "nota": "Agregador con JavaScript: puede no devolver enlaces. Solo instituciones de primer nivel."
+    },
+    {
+      "id": "bibliojobs",
+      "nombre": "Bibliojobs · becas",
+      "institucion": "Bibliojobs",
+      "ubicacion": "espana",
+      "lugar": "España",
+      "tipo": "html",
+      "url": "http://bibliojobs.net/",
+      "incluir_regex": "(?i)beca",
+      "ambito_por_defecto": [
+        "Documentación"
+      ],
+      "max_detalle": 40,
+      "nota": "Solo se leen enlaces que mencionan «beca». Dirección sin verificar; si no devuelve nada, revisa la web."
+    },
+    {
+      "id": "docuweb",
+      "nombre": "Docuweb · becas",
+      "institucion": "Docuweb",
+      "ubicacion": "espana",
+      "lugar": "España",
+      "tipo": "html",
+      "url": "http://www.docuweb.es",
+      "incluir_regex": "(?i)beca",
+      "ambito_por_defecto": [
+        "Documentación"
+      ],
+      "max_detalle": 40,
+      "nota": "Solo se leen enlaces que mencionan «beca». Dirección sin verificar; si no devuelve nada, revisa la web."
+    },
+    {
+      "id": "ala_joblist",
+      "nombre": "ALA JobLIST · internships",
+      "institucion": "ALA JobLIST",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://joblist.ala.org/",
+      "solo_reconocidas": true,
+      "max_detalle": 30,
+      "detalle_todos": false,
+      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
+    },
+    {
+      "id": "arl_jobs",
+      "nombre": "ARL · job, residency and internship listings",
+      "institucion": "ARL",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://www.arl.org/jobs/job-listings/",
+      "solo_reconocidas": true,
+      "max_detalle": 30,
+      "detalle_todos": false,
+      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
+    },
+    {
+      "id": "saa_jobs",
+      "nombre": "SAA · Online Career Center",
+      "institucion": "SAA",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "http://careers.archivists.org/jobs",
+      "solo_reconocidas": true,
+      "max_detalle": 30,
+      "detalle_todos": false,
+      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
+    },
+    {
+      "id": "sils_unc",
+      "nombre": "UNC SILS · jobs and internships",
+      "institucion": "UNC SILS",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://sils.unc.edu/careers/jobs-internships",
+      "solo_reconocidas": true,
+      "max_detalle": 30,
+      "detalle_todos": false,
+      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
+    },
+    {
+      "id": "sla_jobs",
+      "nombre": "SLA · Career Center",
+      "institucion": "SLA",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://careers.sla.org/jobs/",
+      "solo_reconocidas": true,
+      "max_detalle": 30,
+      "detalle_todos": false,
+      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
+    },
+    {
+      "id": "cilip_jobs",
+      "nombre": "CILIP · Information Professional Jobs",
+      "institucion": "CILIP",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://informationprofessionaljobs.com/",
+      "solo_reconocidas": true,
+      "max_detalle": 30,
+      "detalle_todos": false,
+      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
+    },
+    {
+      "id": "epso",
+      "nombre": "EPSO · job opportunities UE",
+      "institucion": "EPSO",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://epso.europa.eu/job-opportunities_en",
+      "solo_reconocidas": true,
+      "max_detalle": 30,
+      "detalle_todos": false,
+      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
+    },
+    {
+      "id": "ufi_vacantes",
+      "nombre": "UFI · vacantes en organismos internacionales",
+      "institucion": "UFI",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://ufi.maec.es/vacantes/",
+      "solo_reconocidas": true,
+      "max_detalle": 30,
+      "detalle_todos": false,
+      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
     }
   ],
   "manuales": [

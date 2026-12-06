@@ -150,16 +150,25 @@ INTL_NOMBRES = re.compile(
     r"european molecular biology|library of congress|british library|biblioth[eè]que nationale)\b",
     re.I,
 )
+# bibliotecas, archivos y centros de renombre (para las listas de empleo de ALA, ARL, SAA…)
+INTL_BIBLIOTECAS = re.compile(
+    r"\b(national library|national archives|library of congress|british library|bodleian|smithsonian|getty|"
+    r"new york public library|harvard|yale|princeton|stanford|columbia university|massachusetts institute|"
+    r"university of oxford|oxford university|university of cambridge|cambridge university|biblioth[eè]que nationale|"
+    r"archives nationales|biblioteca nacional|european university institute|vatican|internet archive|wikimedia|europeana|"
+    r"national gallery|british museum|louvre|metropolitan museum|rijksmuseum|library and archives canada)\b",
+    re.I,
+)
 # siglas: solo en mayúsculas, para no confundir WHO con «who» ni ESA con «esa»
 INTL_SIGLAS = re.compile(r"\b(?:UN|UNDP|UNOG|ECB|EIB|EEAS|EUIPO|ESA|ESO|EMBL|WHO|WTO|WIPO|ILO|IAEA|ITU|FAO|IMF|EMA|ECDC|EDPS)\b")
 
 
 def es_internacional_reconocida(texto: str) -> bool:
-    return bool(INTL_NOMBRES.search(texto) or INTL_SIGLAS.search(texto))
+    return bool(INTL_NOMBRES.search(texto) or INTL_BIBLIOTECAS.search(texto) or INTL_SIGLAS.search(texto))
 
 
 # súbelo cuando cambien las reglas de descarte: invalida la caché de descartadas
-REGLAS_VERSION = "5"
+REGLAS_VERSION = "6"
 
 
 def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str]:

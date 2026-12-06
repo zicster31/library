@@ -138,7 +138,7 @@ def _iso(d: date | None) -> str | None:
 
 
 # súbelo cuando cambien las reglas de descarte: invalida la caché de descartadas
-REGLAS_VERSION = "3"
+REGLAS_VERSION = "4"
 
 
 def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str]:
@@ -177,11 +177,7 @@ def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str
 
     elig = src.get("admite_estudiantes") or student_eligibility(full)
     if elig == "no":
-        if not src.get("prioritaria"):
-            return None, "exige_titulo"
-        # instituciones de primer nivel: se muestra con aviso, porque quien está en último
-        # curso puede tener el título antes de la fecha de inicio y debe comprobarlo
-        elig = "titulo"
+        return None, "exige_titulo"  # solo se muestran las que se pueden pedir sin el título
 
     pay, importe = pay_status(full)
     if src.get("remunerada") is True and pay != "no":

@@ -12,7 +12,7 @@ Cada oferta tiene tres botones: **Descartar**, **Guardar** y **Aplicado**. La of
 |---|---|
 | Tipo | Solo prácticas, becas, traineeships, internships (no empleo, no postdoc, no «senior»). |
 | Remuneración | Se descartan las **claramente no remuneradas**. Si no se puede comprobar, se muestra con la etiqueta «Sin confirmar». |
-| Título | Se descartan las que **exigen el título ya terminado**, salvo en las instituciones de primer nivel (BCE, CERN, OCDE, EMA, Parlament): ahí se muestran con la etiqueta «Exige título», porque en último curso puede que lo tengas antes de empezar. Si no queda claro, «Por comprobar». |
+| Título | Se descartan **siempre** las que exigen el título ya terminado (también en las instituciones de primer nivel). Si no queda claro, se muestra como «Por comprobar». |
 | Ámbito | En las instituciones de primer nivel se muestran **todas** sus prácticas, aunque no mencionen archivos o bibliotecas (etiqueta «General»). En el resto debe haber relación con la titulación. |
 | Idioma | Solo español, catalán o inglés. Se descarta si exige otro idioma (salvo alternativas tipo «inglés o francés» o idiomas «valorables»). |
 | Ubicación | Cataluña: todo. Resto de España: solo organismos reconocidos. Internacional: solo instituciones de primer nivel. |

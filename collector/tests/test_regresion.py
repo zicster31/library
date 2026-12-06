@@ -229,14 +229,16 @@ def _src_prio(**kw):
     return s
 
 
-def test_prioritaria_acepta_sin_ambito_y_marca_exige_titulo():
+def test_prioritaria_acepta_sin_ambito_pero_nunca_si_exige_titulo():
     from datetime import date
     from collector import collect
     c = {"titulo": "Short Term Internship 2027 - Administration", "url": "https://x.test/1",
          "texto": "Monthly allowance of 1,593 CHF. Deadline: 01/11/2027. You must hold a bachelor's degree. English or French."}
     o, motivo = collect.process_candidate(c, _src_prio(prioritaria=True), date(2026, 12, 6))
+    assert o is None and motivo == "exige_titulo"
+    c["texto"] = "Monthly allowance of 1,593 CHF. Deadline: 01/11/2027. You are pursuing a degree. English or French."
+    o, motivo = collect.process_candidate(c, _src_prio(prioritaria=True), date(2026, 12, 6))
     assert o is not None, motivo
-    assert o["admite_estudiantes"] == "titulo"
     o2, motivo2 = collect.process_candidate(c, _src_prio(), date(2026, 12, 6))
     assert o2 is None and motivo2 in ("ambito", "exige_titulo")
 

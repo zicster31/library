@@ -1,0 +1,201 @@
+# -*- coding: utf-8 -*-
+"""Casos reproducidos por la revisión independiente (cada uno falló antes de corregirse)."""
+import sys
+from datetime import date
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+import adapters  # noqa: E402
+import collect  # noqa: E402
+from textutils import (  # noqa: E402
+    add_months,
+    detect_tipo,
+    extract_deadline,
+    extract_deadline_ex,
+    is_rolling,
+    language_check,
+    mentions_catalonia,
+    pay_status,
+    plazo_from_publication,
+    student_eligibility,
+)
+from test_collector import FakeHttp, SRC_HTML, html_http, run_one, BOE_XML  # noqa: E402
+
+HOY = date(2026, 12, 5)
+
+
+# C1 -------------------------------------------------------------------------
+@pytest.mark.parametrize("titulo,pasa", [
+    ("Resolución por la que se aprueban las bases y se convoca la concesión de becas de formación en archivos", True),
+    ("Resolución por la que se conceden becas de formación en archivos", False),
+    ("Resolución por la que se publica la concesión de las becas de formación", False),
+    ("Corrección de errores de la convocatoria de becas", False),
+])
+def test_boe_titulo_convocatoria(titulo, pasa):
+    from textutils import fold
+    ft = fold(titulo)
+    ok = bool(adapters.BOE_TITLE.search(ft)) and not adapters.BOE_TITLE_EXCLUDE.search(ft)
+    assert ok is pasa
+
+
+# C3 / C4 --------------------------------------------------------------------
+def test_boe_ignora_hasta_el_de_duracion():
+    t = "La beca se disfrutará hasta el 31 de diciembre de 2027. El plazo de presentación será de 10 días hábiles."
+    fl, aprox = plazo_from_publication(t, date(2026, 12, 3))
+    assert aprox is True and fl < date(2026, 12, 25)
+
+
+def test_generico_ignora_duracion_tras_plazo_de_solicitud():
+    t = "Plazo de solicitud hasta el 1 de noviembre de 2026. Duración hasta el 30 de junio de 2027."
+    assert extract_deadline(t, HOY) == date(2026, 11, 1)
+
+
+def test_plazo_de_disfrute_no_es_plazo_de_solicitud():
+    t = "El plazo de disfrute de la beca será de 12 meses. El plazo de presentación será de 10 días hábiles."
+    fl, aprox = plazo_from_publication(t, date(2026, 12, 3))
+    assert aprox and fl.year == 2026
+
+
+def test_plazo_resolver_no_es_plazo_de_solicitud():
+    t = "El plazo máximo para resolver será de un mes. El plazo de presentación de solicitudes: veinte días naturales."
+    fl, _ = plazo_from_publication(t, date(2026, 12, 3))
+    assert fl == date(2026, 12, 23)
+
+
+def test_numerales_en_palabras_ampliados():
+    fl, _ = plazo_from_publication("El plazo de presentación de solicitudes será de dos meses.", date(2026, 10, 1))
+    assert fl == date(2026, 12, 1)
+
+
+def test_plazo_en_dias_no_devuelve_la_fecha_de_publicacion_citada():
+    t = "El plazo de presentación será de 20 días naturales desde su publicación el 3 de diciembre de 2026."
+    fl, _ = plazo_from_publication(t, date(2026, 12, 3))
+    assert fl == date(2026, 12, 23)
+
+
+def test_meses_se_suman_de_una_vez():
+    assert add_months(date(2027, 1, 31), 2) == date(2027, 3, 31)
+    assert add_months(date(2027, 1, 31), 1) == date(2027, 2, 28)
+    assert add_months(date(2026, 12, 15), 2) == date(2027, 2, 15)
+
+
+# C5 / C6 --------------------------------------------------------------------
+def test_nombres_propios_catalanes_no_son_idiomas():
+    assert language_check("Beca en la Biblioteca Francesc Macià con nivel B2 de inglés requerido")[1] is None
+    assert language_check("Fundació Germans Trias: nivel de inglés requerido")[1] is None
+
+
+def test_cadena_de_alternativas():
+    assert language_check("satisfactory knowledge of English or French or German")[1] is None
+    assert language_check("Excelente conocimiento de inglés o francés o alemán")[1] is None
+    assert language_check("Fluent German or Italian is required")[1] in ("de", "it")
+
+
+# C7 / I10 -------------------------------------------------------------------
+def test_unpaid_con_vales_de_comida():
+    assert pay_status("Unpaid internship. Lunch vouchers of 8 € per day")[0] == "no"
+
+
+def test_no_pay_gap_no_es_no_remunerada():
+    assert pay_status("Beca mensual del programa. No pay gap policy")[0] != "no"
+
+
+# I1 / I2 --------------------------------------------------------------------
+def test_buenas_practicas_y_cursos_no_son_ofertas():
+    assert detect_tipo("Jornada de buenas prácticas en archivos") is None
+    assert detect_tipo("Curso de formación en gestión documental") is None
+    assert detect_tipo("Ajuts a biblioteques municipals 2027") is None
+    assert detect_tipo("Prácticas en archivos") == "practicas"
+
+
+def test_titulos_con_director_o_permanent_validos():
+    assert detect_tipo("Traineeship at the Permanent Representation of Spain to the EU") == "traineeship"
+    assert detect_tipo("Prácticas en la oficina del Director General de Archivos") == "practicas"
+    assert detect_tipo("Internship – Permanent position") is None
+    assert detect_tipo("Senior Internship Coordinator") is None
+
+
+# I3 -------------------------------------------------------------------------
+def test_mencion_incidental_de_titulado():
+    assert student_eligibility("Serás tutorizado por un titulado del centro. Dirigida a alumnos de grado") != "no"
+    assert student_eligibility("Los solicitantes deberán ser titulados universitarios") == "no"
+
+
+# I4 / I5 --------------------------------------------------------------------
+def test_fecha_sin_anio_con_palabra_clave():
+    assert extract_deadline_ex("Data límit: 15 de gener", HOY) == (date(2027, 1, 15), True)
+    assert extract_deadline_ex("Deadline: 15 January", HOY) == (date(2027, 1, 15), True)
+    d, aprox = extract_deadline_ex("Data límit: 15 de novembre", HOY)
+    assert d == date(2026, 11, 15) and d < HOY and aprox  # ya pasada -> se descartará
+
+
+def test_mas_palabras_de_plazo():
+    assert extract_deadline("Applications close 15 November 2026", HOY) == date(2026, 11, 15)
+    assert extract_deadline("Last day to apply: 20 January 2027", HOY) == date(2027, 1, 20)
+    assert extract_deadline("Solicitudes hasta el 15 de marzo de 2027", HOY) == date(2027, 3, 15)
+
+
+# I8 / I9 --------------------------------------------------------------------
+def test_banco_sabadell_no_es_cataluna():
+    assert not mentions_catalonia("Becas del Banco Sabadell para estudiantes")
+    assert mentions_catalonia("Pràctiques a l'Ajuntament de Sabadell")
+
+
+def test_rolling_exige_contexto_de_solicitud():
+    assert not is_rolling("Visitas guiadas durante todo el año")
+    assert not is_rolling("Library open year-round")
+    assert is_rolling("Las solicitudes se pueden presentar durante todo el año")
+    assert is_rolling("Applications are accepted year-round")
+    assert is_rolling("Open call – rolling basis")
+
+
+# I6 / I7 / M1 / M2 ----------------------------------------------------------
+def test_pagina_rota_con_pocos_enlaces_conserva_lo_anterior():
+    ofertas, st = run_one(SRC_HTML, html_http())
+    mant = FakeHttp({"example.org/list": '<html><body><a href="/aviso">Página en mantenimiento, vuelva pronto</a></body></html>'})
+    ofertas2, st2 = run_one(SRC_HTML, mant, {"ofertas": ofertas}, {"fuentes": st})
+    assert len(ofertas2) == len(ofertas) and st2[0]["estado"] == "sin_resultados"
+
+
+def test_sin_fecha_caduca_si_la_fuente_deja_de_listarla():
+    ofertas, st = run_one(SRC_HTML, html_http())
+    caida = FakeHttp({"example.org/list": adapters.FetchError("HTTP 500")})
+    # 60 días después, la fuente sigue caída: la oferta sin fecha (cataloguing) ya no se ofrece
+    tarde = date(2027, 2, 3)
+    ofertas2, _ = run_one(SRC_HTML, caida, {"ofertas": ofertas}, {"fuentes": st}, today=tarde)
+    assert all(o["fecha_limite"] for o in ofertas2) is True or ofertas2 == []
+
+
+def test_misma_oferta_en_dos_sedes_no_se_funde():
+    html = '<main><a href="/a">Internship in Library cataloguing (Geneva)</a><a href="/b">Internship in Library cataloguing (Paris)</a></main>'
+    det = "<main>Monthly stipend 900 €. Open to students. Deadline: 20 January 2027.</main>"
+    http = FakeHttp({"example.org/list": html, "example.org/a": det, "example.org/b": det})
+    ofertas, _ = run_one(SRC_HTML, http)
+    assert len(ofertas) == 2
+
+
+def test_cache_de_descartadas_evita_volver_a_descargar():
+    cache = {}
+    http = html_http()
+    collect.run({"automaticas": [SRC_HTML], "manuales": []}, {}, {}, http, HOY, None, cache)
+    assert "https://example.org/o/3" in cache and "https://example.org/o/5" in cache  # no remunerada / exige título
+    assert "https://example.org/o/6" not in cache  # caducada: puede cambiar, no se recuerda
+    http2 = html_http()
+    collect.run({"automaticas": [SRC_HTML], "manuales": []}, {}, {}, http2, HOY, None, cache)
+    assert not any(u.endswith("/o/3") or u.endswith("/o/5") for u in http2.calls)
+
+
+def test_fecha_aproximada_tiene_3_dias_de_gracia():
+    assert collect.vencida("2026-12-04", True, HOY) is False   # ≈ 4 dic, hoy 5: aún dentro del margen
+    assert collect.vencida("2026-12-04", False, HOY) is True
+    assert collect.vencida("2026-12-01", True, HOY) is True
+
+
+def test_ventana_de_solicitudes_otan_y_parlamento_europeo():
+    assert extract_deadline("Applications open from 1 April to 31 May 2027.", HOY) == date(2027, 5, 31)
+    assert extract_deadline("Applications open from 1 April 2027 to 31 May 2027.", HOY) == date(2027, 5, 31)
+    assert extract_deadline("Applications from 1 to 31 October 2027", HOY) == date(2027, 10, 31)
+    assert extract_deadline("Solicitudes del 29/5/2027 al 17/6/2027", HOY) == date(2027, 6, 17)

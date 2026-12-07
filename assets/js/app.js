@@ -637,6 +637,7 @@
         view.appendChild(h('p', { class: 'notice', text: 'Todas las fuentes automáticas se han leído correctamente en la última recopilación.' }));
       }
       view.appendChild(manualSection(st));
+      view.appendChild(portalesSection(st));
 
       if (buenas.length || off.length) {
         view.appendChild(h('h2', { text: 'Fuentes leídas correctamente' }));
@@ -644,9 +645,35 @@
       }
     } else if (st) {
       view.appendChild(manualSection(st));
+      view.appendChild(portalesSection(st));
     } else {
       view.appendChild(h('p', null, 'Mientras tanto, ejecuta la recopilación en GitHub (Actions → Actualizar ofertas → Run workflow).'));
     }
+  }
+
+  function portalesSection(st) {
+    var lista = Array.isArray(st.portales) ? st.portales.filter(function (p) { return safeUrl(p.url); }) : [];
+    if (!lista.length) return h('div');
+    var grupos = {};
+    var orden = [];
+    lista.forEach(function (p) {
+      if (!grupos[p.categoria]) { grupos[p.categoria] = []; orden.push(p.categoria); }
+      grupos[p.categoria].push(p);
+    });
+    var cont = h('div', null,
+      h('h2', { text: 'Portales de empleo y prácticas para buscar a mano (' + lista.length + ')' }),
+      h('p', { text: 'Portales que no se leen automáticamente o que listan sobre todo empleo. Filtra por «internship», «traineeship», «stage», «placement» o «becario».' }));
+    orden.forEach(function (cat) {
+      var items = grupos[cat].slice().sort(function (a, b) { return a.nombre.localeCompare(b.nombre, 'es'); });
+      cont.appendChild(h('details', { class: 'source' },
+        h('summary', { text: cat + ' (' + items.length + ')' }),
+        h('ul', { class: 'source-list' }, items.map(function (p) {
+          return h('li', null,
+            h('a', { href: p.url, target: '_blank', rel: 'noopener noreferrer', text: p.nombre }),
+            p.pais ? h('span', { class: 'source-line', text: ' · ' + p.pais }) : null);
+        }))));
+    });
+    return cont;
   }
 
   function manualSection(st) {

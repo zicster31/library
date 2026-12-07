@@ -75,7 +75,7 @@ En `collector/sources.json`, dentro de `automaticas`:
 }
 ```
 
-Tipos disponibles: `html` (listado de enlaces + página de detalle), `rss`, `wp_json` (WordPress), `smartrecruiters` (campo `empresa`), `xml` y `boe`. Opciones útiles: `tipo_por_defecto`, `ambito_por_defecto`, `remunerada: true`, `abierta_todo_el_ano: true`, `requiere_fecha`, `max_detalle`.
+Tipos disponibles: `html` (listado de enlaces + página de detalle), `pagina` (vigila una página de programa y la analiza como una sola oferta), `rss`, `wp_json` (WordPress), `smartrecruiters` (campo `empresa`), `xml` y `boe`. Opciones útiles: `tipo_por_defecto`, `ambito_por_defecto`, `remunerada: true`, `abierta_todo_el_ano: true`, `requiere_fecha`, `max_detalle`.
 `ubicacion` puede ser `cataluna`, `espana` o `internacional`.
 
 ## Estructura

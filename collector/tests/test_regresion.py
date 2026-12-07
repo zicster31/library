@@ -277,3 +277,53 @@ def test_bibliotecas_de_renombre_cuentan_como_reconocidas():
     from collector.collect import es_internacional_reconocida as r
     assert r("Library Internship, Bodleian Libraries") and r("Archives intern at the Smithsonian")
     assert not r("Internship at a regional public library")
+
+
+# --- Páginas de programa vigiladas (antes «manuales») ------------------------ #
+PAGINA_OK = ("<html><body><main><h1>Administrative Studentship</h1><p>" + "The programme offers students a monthly allowance of 1,500 CHF. " * 6 +
+             "You must be enrolled as a student. Applications are open until 15 March 2027. English or French.</p></main></body></html>")
+
+
+def test_pagina_vigilada_genera_una_oferta():
+    from collector import collect
+    from collector.tests.test_collector import FakeHttp
+    from datetime import date
+    src = _src_prio(id="pg_x", nombre="CERN · Administrative Studentship", tipo="pagina", url="https://x.test/prog",
+                    prioritaria=True, tipo_por_defecto="practicas")
+    http = FakeHttp({"x.test/prog": PAGINA_OK})
+    from collector.adapters import fetch_pagina
+    c = fetch_pagina(src, http, set())
+    assert len(c) == 1
+    o, motivo = collect.process_candidate(c[0], src, date(2026, 12, 6))
+    assert o is not None, motivo
+    assert o["fecha_limite"] == "2027-03-15"
+
+
+def test_pagina_sin_texto_falla_y_se_ve_en_fuentes():
+    import pytest
+    from collector.adapters import fetch_pagina, FetchError
+    from collector.tests.test_collector import FakeHttp
+    with pytest.raises(FetchError):
+        fetch_pagina(_src_prio(tipo="pagina", url="https://x.test/p"), FakeHttp({"x.test/p": "<html><body>Loading…</body></html>"}), set())
+
+
+def test_sources_json_real_es_valido_y_casi_todo_automatico():
+    from pathlib import Path
+    from collector import collect
+    cfg = collect.load_config(Path(__file__).resolve().parents[1] / "sources.json")
+    assert len(cfg["automaticas"]) >= 90
+    assert len(cfg["manuales"]) <= 5
+
+
+def test_fuente_que_puede_estar_vacia_no_da_falsa_alarma():
+    from collector import collect
+    from collector.tests.test_collector import FakeHttp
+    from datetime import date
+    src = _src_prio(id="v", puede_estar_vacia=True, incluir_regex="internship")
+    http = FakeHttp({"x.test": "<html><body><a href='/jobs/1'>Senior librarian position</a></body></html>"})
+    cfgv = {"automaticas": [src], "manuales": []}
+    ofertas, estados = collect.run(cfgv, {}, {}, http, date(2026, 12, 6))[:2]
+    assert estados[0]["estado"] == "ok" and ofertas == []
+    src2 = dict(src, puede_estar_vacia=False)
+    _, estados2 = collect.run({"automaticas": [src2], "manuales": []}, {}, {}, http, date(2026, 12, 6))[:2]
+    assert estados2[0]["estado"] == "sin_resultados"

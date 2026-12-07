@@ -182,6 +182,24 @@ def fetch_html(src: dict, http: Http, known_urls: set[str]) -> list[dict]:
 
 
 # --------------------------------------------------------------------------- #
+# Página de programa (la propia página es la «oferta»)
+# --------------------------------------------------------------------------- #
+
+
+def fetch_pagina(src: dict, http: Http, known_urls: set[str]) -> list[dict]:
+    """Vigila una página de programa de prácticas (convocatorias anuales, programas abiertos…).
+
+    La página entera se analiza como una única oferta: plazo, remuneración, idioma y si exige
+    título salen del propio texto. Si la página desaparece, la fuente falla y se ve en «Fuentes».
+    """
+    r = http.get(src["url"])
+    texto = html_to_text(r.text)
+    if len(texto) < 200:
+        raise FetchError("la página no tiene texto legible (¿necesita JavaScript?)")
+    return [{"titulo": src.get("titulo") or src["nombre"], "url": src["url"], "texto": texto}]
+
+
+# --------------------------------------------------------------------------- #
 # RSS / Atom
 # --------------------------------------------------------------------------- #
 
@@ -535,4 +553,5 @@ ADAPTERS = {
     "wp_json": fetch_wp_json,
     "smartrecruiters": fetch_smartrecruiters,
     "xml": fetch_xml_generic,
+    "pagina": fetch_pagina,
 }

@@ -168,19 +168,6 @@
       "nota": "Solo se leen enlaces que mencionan «beca». Dirección sin verificar; si no devuelve nada, revisa la web."
     },
     {
-      "id": "ala_joblist",
-      "nombre": "ALA JobLIST · internships",
-      "institucion": "ALA JobLIST",
-      "ubicacion": "internacional",
-      "lugar": "Internacional",
-      "tipo": "html",
-      "url": "https://joblist.ala.org/",
-      "solo_reconocidas": true,
-      "max_detalle": 30,
-      "detalle_todos": false,
-      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
-    },
-    {
       "id": "arl_jobs",
       "nombre": "ARL · job, residency and internship listings",
       "institucion": "ARL",
@@ -204,7 +191,8 @@
       "solo_reconocidas": true,
       "max_detalle": 30,
       "detalle_todos": false,
-      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
+      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
+      "puede_estar_vacia": true
     },
     {
       "id": "sils_unc",
@@ -213,24 +201,11 @@
       "ubicacion": "internacional",
       "lugar": "Internacional",
       "tipo": "html",
-      "url": "https://sils.unc.edu/careers/jobs-internships",
+      "url": "https://sils.unc.edu/careers",
       "solo_reconocidas": true,
       "max_detalle": 30,
       "detalle_todos": false,
-      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
-    },
-    {
-      "id": "sla_jobs",
-      "nombre": "SLA · Career Center",
-      "institucion": "SLA",
-      "ubicacion": "internacional",
-      "lugar": "Internacional",
-      "tipo": "html",
-      "url": "https://careers.sla.org/jobs/",
-      "solo_reconocidas": true,
-      "max_detalle": 30,
-      "detalle_todos": false,
-      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
+      "nota": "Dirección corregida el 2026-12-07 (la anterior daba 404). Sin verificar."
     },
     {
       "id": "cilip_jobs",
@@ -252,38 +227,11 @@
       "ubicacion": "internacional",
       "lugar": "Internacional",
       "tipo": "html",
-      "url": "https://eu-careers.europa.eu/en/job-opportunities",
+      "url": "https://eu-careers.europa.eu/en/trainee",
       "solo_reconocidas": true,
       "max_detalle": 30,
       "detalle_todos": false,
-      "nota": "Dirección actualizada el 2026-12-07 (la anterior daba 404). Sin verificar."
-    },
-    {
-      "id": "ufi_vacantes",
-      "nombre": "UFI · vacantes en organismos internacionales",
-      "institucion": "UFI",
-      "ubicacion": "internacional",
-      "lugar": "Internacional",
-      "tipo": "html",
-      "url": "https://ufi.maec.es/vacantes/",
-      "solo_reconocidas": true,
-      "max_detalle": 30,
-      "detalle_todos": false,
-      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
-    },
-    {
-      "id": "unjobs",
-      "nombre": "UNjobs · internships (agregador)",
-      "institucion": "UNjobs (agregador)",
-      "ubicacion": "internacional",
-      "lugar": "Internacional",
-      "tipo": "html",
-      "url": "https://unjobs.org/search/internship",
-      "incluir_regex": "/vacancies/\\d+",
-      "tipo_por_defecto": "internship",
-      "solo_reconocidas": true,
-      "max_detalle": 30,
-      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
+      "nota": "Dirección corregida el 2026-12-07 (la anterior daba 404): sección de prácticas de EU Careers. Sin verificar."
     },
     {
       "id": "reliefweb",
@@ -310,7 +258,8 @@
       "incluir_regex": "/job/",
       "solo_reconocidas": true,
       "max_detalle": 30,
-      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
+      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
+      "puede_estar_vacia": true
     },
     {
       "id": "libraryjobs_ie",
@@ -323,7 +272,8 @@
       "incluir_regex": "(?i)intern|trainee|placement|graduate",
       "solo_reconocidas": true,
       "max_detalle": 30,
-      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
+      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
+      "puede_estar_vacia": true
     },
     {
       "id": "code4lib",
@@ -392,32 +342,6 @@
       "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
     },
     {
-      "id": "europeana",
-      "nombre": "Europeana · jobs",
-      "institucion": "Europeana Foundation",
-      "ubicacion": "internacional",
-      "lugar": "La Haya, Países Bajos",
-      "tipo": "html",
-      "url": "https://www.europeana.eu/en/about-us/jobs",
-      "incluir_regex": "(?i)intern|trainee|placement",
-      "prioritaria": true,
-      "max_detalle": 30,
-      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
-    },
-    {
-      "id": "liber",
-      "nombre": "LIBER · jobs",
-      "institucion": "LIBER",
-      "ubicacion": "internacional",
-      "lugar": "Europa",
-      "tipo": "html",
-      "url": "https://libereurope.eu/jobs/",
-      "incluir_regex": "(?i)intern|trainee|placement|fellow",
-      "solo_reconocidas": true,
-      "max_detalle": 30,
-      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
-    },
-    {
       "id": "dariah",
       "nombre": "DARIAH-EU · oportunidades",
       "institucion": "DARIAH-EU",
@@ -428,7 +352,8 @@
       "incluir_regex": "(?i)intern|trainee|fellow|placement",
       "solo_reconocidas": true,
       "max_detalle": 30,
-      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
+      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
+      "puede_estar_vacia": true
     },
     {
       "id": "internet_archive",
@@ -441,64 +366,8 @@
       "incluir_regex": "(?i)intern|fellow",
       "prioritaria": true,
       "max_detalle": 30,
-      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
-    },
-    {
-      "id": "erasmusintern",
-      "nombre": "ErasmusIntern · traineeships",
-      "institucion": "ErasmusIntern (agregador)",
-      "ubicacion": "internacional",
-      "lugar": "Europa",
-      "tipo": "html",
-      "url": "https://erasmusintern.org/traineeships",
-      "incluir_regex": "/traineeship/",
-      "tipo_por_defecto": "traineeship",
-      "solo_reconocidas": true,
-      "max_detalle": 30,
-      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
-    },
-    {
-      "id": "ub_feina",
-      "nombre": "UB · Trobar feina (FIMA)",
-      "institucion": "Universitat de Barcelona",
-      "ubicacion": "cataluna",
-      "lugar": "Barcelona",
-      "tipo": "html",
-      "url": "https://web.ub.edu/ca/web/facultat-informacio-mitjans-audiovisuals/trobar-feina",
-      "incluir_regex": "(?i)beca|pr[aà]ctiques|becas|internship",
-      "ambito_por_defecto": [
-        "Documentación"
-      ],
-      "max_detalle": 30,
-      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
-    },
-    {
-      "id": "cobdc",
-      "nombre": "COBDC · borsa de treball",
-      "institucion": "COBDC",
-      "ubicacion": "cataluna",
-      "lugar": "Cataluña",
-      "tipo": "html",
-      "url": "https://www.cobdc.cat/",
-      "incluir_regex": "(?i)beca|pr[aà]ctiques|borsa|oferta",
-      "ambito_por_defecto": [
-        "Documentación"
-      ],
-      "max_detalle": 30,
-      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes."
-    },
-    {
-      "id": "pg_ocde",
-      "nombre": "OCDE · programa de prácticas",
-      "institucion": "OCDE",
-      "ubicacion": "internacional",
-      "lugar": "París",
-      "tipo": "pagina",
-      "url": "https://www.oecd.org/en/about/careers/internships.html",
-      "prioritaria": true,
-      "tipo_por_defecto": "practicas",
-      "nota": "Página de programa vigilada cada día. Exige estar matriculado a tiempo completo durante todo el periodo. 1-6 meses.",
-      "abierta_todo_el_ano": true
+      "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
+      "puede_estar_vacia": true
     },
     {
       "id": "pg_otan",
@@ -507,7 +376,7 @@
       "ubicacion": "internacional",
       "lugar": "Bruselas",
       "tipo": "pagina",
-      "url": "https://www.nato.int/cps/en/natohq/71194.htm",
+      "url": "https://www.nato.int/en/work-with-us/careers/internship-programme",
       "prioritaria": true,
       "tipo_por_defecto": "practicas",
       "nota": "Página de programa vigilada cada día. Una convocatoria al año (abril-mayo) para empezar en marzo o septiembre del año siguiente. Mín. 21 años; 2 años de universidad completados."
@@ -587,18 +456,6 @@
       "nota": "Página de programa vigilada cada día. Estudiante a tiempo completo con 18 meses de estudios en el campo. El CERN tiene biblioteca, archivo y repositorio de datos. Sin plazas abiertas en la última comprobación."
     },
     {
-      "id": "pg_pe",
-      "nombre": "Parlamento Europeo · prácticas Schuman",
-      "institucion": "Parlamento Europeo",
-      "ubicacion": "internacional",
-      "lugar": "Bruselas / Luxemburgo",
-      "tipo": "pagina",
-      "url": "https://www.europarl.europa.eu/at-your-service/en/work-with-us/traineeships",
-      "prioritaria": true,
-      "tipo_por_defecto": "practicas",
-      "nota": "Página de programa vigilada cada día. Se puede solicitar sin el diploma, pero hay que aportar una declaración oficial al menos 3 meses antes del inicio. Plazos habituales: 1-31 octubre (inicio en marzo) y 1-31 mayo (inicio en octubre)."
-    },
-    {
       "id": "pg_cdr",
       "nombre": "Comité de las Regiones · prácticas (Cicero)",
       "institucion": "Comité Europeo de las Regiones",
@@ -617,58 +474,10 @@
       "ubicacion": "internacional",
       "lugar": "Luxemburgo",
       "tipo": "pagina",
-      "url": "https://eu-careers.europa.eu/en/trainee/traineeships-court-auditors",
+      "url": "https://www.eca.europa.eu/en/traineeships",
       "prioritaria": true,
       "tipo_por_defecto": "practicas",
       "nota": "Página de programa vigilada cada día. Admite título o al menos 4 semestres cursados. Inicio el 1 de abril y el 1 de octubre; plazos no verificados."
-    },
-    {
-      "id": "pg_cese",
-      "nombre": "CESE · prácticas de corta duración",
-      "institucion": "Comité Económico y Social Europeo",
-      "ubicacion": "internacional",
-      "lugar": "Bruselas",
-      "tipo": "pagina",
-      "url": "https://www.eesc.europa.eu/en/work-with-us/traineeships/frequently-asked-questions",
-      "prioritaria": true,
-      "tipo_por_defecto": "practicas",
-      "nota": "Página de programa vigilada cada día. La modalidad corta solo admite estudiantes cuando las prácticas son obligatorias en su plan de estudios (confírmalo con tu facultad)."
-    },
-    {
-      "id": "pg_loc",
-      "nombre": "Biblioteca del Congreso de EE. UU. · Junior Fellows",
-      "institucion": "Library of Congress",
-      "ubicacion": "internacional",
-      "lugar": "Washington D. C.",
-      "tipo": "pagina",
-      "url": "https://www.loc.gov/internships-and-fellowships/overview/junior-fellows-program/",
-      "prioritaria": true,
-      "tipo_por_defecto": "practicas",
-      "nota": "Página de programa vigilada cada día. Colecciones, archivos digitales y metadatos. Comprueba fechas y requisitos de nacionalidad/visado."
-    },
-    {
-      "id": "pg_ine",
-      "nombre": "INE · becas de formación",
-      "institucion": "Instituto Nacional de Estadística",
-      "ubicacion": "espana",
-      "lugar": "Madrid",
-      "tipo": "pagina",
-      "url": "https://ine.es/dyngs/FYE/es/index.htm?cid=1802",
-      "prioritaria": true,
-      "tipo_por_defecto": "practicas",
-      "nota": "Página de programa vigilada cada día. Admite quien pueda obtener el grado (la concesión queda condicionada a obtenerlo). Convocatoria en el BOE en enero."
-    },
-    {
-      "id": "pg_jae",
-      "nombre": "CSIC · JAE Intro ICU",
-      "institucion": "CSIC",
-      "ubicacion": "espana",
-      "lugar": "Varios centros",
-      "tipo": "pagina",
-      "url": "https://www.convocatorias.csic.es/convoca/",
-      "prioritaria": true,
-      "tipo_por_defecto": "practicas",
-      "nota": "Página de programa vigilada cada día. Matrícula en grado con al menos el 50 % de ECTS superados. Busca fichas de centros con perfil de documentación o biblioteca. Extracto en el BOE en febrero."
     },
     {
       "id": "pg_ub",
@@ -681,18 +490,6 @@
       "prioritaria": true,
       "tipo_por_defecto": "practicas",
       "nota": "Página de programa vigilada cada día. Matrícula en grado con 30 ECTS superados. Solicitudes habituales en abril-mayo."
-    },
-    {
-      "id": "pg_bcat",
-      "nombre": "Biblioteca de Catalunya · beques de pràctiques",
-      "institucion": "Biblioteca de Catalunya",
-      "ubicacion": "cataluna",
-      "lugar": "Barcelona",
-      "tipo": "pagina",
-      "url": "https://web.gencat.cat/es/tramits/tramits-temes/Beques-per-fer-practiques-a-la-Biblioteca-de-Catalunya",
-      "prioritaria": true,
-      "tipo_por_defecto": "practicas",
-      "nota": "Página de programa vigilada cada día. Importe, requisitos y plazos sin verificar. Probablemente exige el grado terminado."
     },
     {
       "id": "pg_cern_sti",
@@ -743,20 +540,6 @@
       "lugar": "Internacional",
       "tipo": "html",
       "url": "https://multilateraljobs.com/",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
-      "id": "devex",
-      "nombre": "Devex",
-      "institucion": "Devex",
-      "ubicacion": "internacional",
-      "lugar": "Internacional",
-      "tipo": "html",
-      "url": "https://www.devex.com/jobs",
       "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
       "max_detalle": 10,
       "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
@@ -848,34 +631,6 @@
       "puede_estar_vacia": true
     },
     {
-      "id": "eurodesk_opportunity_finder",
-      "nombre": "Eurodesk Opportunity Finder",
-      "institucion": "Eurodesk Opportunity Finder",
-      "ubicacion": "internacional",
-      "lugar": "Europa",
-      "tipo": "html",
-      "url": "https://programmes.eurodesk.eu/en",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
-      "id": "academic_positions",
-      "nombre": "Academic Positions",
-      "institucion": "Academic Positions",
-      "ubicacion": "internacional",
-      "lugar": "Internacional",
-      "tipo": "html",
-      "url": "https://academicpositions.com/",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
       "id": "eurojobsites",
       "nombre": "EuroJobsites",
       "institucion": "EuroJobsites",
@@ -883,34 +638,6 @@
       "lugar": "Europa",
       "tipo": "html",
       "url": "https://www.eurojobsites.com/",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
-      "id": "library_journal_jobs",
-      "nombre": "Library Journal Jobs",
-      "institucion": "Library Journal Jobs",
-      "ubicacion": "internacional",
-      "lugar": "EE. UU.",
-      "tipo": "html",
-      "url": "https://jobs.libraryjournal.com/",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
-      "id": "asis_t_career_center",
-      "nombre": "ASIS&T Career Center",
-      "institucion": "ASIS&T Career Center",
-      "ubicacion": "internacional",
-      "lugar": "Internacional",
-      "tipo": "html",
-      "url": "https://asist-jobs.careerwebsite.com/",
       "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
       "max_detalle": 10,
       "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
@@ -952,7 +679,7 @@
       "ubicacion": "internacional",
       "lugar": "Nueva Zelanda",
       "tipo": "html",
-      "url": "https://lianza.org.nz/professional-development/opportunities/vacancies",
+      "url": "https://www.lianza.org.nz/vacancies/",
       "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
       "max_detalle": 10,
       "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
@@ -1002,34 +729,6 @@
       "puede_estar_vacia": true
     },
     {
-      "id": "libjobs",
-      "nombre": "LibJobs",
-      "institucion": "LibJobs",
-      "ubicacion": "internacional",
-      "lugar": "Internacional",
-      "tipo": "html",
-      "url": "http://www.libjobs.com/cgi-bin/newweb/seeker.pl",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
-      "id": "aiim_job_center",
-      "nombre": "AIIM Job Center",
-      "institucion": "AIIM Job Center",
-      "ubicacion": "internacional",
-      "lugar": "Internacional",
-      "tipo": "html",
-      "url": "https://jobs.aiim.org/",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
       "id": "arma_international_career_cent",
       "nombre": "ARMA International Career Center",
       "institucion": "ARMA International Career Center",
@@ -1037,20 +736,6 @@
       "lugar": "Internacional",
       "tipo": "html",
       "url": "https://careercenter.arma.org/",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
-      "id": "dama_international_career_cent",
-      "nombre": "DAMA International Career Center",
-      "institucion": "DAMA International Career Center",
-      "ubicacion": "internacional",
-      "lugar": "Internacional",
-      "tipo": "html",
-      "url": "https://dama-jobs.careerwebsite.com/",
       "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
       "max_detalle": 10,
       "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
@@ -1107,20 +792,6 @@
       "lugar": "Irlanda",
       "tipo": "html",
       "url": "https://www.libraryassociation.ie/careers/",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
-      "id": "irishjobs",
-      "nombre": "IrishJobs",
-      "institucion": "IrishJobs",
-      "ubicacion": "internacional",
-      "lugar": "Irlanda",
-      "tipo": "html",
-      "url": "https://www.irishjobs.ie/",
       "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
       "max_detalle": 10,
       "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
@@ -1198,34 +869,6 @@
       "puede_estar_vacia": true
     },
     {
-      "id": "sue_hill_recruitment",
-      "nombre": "Sue Hill Recruitment",
-      "institucion": "Sue Hill Recruitment",
-      "ubicacion": "internacional",
-      "lugar": "Reino Unido",
-      "tipo": "html",
-      "url": "http://www.suehill.com/jsearch.htm",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
-      "id": "tfpl_recruitment",
-      "nombre": "TFPL Recruitment",
-      "institucion": "TFPL Recruitment",
-      "ubicacion": "internacional",
-      "lugar": "Reino Unido",
-      "tipo": "html",
-      "url": "http://www.tfpl.com/",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
       "id": "find_a_job_uk_government",
       "nombre": "Find a Job – UK Government",
       "institucion": "Find a Job – UK Government",
@@ -1233,20 +876,6 @@
       "lugar": "Reino Unido",
       "tipo": "html",
       "url": "https://www.gov.uk/find-a-job",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "solo_reconocidas": true,
-      "puede_estar_vacia": true
-    },
-    {
-      "id": "jobbydoo_uk",
-      "nombre": "Jobbydoo UK",
-      "institucion": "Jobbydoo UK",
-      "ubicacion": "internacional",
-      "lugar": "Reino Unido",
-      "tipo": "html",
-      "url": "https://www.jobbydoo.co.uk/",
       "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
       "max_detalle": 10,
       "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
@@ -1394,22 +1023,6 @@
       "puede_estar_vacia": true
     },
     {
-      "id": "biblioteca_nacional_de_espa_a_",
-      "nombre": "Biblioteca Nacional de España – Becas y ofertas",
-      "institucion": "Biblioteca Nacional de España – Becas y ofertas",
-      "ubicacion": "espana",
-      "lugar": "España",
-      "tipo": "html",
-      "url": "https://www.bne.es/es/Inicio/Perfiles/Profesionales/",
-      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
-      "max_detalle": 10,
-      "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
-      "ambito_por_defecto": [
-        "Documentación"
-      ],
-      "puede_estar_vacia": true
-    },
-    {
       "id": "museums_association_jobs",
       "nombre": "Museums Association – Jobs",
       "institucion": "Museums Association – Jobs",
@@ -1436,67 +1049,366 @@
       "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
       "solo_reconocidas": true,
       "puede_estar_vacia": true
-    }
-  ],
-  "manuales": [
+    },
     {
-      "id": "m_xam",
+      "id": "xam_diba",
       "nombre": "Diputació de Barcelona · becas en archivos municipales (XAM)",
       "institucion": "Diputació de Barcelona",
       "ubicacion": "cataluna",
       "lugar": "Malgrat de Mar, Sant Just Desvern…",
-      "url": "https://xam.diba.cat/",
-      "admite_estudiantes": "depende",
-      "remunerada": "Beca dotada (9 meses, 25 h/semana)",
-      "meses": [
-        5,
-        6
+      "tipo": "html",
+      "url": "https://xam.diba.cat/set/all/list?topic=1441",
+      "incluir_regex": "(?i)beca|beques|pr[aà]ctiques",
+      "ambito_por_defecto": [
+        "Archivos"
       ],
-      "idiomas": "No indicado",
-      "nota": "Convocatoria anual (mayo-junio). Requisitos en el BOPB: compruébalos."
+      "max_detalle": 15,
+      "puede_estar_vacia": true,
+      "nota": "Convocatoria anual (mayo-junio); requisitos en el BOPB. Pasada de manual a automática el 2026-12-07; dirección sin verificar."
     },
     {
-      "id": "m_erasmus_practicas",
+      "id": "pg_erasmus_practicas",
       "nombre": "Erasmus+ · prácticas para estudiantes y recién titulados",
-      "institucion": "SEPIE / tu universidad",
+      "institucion": "Erasmus+ / SEPIE / tu universidad",
       "ubicacion": "internacional",
       "lugar": "Países participantes",
-      "url": "https://sepie.es/",
+      "tipo": "pagina",
+      "url": "https://erasmus-plus.ec.europa.eu/es/opportunities/individuals/students/traineeships-abroad-for-students",
+      "prioritaria": true,
+      "tipo_por_defecto": "practicas",
+      "abierta_todo_el_ano": true,
+      "nota": "Se solicitan a través de la oficina de relaciones internacionales de tu universidad; incluye recién titulados. Pasada de manual a automática el 2026-12-07; dirección sin verificar."
+    },
+    {
+      "id": "ifla_libjobs",
+      "nombre": "IFLA · lista LIBJOBS (archivo)",
+      "institucion": "IFLA LIBJOBS",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://mail.iflalists.org/wws/arc/libjobs/",
+      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
+      "max_detalle": 10,
+      "solo_reconocidas": true,
+      "puede_estar_vacia": true,
+      "nota": "Archivo de la lista de correo. Pasada de manual a automática el 2026-12-07; dirección sin verificar."
+    },
+    {
+      "id": "iwetel",
+      "nombre": "IWETEL · lista de correo (archivo)",
+      "institucion": "IWETEL (RedIRIS)",
+      "ubicacion": "espana",
+      "lugar": "España",
+      "tipo": "html",
+      "url": "https://listserv.rediris.es/cgi-bin/wa?A0=IWETEL",
+      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
+      "ambito_por_defecto": [
+        "Documentación"
+      ],
+      "max_detalle": 10,
+      "puede_estar_vacia": true,
+      "nota": "Archivo de la lista de correo; puede exigir suscripción. Pasada de manual a automática el 2026-12-07; dirección sin verificar."
+    }
+  ],
+  "manuales": [
+    {
+      "id": "m_ocde",
+      "nombre": "OCDE · programa de prácticas",
+      "institucion": "OCDE",
+      "ubicacion": "internacional",
+      "lugar": "París",
+      "url": "https://www.oecd.org/en/about/careers/internships.html",
       "admite_estudiantes": "si",
-      "remunerada": "Ayuda mensual según país (importe no verificado)",
+      "remunerada": "1.000 €/mes",
       "meses": [],
-      "idiomas": "Según destino",
-      "nota": "Se solicitan a través de la oficina de relaciones internacionales de tu universidad. Permite hacer prácticas en bibliotecas, archivos y otras instituciones europeas, incluso tras graduarse. Dime tu universidad y añado su convocatoria."
+      "abierta_todo_el_ano": true,
+      "idiomas": "Inglés o francés",
+      "nota": "Exige estar matriculado a tiempo completo durante todo el periodo. 1-6 meses. (No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub.)"
+    },
+    {
+      "id": "m_pe",
+      "nombre": "Parlamento Europeo · prácticas Schuman",
+      "institucion": "Parlamento Europeo",
+      "ubicacion": "internacional",
+      "lugar": "Bruselas / Luxemburgo",
+      "url": "https://www.europarl.europa.eu/at-your-service/en/work-with-us/traineeships",
+      "admite_estudiantes": "depende",
+      "remunerada": "≈1.536 €/mes",
+      "meses": [
+        5,
+        10
+      ],
+      "idiomas": "Una lengua UE a fondo y otra bien",
+      "nota": "Se puede solicitar sin el diploma, pero hay que aportar una declaración oficial al menos 3 meses antes del inicio. Plazos habituales: 1-31 octubre (inicio en marzo) y 1-31 mayo (inicio en octubre). (No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub.)"
+    },
+    {
+      "id": "m_loc",
+      "nombre": "Biblioteca del Congreso de EE. UU. · Junior Fellows",
+      "institucion": "Library of Congress",
+      "ubicacion": "internacional",
+      "lugar": "Washington D. C.",
+      "url": "https://www.loc.gov/internships-and-fellowships/overview/junior-fellows-program/",
+      "admite_estudiantes": "depende",
+      "remunerada": "Remunerada (10 semanas de verano)",
+      "meses": [],
+      "idiomas": "Inglés",
+      "nota": "Colecciones, archivos digitales y metadatos. Comprueba fechas y requisitos de nacionalidad/visado. (No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub.)"
+    },
+    {
+      "id": "m_bcat",
+      "nombre": "Biblioteca de Catalunya · beques de pràctiques",
+      "institucion": "Biblioteca de Catalunya",
+      "ubicacion": "cataluna",
+      "lugar": "Barcelona",
+      "url": "https://web.gencat.cat/es/tramits/tramits-temes/Beques-per-fer-practiques-a-la-Biblioteca-de-Catalunya",
+      "admite_estudiantes": "depende",
+      "remunerada": "Sin verificar",
+      "meses": [],
+      "idiomas": "Catalán (probable)",
+      "nota": "Importe, requisitos y plazos sin verificar. Probablemente exige el grado terminado. (No se lee automáticamente: su robots.txt prohíbe leerla automáticamente.)"
+    },
+    {
+      "id": "m_ine",
+      "nombre": "INE · becas de formación",
+      "institucion": "Instituto Nacional de Estadística",
+      "ubicacion": "espana",
+      "lugar": "Madrid",
+      "url": "https://ine.es/dyngs/FYE/es/index.htm?cid=1802",
+      "admite_estudiantes": "si",
+      "remunerada": "958,07 €/mes",
+      "meses": [
+        1
+      ],
+      "idiomas": "Español",
+      "nota": "Admite quien pueda obtener el grado (la concesión queda condicionada a obtenerlo). Convocatoria en el BOE en enero. (No se lee automáticamente: error de conexión o certificado desde GitHub.)"
+    },
+    {
+      "id": "m_jae",
+      "nombre": "CSIC · JAE Intro ICU",
+      "institucion": "CSIC",
+      "ubicacion": "espana",
+      "lugar": "Varios centros",
+      "url": "https://www.convocatorias.csic.es/convoca/",
+      "admite_estudiantes": "si",
+      "remunerada": "Beca (importe en la convocatoria)",
+      "meses": [
+        2,
+        3,
+        9
+      ],
+      "idiomas": "Español",
+      "nota": "Matrícula en grado con al menos el 50 % de ECTS superados. Busca fichas de centros con perfil de documentación o biblioteca. Extracto en el BOE en febrero. (No se lee automáticamente: error de conexión o certificado desde GitHub.)"
+    },
+    {
+      "id": "m_cese",
+      "nombre": "CESE · prácticas de corta duración",
+      "institucion": "Comité Económico y Social Europeo",
+      "ubicacion": "internacional",
+      "lugar": "Bruselas",
+      "url": "https://www.eesc.europa.eu/en/work-with-us/traineeships/frequently-asked-questions",
+      "admite_estudiantes": "depende",
+      "remunerada": "Beca de manutención",
+      "meses": [
+        1,
+        2,
+        3
+      ],
+      "idiomas": "No indicado",
+      "nota": "La modalidad corta solo admite estudiantes cuando las prácticas son obligatorias en su plan de estudios (confírmalo con tu facultad). (No se lee automáticamente: la página necesita JavaScript.)"
     }
   ],
   "portales": [
-    {
-      "id": "p_ifla_libjobs_lista_de_correo",
-      "nombre": "IFLA – LIBJOBS (lista de correo)",
-      "url": "https://mail.iflalists.org/wws/arc/libjobs/",
-      "categoria": "Bibliotecas y documentación",
-      "pais": "Internacional"
-    },
     {
       "id": "p_bak_jobinfo_lista_de_correo",
       "nombre": "BAK_jobinfo (lista de correo)",
       "url": "https://listserv.zib.de/mailman/listinfo/bak_jobinfo",
       "categoria": "Bibliotecas y documentación",
-      "pais": "Alemania (alemán)"
+      "pais": "Alemania (alemán)",
+      "nota": "Lista en alemán/sueco: el filtro de idioma descartaría casi todo."
     },
     {
       "id": "p_biblist_lista_de_correo",
       "nombre": "BIBLIST (lista de correo)",
       "url": "https://segate.sunet.se/cgi-bin/wa?A0=BIBLIST",
       "categoria": "Bibliotecas y documentación",
-      "pais": "Suecia"
+      "pais": "Suecia",
+      "nota": "Lista en alemán/sueco: el filtro de idioma descartaría casi todo."
     },
     {
-      "id": "p_iwetel_lista_de_correo",
-      "nombre": "IWETEL (lista de correo)",
-      "url": "https://www.rediris.es/list/info/iwetel.html.es",
+      "id": "p_ala_joblist",
+      "nombre": "ALA JobLIST · internships",
+      "url": "https://joblist.ala.org/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Internacional",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_sla_jobs",
+      "nombre": "SLA · Career Center",
+      "url": "https://careers.sla.org/jobs/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Internacional",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_europeana",
+      "nombre": "Europeana · jobs",
+      "url": "https://www.europeana.eu/en/about-us/jobs",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "La Haya, Países Bajos",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_liber",
+      "nombre": "LIBER · jobs",
+      "url": "https://libereurope.eu/jobs/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Europa",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_erasmusintern",
+      "nombre": "ErasmusIntern · traineeships",
+      "url": "https://erasmusintern.org/traineeships",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Europa",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_ub_feina",
+      "nombre": "UB · Trobar feina (FIMA)",
+      "url": "https://web.ub.edu/ca/web/facultat-informacio-mitjans-audiovisuals/trobar-feina",
       "categoria": "España y Cataluña",
-      "pais": "España"
+      "pais": "Barcelona",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_devex",
+      "nombre": "Devex",
+      "url": "https://www.devex.com/jobs",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Internacional",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_eurodesk_opportunity_finder",
+      "nombre": "Eurodesk Opportunity Finder",
+      "url": "https://programmes.eurodesk.eu/en",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Europa",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_academic_positions",
+      "nombre": "Academic Positions",
+      "url": "https://academicpositions.com/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Internacional",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_library_journal_jobs",
+      "nombre": "Library Journal Jobs",
+      "url": "https://jobs.libraryjournal.com/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "EE. UU.",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_asis_t_career_center",
+      "nombre": "ASIS&T Career Center",
+      "url": "https://asist-jobs.careerwebsite.com/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Internacional",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_aiim_job_center",
+      "nombre": "AIIM Job Center",
+      "url": "https://jobs.aiim.org/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Internacional",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_dama_international_career_cent",
+      "nombre": "DAMA International Career Center",
+      "url": "https://dama-jobs.careerwebsite.com/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Internacional",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_biblioteca_nacional_de_espa_a_",
+      "nombre": "Biblioteca Nacional de España – Becas y ofertas",
+      "url": "https://www.bne.es/es/Inicio/Perfiles/Profesionales/",
+      "categoria": "España y Cataluña",
+      "pais": "España",
+      "nota": "No se lee automáticamente: HTTP 403: la web bloquea los servidores de GitHub."
+    },
+    {
+      "id": "p_unjobs",
+      "nombre": "UNjobs · internships (agregador)",
+      "url": "https://unjobs.org/search/internship",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Internacional",
+      "nota": "No se lee automáticamente: su robots.txt prohíbe leerla automáticamente."
+    },
+    {
+      "id": "p_jobbydoo_uk",
+      "nombre": "Jobbydoo UK",
+      "url": "https://www.jobbydoo.co.uk/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Reino Unido",
+      "nota": "No se lee automáticamente: su robots.txt prohíbe leerla automáticamente."
+    },
+    {
+      "id": "p_ufi_vacantes",
+      "nombre": "UFI · vacantes en organismos internacionales",
+      "url": "https://ufi.maec.es/vacantes/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Internacional",
+      "nota": "No se lee automáticamente: error de conexión o certificado desde GitHub."
+    },
+    {
+      "id": "p_libjobs",
+      "nombre": "LibJobs",
+      "url": "http://www.libjobs.com/cgi-bin/newweb/seeker.pl",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Internacional",
+      "nota": "No se lee automáticamente: error de conexión o certificado desde GitHub."
+    },
+    {
+      "id": "p_irishjobs",
+      "nombre": "IrishJobs",
+      "url": "https://www.irishjobs.ie/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Irlanda",
+      "nota": "No se lee automáticamente: error de conexión o certificado desde GitHub."
+    },
+    {
+      "id": "p_cobdc",
+      "nombre": "COBDC · borsa de treball",
+      "url": "https://www.cobdc.cat/",
+      "categoria": "España y Cataluña",
+      "pais": "Cataluña",
+      "nota": "No se lee automáticamente: error de conexión o certificado desde GitHub."
+    },
+    {
+      "id": "p_sue_hill_recruitment",
+      "nombre": "Sue Hill Recruitment",
+      "url": "http://www.suehill.com/jsearch.htm",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Reino Unido",
+      "nota": "No se lee automáticamente: la dirección ya no existe (404)."
+    },
+    {
+      "id": "p_tfpl_recruitment",
+      "nombre": "TFPL Recruitment",
+      "url": "http://www.tfpl.com/",
+      "categoria": "Organismos internacionales y ONU",
+      "pais": "Reino Unido",
+      "nota": "No se lee automáticamente: la dirección ya no existe (404)."
     }
   ]
 }

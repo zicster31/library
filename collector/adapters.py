@@ -31,7 +31,7 @@ class FetchError(Exception):
 class Http:
     """Cliente HTTP con reintentos, pausa entre peticiones al mismo host y robots.txt."""
 
-    def __init__(self, delay: float = 1.0, timeout: int = 25, retries: int = 2, session=None):
+    def __init__(self, delay: float = 1.0, timeout: int = 40, retries: int = 2, session=None):
         self.s = session or requests.Session()
         self.s.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "es,ca;q=0.9,en;q=0.8"})
         self.delay = delay

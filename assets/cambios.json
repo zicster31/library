@@ -1,0 +1,40 @@
+[
+ {
+  "pr": "#3 y #4",
+  "titulo": "Instituciones y agregadores",
+  "items": [
+   "EuroBrussels e Impactpool con lista de instituciones y más palabras clave en inglés",
+   "Bibliojobs, Docuweb y listas de empleo internacionales (ALA, ARL, SAA, SILS, SLA, CILIP, UFI)",
+   "Nunca se muestran ofertas que exigen el título; fuera las fuentes manuales que lo piden"
+  ]
+ },
+ {
+  "pr": "#5",
+  "titulo": "Portales y fuentes",
+  "items": [
+   "Portales de búsqueda manual (111) y 17 fuentes automáticas nuevas",
+   "Casi todo automático: páginas de programa vigiladas y 52 portales convertidos en fuentes",
+   "Nueva pestaña Portales con buscador y categorías"
+  ]
+ },
+ {
+  "pr": "#6",
+  "titulo": "Más automáticas",
+  "items": [
+   "Las últimas manuales pasan a automáticas y se corrigen direcciones con 404",
+   "Se quita de las automáticas lo que GitHub no puede leer (403, robots.txt, SSL, solo JavaScript)",
+   "Resultado: 76 automáticas, 9 convocatorias anuales y 26 portales a mano"
+  ]
+ },
+ {
+  "pr": "#7",
+  "titulo": "Rediseño como el Radar y mejoras del robot",
+  "items": [
+   "Web nueva con la estética del Radar de prácticas (colores apagados y modo oscuro tenue), con calendario, filtros, atajos de teclado, Mis marcas, Fuentes, Portales y Cambios; los datos se leen de data/",
+   "Pausa automática: una fuente que falla 7 días seguidos se reintenta solo cada 7 días",
+   "El robot respeta el tiempo de espera Retry-After cuando una web limita las peticiones",
+   "Las 6 que seguían fallando (EPSO, OTAN, Tribunal de Cuentas, Library of Congress, Parlamento Europeo, IWETEL) pasan a manuales o portales",
+   "91 tests pasan; README actualizado"
+  ]
+ }
+]

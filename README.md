@@ -82,7 +82,7 @@ Tipos disponibles: `html` (listado de enlaces + página de detalle), `pagina` (v
 ## Estructura
 
 ```
-index.html, assets/        la web (estilo «neobrutalismo suave»: tipografías Bricolage Grotesque, Instrument Sans y DM Mono; paleta en variables CSS al principio de `assets/css/style.css`)
+index.html, assets/        la web «Radar de prácticas» (estilo neobrutalista suave; paleta en variables CSS al principio de `assets/css/style.css`; `assets/cambios.json` alimenta la pestaña Cambios)
 data/ofertas.json          ofertas vigentes (lo escribe el recopilador)
 data/estado_fuentes.json   estado de las fuentes + convocatorias manuales + portales
 collector/                 recopilador en Python, sources.json y pruebas

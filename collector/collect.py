@@ -370,8 +370,8 @@ def run(cfg: dict, prev_ofertas: dict, prev_estado: dict, http: Http, today: dat
 
         # una página que devuelve unos pocos enlaces y ninguno válido suele ser una página rota
         # (mantenimiento, cambio de maquetación): se conservan las ofertas anteriores
-        pagina_rota = (not acumulativa) and bool(prev_by_src.get(sid)) and not valid and len(cands) < 3
-        sin_resultados = ((not cands) and not acumulativa) or pagina_rota
+        pagina_rota = (not acumulativa) and not src.get("puede_estar_vacia") and bool(prev_by_src.get(sid)) and not valid and len(cands) < 3
+        sin_resultados = ((not cands) and not acumulativa and not src.get("puede_estar_vacia")) or pagina_rota
         if sin_resultados and prev_by_src.get(sid):
             # la página se leyó pero no devolvió nada: probablemente cambió su maquetación.
             kept[sid] = prev_by_src[sid]

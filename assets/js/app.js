@@ -708,7 +708,25 @@
 
   /* ------------------------------------------------------------ nav / pie / tema */
 
+  /* Pegatina de la cabecera: cierre más próximo entre las ofertas nuevas (solo presentación). */
+  function paintSticker() {
+    var box = $('hero-sticker');
+    if (!box) return;
+    var best = null;
+    listFor('nuevas').forEach(function (o) {
+      if (o.fecha_limite && (!best || o.fecha_limite < best.fecha_limite)) best = o;
+    });
+    if (!best) { box.hidden = true; return; }
+    var d = daysUntil(best.fecha_limite);
+    clear(box);
+    box.appendChild(h('small', { text: 'Próximo cierre' }));
+    box.appendChild(h('strong', { text: d <= 0 ? 'Hoy' : d === 1 ? 'Mañana' : 'En ' + d + ' días' }));
+    box.appendChild(h('span', { text: best.institucion + ' · ' + fmtDate(best.fecha_limite) }));
+    box.hidden = false;
+  }
+
   function renderNav() {
+    paintSticker();
     var nav = $('nav');
     clear(nav);
     TABS.forEach(function (t) {

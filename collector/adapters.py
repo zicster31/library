@@ -86,6 +86,11 @@ class Http:
                 last_exc = FetchError(f"HTTP {r.status_code}")
                 if r.status_code in (400, 401, 403, 404, 410):
                     break  # no tiene sentido reintentar
+                if r.status_code == 429:  # nos piden esperar: se respeta Retry-After (máx. 20 s)
+                    try:
+                        time.sleep(min(float(r.headers.get("Retry-After", 0)), 20))
+                    except (TypeError, ValueError):
+                        pass
             time.sleep(1.5 * (attempt + 1))
         raise last_exc or FetchError("error desconocido")
 

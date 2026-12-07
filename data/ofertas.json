@@ -1,8 +1,34 @@
 {
- "generado": "2026-12-06T23:19:29+01:00",
- "fecha": "2026-12-06",
- "total": 47,
+ "generado": "2026-12-07T01:12:21+01:00",
+ "fecha": "2026-12-07",
+ "total": 59,
  "ofertas": [
+  {
+   "id": "83eaae71abbb",
+   "titulo": "Paid internships",
+   "url": "https://www.diplomatic.careers/jobs/search?level=l0",
+   "institucion": "Diplomatic Careers",
+   "lugar": "Internacional",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Documentación",
+    "Datos",
+    "Información y conocimiento"
+   ],
+   "fecha_limite": "2026-12-08",
+   "fecha_estado": "fecha",
+   "fecha_aprox": true,
+   "remunerada": "si",
+   "importe": "$300",
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Retry sync Explore international careers Work type Salary Filters Sort: Recommended Clear all Job requirements and pay are paused while you explore programmes. Search New Intern - Directorate, Office of Internal Oversight Intern $300/month Coordinate donor reporting trackers, inputs, quarterly reports, and follow-up…",
+   "fuente": "diplomatic_careers",
+   "fuente_nombre": "Diplomatic Careers",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
+  },
   {
    "id": "8c389ef9c5b3",
    "titulo": "Internships in the Intellectual Property, Government Procurement and Competition Division",
@@ -28,7 +54,7 @@
    "fuente": "eurobrussels",
    "fuente_nombre": "EuroBrussels · internships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "56414375d26b",
@@ -54,7 +80,7 @@
    "fuente": "eurobrussels",
    "fuente_nombre": "EuroBrussels · internships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "dc8629a589c6",
@@ -81,7 +107,7 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "35a8ccead7c3",
@@ -108,7 +134,7 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "e2f50efec254",
@@ -136,7 +162,7 @@
    "fuente": "arl_jobs",
    "fuente_nombre": "ARL · job, residency and internship listings",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "0c32df3805e3",
@@ -162,7 +188,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "54c03fbe4772",
@@ -188,7 +214,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "0fdf980d13ee",
@@ -214,7 +240,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "1378cc989f20",
@@ -240,7 +266,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "501c2da619d1",
@@ -266,7 +292,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "d9821915a1f8",
@@ -292,7 +318,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "7856a367f782",
@@ -318,7 +344,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "8d0af3bc0ab7",
@@ -344,7 +370,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "e3dd450be5a8",
@@ -370,7 +396,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "11a63db1fd13",
@@ -396,7 +422,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "55fd1ab8ea35",
@@ -422,7 +448,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "7daeba1eaaac",
@@ -448,7 +474,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "d1a267989de4",
@@ -474,7 +500,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "5d91c4952e24",
@@ -500,7 +526,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "26a4686bad50",
@@ -526,7 +552,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "5c67eefb6e07",
@@ -552,7 +578,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "99d74be4eadd",
@@ -578,7 +604,112 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "b4f0fb59b79c",
+   "titulo": "Banco Europeo de Inversiones · prácticas",
+   "url": "https://www.eib.org/en/about/careers/categories/traineeships/",
+   "institucion": "Banco Europeo de Inversiones",
+   "lugar": "Luxemburgo",
+   "ubicacion": "internacional",
+   "tipo": "practicas",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": "€2",
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Our traineeships offer a valuable opportunity to gain hands-on experience in your chosen field, while also gaining insight into the impactful work we do at the EIB Group. Making a difference Being a trainee at the EIB Group means joining a purpose-driven institution where you contribute to projects that support…",
+   "fuente": "pg_bei",
+   "fuente_nombre": "Banco Europeo de Inversiones · prácticas",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "2f0e5b65213c",
+   "titulo": "Banco Mundial · internship",
+   "url": "https://www.worldbank.org/en/about/careers/programs-and-internships/internship",
+   "institucion": "Banco Mundial",
+   "lugar": "Washington D. C.",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Home https://www.worldbank.org/ext/en/home Careers https://www.worldbank.org/ext/en/careers Talent Programs https://www.worldbank.org/ext/en/careers/talent-programs WBG Pioneers https://www.worldbank.org/ext/en/careers/talent-programs/wbg-pioneers false Default alt WBG Pioneers large false lp-heading-top-none…",
+   "fuente": "pg_bm",
+   "fuente_nombre": "Banco Mundial · internship",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "615257568709",
+   "titulo": "CERN · Administrative Studentship",
+   "url": "https://careers.cern/programmes/administrative-studentship/",
+   "institucion": "CERN",
+   "lugar": "Ginebra",
+   "ubicacion": "internacional",
+   "tipo": "beca",
+   "ambitos": [
+    "Información y conocimiento"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Programme overview This programme offers students in administration, business, and management a unique opportunity to gain hands-on experience in a world-class scientific environment. You will work on real projects that contribute to CERN’s mission, applying your academic knowledge to practical challenges in an…",
+   "fuente": "pg_cern",
+   "fuente_nombre": "CERN · Administrative Studentship",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "c055f1e256e0",
+   "titulo": "CERN · Short Term Internship",
+   "url": "https://careers.cern/?p=749",
+   "institucion": "CERN",
+   "lugar": "Ginebra, Suiza",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Datos",
+    "Información y conocimiento"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "abierta",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Programme overview The CERN Short-Term Internship Programme is designed to provide students with an immersive experience in one of the worldâs leading scientific institutions. Over 1 to 6 months, youâll be part of a team working on real-world projects in fields like applied physics, engineering, computing, or…",
+   "fuente": "pg_cern_sti",
+   "fuente_nombre": "CERN · Short Term Internship",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "164be6c286b8",
@@ -602,7 +733,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "4754e2accfe6",
@@ -626,7 +757,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "e0ba0e70731f",
@@ -650,7 +781,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "1e4c9c676c52",
@@ -674,31 +805,36 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
-   "id": "372c18766dee",
-   "titulo": "Digital & Consumer Policy and Big Tech Trainee",
-   "url": "https://www.eurobrussels.com/job_display/299438/Digital_Consumer_Policy_and_Big_Tech_Trainee_The_Greens_EFA_Group_in_the_European_Parliament_Brussels_Belgium",
-   "institucion": "EuroBrussels (agregador)",
-   "lugar": "Bruselas / UE",
+   "id": "df477ec02fad",
+   "titulo": "Digital Archivist graduate training scheme",
+   "url": "https://www.bodleian.ox.ac.uk/about/jobs/trainee-digital-archivist",
+   "institucion": "Bodleian Libraries (Oxford)",
+   "lugar": "Oxford, Reino Unido",
    "ubicacion": "internacional",
    "tipo": "traineeship",
    "ambitos": [
-    "Datos"
+    "Archivos",
+    "Bibliotecas",
+    "Metadatos y catalogación",
+    "Preservación digital",
+    "Información y conocimiento",
+    "Patrimonio y museos"
    ],
    "fecha_limite": null,
    "fecha_estado": "no_detectada",
    "fecha_aprox": false,
    "remunerada": "si",
-   "importe": "€ 1890",
+   "importe": null,
    "idiomas": [],
    "admite_estudiantes": "verificar",
-   "descripcion": "Back to search results Previous job Next job Saved Save this Job Search Previous Next Saved Save Digital & Consumer Policy and Big Tech Trainee The Greens/EFA Group in the European Parliament Brussels, Belgium € 1890 per month About the traineeship This traineeship offers an opportunity to gain hands-on experience in…",
-   "fuente": "eurobrussels",
-   "fuente_nombre": "EuroBrussels · internships",
-   "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "descripcion": "Pause animated content Skip to main content Careers Bodleian Libraries graduate training scheme Digital Archivist graduate training scheme The Bodleian Libraries Digital Archivist Graduate Training Scheme is a unique programme offering a combination of on-the-job training and postgraduate study specifically in the…",
+   "fuente": "bodleian",
+   "fuente_nombre": "Bodleian Libraries · traineeships",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "2104715f5624",
@@ -722,7 +858,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "ed376163bdf4",
@@ -746,7 +882,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "7564b3cdfd5f",
@@ -770,7 +906,31 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "97545f30130f",
+   "titulo": "FAO · internship programme",
+   "url": "https://www.fao.org/employment/young-talent-programme/internship-programme/faqs/en",
+   "institucion": "FAO",
+   "lugar": "Roma",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": "$ 700",
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Internship Programme - Frequently Asked Questions How to apply Does FAO publish any vacancy announcements for internships? FAO advertises “Calls for Expression of Interest”, which are published on its career portal. Interested candidates should apply on-line through the career portal. I have problems in completing my…",
+   "fuente": "pg_fao",
+   "fuente_nombre": "FAO · internship programme",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "7e9ec523ddb7",
@@ -794,7 +954,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "e345424057e7",
@@ -818,7 +978,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "91713f5ecfa1",
@@ -842,7 +1002,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "4e09abfea4e7",
@@ -866,7 +1026,36 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "29275702113d",
+   "titulo": "Junior Fellowship Opportunity at the Library of Congress",
+   "url": "https://www.dpconline.org/news/job-vacancies/vacancy-jnr-fellowship-loc",
+   "institucion": "DPC",
+   "lugar": "Reino Unido / Internacional",
+   "ubicacion": "internacional",
+   "tipo": "beca",
+   "ambitos": [
+    "Archivos",
+    "Bibliotecas",
+    "Documentación",
+    "Metadatos y catalogación",
+    "Preservación digital",
+    "Repositorios y ciencia abierta"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "About Back About About the Digital Preservation Coalition Join Us Back Join Us Apply for Full or Associate Membership Full and Associate Membership Benefits of Membership Criteria and fees Prospectus (EN) Our Members Back Our Members Our Allies Our Supporters Back Our Supporters DPC Supporter Program Apply for…",
+   "fuente": "dpc_jobs",
+   "fuente_nombre": "Digital Preservation Coalition · vacantes",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "d53063249992",
@@ -890,7 +1079,33 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "e9ed1a9f4e6f",
+   "titulo": "OMPI/WIPO · programa de prácticas",
+   "url": "https://www.wipo.int/en/web/working-at-wipo/internship-program",
+   "institucion": "OMPI (WIPO)",
+   "lugar": "Ginebra",
+   "ubicacion": "internacional",
+   "tipo": "practicas",
+   "ambitos": [
+    "Datos"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "abierta",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": "2,170 CHF",
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "About Intellectual Property IP Training Respect for IP IP Outreach IP for… IP and... IP in... Patent & Technology Information Trademark Information Design Information Geographical Indication Information Plant Variety Information (UPOV) IP Laws, Treaties & Judgments IP Resources IP Reports Patent Protection Trademark…",
+   "fuente": "pg_ompi",
+   "fuente_nombre": "OMPI/WIPO · programa de prácticas",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "2c2377b8779f",
@@ -914,7 +1129,31 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "c3c8926c2b23",
+   "titulo": "Paid Internship",
+   "url": "https://jobs.diglib.org/jobs/?type=7",
+   "institucion": "CLIR / Digital Library Federation Jobs",
+   "lugar": "Internacional",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Bibliotecas"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "▾ All Jobs Full-time Paid Internship Part-time Temporary/Term-Limited You're currently browsing: Paid Internship I All Categories 2027 Junior Fellows Program (Remote Internship) (Vacancy#: JFP 2027 Remote) Library of Congress Anywhere, United States of America Full-time Dec 03 New 2027 Junior Fellows Program (Onsite…",
+   "fuente": "clir_digital_library_federatio",
+   "fuente_nombre": "CLIR / Digital Library Federation Jobs",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "969bad69acd8",
@@ -938,7 +1177,7 @@
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "830328a578fc",
@@ -962,7 +1201,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "2ede0e1b7647",
@@ -986,7 +1225,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "97df65a5c69e",
@@ -1010,7 +1249,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "af0ef9e7c9f7",
@@ -1034,7 +1273,35 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "4e111649bdb6",
+   "titulo": "Systems and Digital Scholarship Librarian",
+   "url": "https://jobs.code4lib.org/jobs/66916-systems-and-digital-scholarship-librarian",
+   "institucion": "Code4Lib",
+   "lugar": "Internacional",
+   "ubicacion": "internacional",
+   "tipo": "beca",
+   "ambitos": [
+    "Bibliotecas",
+    "Documentación",
+    "Datos",
+    "Metadatos y catalogación",
+    "Repositorios y ciencia abierta"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Full time Harvard University's Center for Hellenic Studies — Washington , DC 0 other recent jobs Salary: 78K - 130K Created: December 4, 2026 Description Job Summary: The position maintains library systems and equipment, maintains repositories of CHS-library generated content and media, as well as ingested non-CHS…",
+   "fuente": "code4lib",
+   "fuente_nombre": "Code4Lib Jobs",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "dc4927f92b71",
@@ -1060,7 +1327,62 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "5e4542c4a635",
+   "titulo": "UB · beques de col·laboració (CRAI y otros)",
+   "url": "https://seu.ub.edu/",
+   "institucion": "Universitat de Barcelona",
+   "lugar": "Barcelona",
+   "ubicacion": "cataluna",
+   "tipo": "beca",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [
+    "ca",
+    "en",
+    "es"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Català Castellà Anglès Data i hora oficial : dilluns 07 de desembre de 2026, 01:09:34 La universitat Recerca i innovació Estudis i docència Seu electrònica La seu Informació relacionada amb la seu electrònica Serveis Accés a tauler d'anuncis, beques i ajuts, ofertes de feina, processos electorals, etc. Tràmits…",
+   "fuente": "pg_ub",
+   "fuente_nombre": "UB · beques de col·laboració (CRAI y otros)",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "fae32ee150b4",
+   "titulo": "UNICEF · internships",
+   "url": "https://www.unicef.org/careers/internships?ch=1",
+   "institucion": "UNICEF",
+   "lugar": "",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "abierta",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en",
+    "es"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Search form Page Internships Start your career with UNICEF and become a champion for every child English Français Español العربية 中文 The UNICEF Internship Programme offers students and recent graduates from diverse academic backgrounds the opportunity to gain hands-on experience with UNICEF through global internship…",
+   "fuente": "pg_unicef",
+   "fuente_nombre": "UNICEF · internships",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "fc9b8ebf7a3c",
@@ -1084,7 +1406,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "09124108a611",
@@ -1108,7 +1430,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "00a4f7cc6cc9",
@@ -1132,7 +1454,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "105d952acfce",
@@ -1156,7 +1478,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   },
   {
    "id": "fe8f083a0a12",
@@ -1180,7 +1502,7 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06"
+   "ultima_vez": "2026-12-07"
   }
  ]
 }

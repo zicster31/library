@@ -13,7 +13,8 @@ Cada oferta tiene tres botones: **Descartar**, **Guardar** y **Aplicado**. La of
 | Tipo | Solo prácticas, becas, traineeships, internships (no empleo, no postdoc, no «senior»). |
 | Remuneración | Se descartan las **claramente no remuneradas**. Si no se puede comprobar, se muestra con la etiqueta «Sin confirmar». |
 | Título | Se descartan **siempre** las que exigen el título ya terminado (también en las instituciones de primer nivel). Si no queda claro, se muestra como «Por comprobar». |
-| Ámbito | En las instituciones de primer nivel se muestran **todas** sus prácticas, aunque no mencionen archivos o bibliotecas (etiqueta «General»). En el resto debe haber relación con la titulación. |
+| Ámbito | Debe haber relación con la titulación: se busca en el **título y el arranque del texto** (no en menús ni pies de página). En las instituciones de primer nivel (CERN, OCDE, BCE…) también se aceptan áreas afines en el título: administración, informática, información, datos, digital. |
+| Qué es una oferta | Solo cuentan los anuncios concretos cuyo **título** dice que es una práctica, beca o traineeship. No cuentan menús, portales de empleo, índices («Paid internships»), puestos normales ni programas «graduate». Una página de programa solo cuenta si muestra un **plazo futuro**. |
 | Idioma | Solo español, catalán o inglés. Se descarta si exige otro idioma (salvo alternativas tipo «inglés o francés» o idiomas «valorables»). |
 | Ubicación | Cataluña: todo. Resto de España: solo organismos reconocidos. Internacional: solo instituciones de primer nivel. |
 | Fecha | Solo plazos no vencidos. Las convocatorias abiertas todo el año salen como «Sin fecha límite». Al pasar el plazo, la oferta desaparece de «Nuevas»; en **Guardadas** se queda marcada como *Caducada* y en **Aplicadas** se conserva siempre. |

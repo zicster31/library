@@ -57,19 +57,6 @@
       "nota": "Mezcla ofertas cerradas; solo se aceptan las que tienen fecha futura."
     },
     {
-      "id": "ema",
-      "nombre": "EMA · traineeships",
-      "institucion": "Agencia Europea de Medicamentos (EMA)",
-      "ubicacion": "internacional",
-      "lugar": "Ámsterdam, Países Bajos",
-      "tipo": "html",
-      "url": "https://careers.ema.europa.eu/content/Traineeship/",
-      "tipo_por_defecto": "traineeship",
-      "nota": "Portal con JavaScript; puede no devolver enlaces.",
-      "excluir_regex": "(?i)rules|faq|guidelines|privacy",
-      "prioritaria": true
-    },
-    {
       "id": "ecb",
       "nombre": "BCE · traineeships",
       "institucion": "Banco Central Europeo",
@@ -158,14 +145,13 @@
       "institucion": "Docuweb",
       "ubicacion": "espana",
       "lugar": "España",
-      "tipo": "html",
-      "url": "http://www.docuweb.es",
-      "incluir_regex": "(?i)beca",
+      "tipo": "wp_json",
+      "url": "https://www.docuweb.es",
       "ambito_por_defecto": [
         "Documentación"
       ],
-      "max_detalle": 40,
-      "nota": "Solo se leen enlaces que mencionan «beca». Dirección sin verificar; si no devuelve nada, revisa la web."
+      "nota": "WordPress: se leen las últimas entradas y pasan las que son becas/prácticas. Si falla, aparecerá en Fuentes.",
+      "paginas": 3
     },
     {
       "id": "arl_jobs",
@@ -999,7 +985,8 @@
       ],
       "max_detalle": 15,
       "puede_estar_vacia": true,
-      "nota": "Convocatoria anual (mayo-junio); requisitos en el BOPB. Pasada de manual a automática el 2026-12-07; dirección sin verificar."
+      "nota": "Convocatoria anual (mayo-junio); requisitos en el BOPB. Pasada de manual a automática el 2026-12-07; dirección sin verificar.",
+      "requiere_fecha": true
     },
     {
       "id": "pg_erasmus_practicas",

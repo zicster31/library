@@ -348,3 +348,81 @@ def test_fuente_caida_mucho_tiempo_se_pausa_y_se_reintenta_a_la_semana():
     http3 = FakeHttp({"caida.test": "<html></html>"})
     collect.run(cfg, {}, old, http3, date(2026, 12, 7), {"caida"})  # --solo la fuerza
     assert http3.calls
+
+
+# --- Precisión: lo que se coló en la primera ejecución con 62 fuentes ------- #
+HOY7 = None
+
+
+def _cand(titulo, texto="Monthly allowance of 1,000 euro. Students. Deadline: 01/03/2027. English."):
+    return {"titulo": titulo, "url": "https://x.test/" + str(abs(hash(titulo)) % 10**8), "texto": texto}
+
+
+def _proc(c, **kw):
+    from datetime import date
+    from collector import collect
+    return collect.process_candidate(c, _src_prio(**kw), date(2026, 12, 7))
+
+
+def test_menus_y_enlaces_de_navegacion_no_son_ofertas():
+    for t in ["Why work with us?", "Contact us", "Skip to main content", "Stay connected", "View all jobs",
+              "Corporate support jobs", "Collaborating Expert", "How to apply", "Opens in a new tab."]:
+        o, m = _proc(_cand(t), prioritaria=True, tipo_por_defecto="traineeship")
+        assert o is None, t
+
+
+def test_titulos_indice_no_son_ofertas():
+    for t in ["Paid internships", "Job/Residency/Internship Listings", "Paid Internship", "Trainees", "Internships"]:
+        o, m = _proc(_cand(t, "Data library archives. Monthly allowance of 800 euro. Students. Deadline: 01/03/2027. English."), tipo_por_defecto="internship")
+        assert o is None, t
+
+
+def test_puesto_normal_no_pasa_por_un_listado():
+    o, m = _proc(_cand("Systems and Digital Scholarship Librarian", "Library. Fellowship available. Deadline: 01/03/2027."))
+    assert o is None and m == "tipo"
+
+
+def test_graduate_scheme_exige_titulo():
+    o, m = _proc(_cand("Digital Archivist graduate training scheme", "Traineeship. Archives. Deadline: 01/03/2027."), prioritaria=True)
+    assert o is None and m == "exige_titulo"
+
+
+def test_prioritaria_solo_acepta_areas_afines():
+    ok, _ = _proc(_cand("Short Term Internship 2027 - Information Technologies"), prioritaria=True)
+    assert ok is not None
+    ok2, _ = _proc(_cand("Short Term Internship 2027 - Administration"), prioritaria=True)
+    assert ok2 is not None
+    for t in ["Short Term Internship 2027 - Civil Engineering", "Short Term Internship 2027 - Experimental Physics",
+              "Short Term Internship 2027 - Logistics & Transport", "Short Term Internship 2027 - Human Resources"]:
+        o, m = _proc(_cand(t), prioritaria=True)
+        assert o is None and m == "ambito", t
+
+
+def test_pagina_de_programa_sin_plazo_no_es_oferta():
+    from datetime import date
+    from collector import collect
+    texto = "The programme offers students a monthly allowance. Data and information management. " * 8
+    c = {"titulo": "Banco · prácticas en datos e información", "url": "https://x.test/p", "texto": texto}
+    o, m = collect.process_candidate(c, _src_prio(tipo="pagina", prioritaria=True), date(2026, 12, 7))
+    assert o is None and m == "sin_fecha"
+
+
+def test_ambito_no_se_busca_en_menus_ni_pies():
+    relleno = "Join our team. " * 60
+    c = _cand("Internship at the Press Office", relleno + " Our library and archives are open to the public.")
+    o, m = _proc(c)
+    assert o is None and m == "ambito"
+
+
+def test_cambio_de_reglas_reevalua_todo_lo_anterior():
+    from datetime import date
+    from collector import collect
+    from collector.tests.test_collector import FakeHttp
+    viejo = {"reglas": "0", "ofertas": [{"id": "abc123abc123", "titulo": "Why work with us?", "url": "https://x.test/menu",
+                                          "institucion": "X", "lugar": "", "ubicacion": "internacional", "tipo": "beca", "ambitos": ["Datos"],
+                                          "fecha_limite": None, "fecha_estado": "no_detectada", "fecha_aprox": False, "remunerada": "si",
+                                          "importe": None, "idiomas": [], "admite_estudiantes": "si", "descripcion": "", "fuente": "x",
+                                          "fuente_nombre": "X", "primera_vez": "2026-12-01", "ultima_vez": "2026-12-06"}]}
+    http = FakeHttp({"x.test": "<html><body><main><a href='/menu'>Why work with us?</a></main></body></html>"})
+    ofertas, _ = collect.run({"automaticas": [_src_prio(id="x", puede_estar_vacia=True)], "manuales": []}, viejo, {}, http, date(2026, 12, 7))[:2]
+    assert ofertas == []

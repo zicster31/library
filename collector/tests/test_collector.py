@@ -269,7 +269,10 @@ SRC_HTML = {"id": "ejemplo", "nombre": "Ejemplo", "institucion": "Institución X
 
 
 def run_one(src, http, prev=None, prev_estado=None, today=HOY):
-    return collect.run(cfg(src), prev or {}, prev_estado or {}, http, today)
+    prev = dict(prev or {})
+    if prev.get("ofertas"):
+        prev.setdefault("reglas", collect.REGLAS_VERSION)  # como si vinieran de una ejecución con las reglas actuales
+    return collect.run(cfg(src), prev, prev_estado or {}, http, today)
 
 
 def test_flujo_html_aplica_todas_las_reglas():
@@ -333,8 +336,13 @@ def test_caducan_con_el_paso_de_los_dias_y_conservan_primera_vez():
     manana = date(2027, 1, 21)  # un día después del cierre de la oferta 1
     http = html_http()
     ofertas2, _ = run_one(SRC_HTML, http, {"ofertas": ofertas}, {"fuentes": st}, today=manana)
-    assert [o["titulo"] for o in ofertas2] == ["Internship in cataloguing"]
-    assert ofertas2[0]["primera_vez"] == HOY.isoformat() and ofertas2[0]["ultima_vez"] == manana.isoformat()
+    # la oferta con plazo ha caducado y la que no tiene fecha lleva más de 45 días desde que se vio por primera vez
+    assert ofertas2 == []
+    pronto = date(2026, 12, 20)
+    ofertas3, _ = run_one(SRC_HTML, html_http(), {"ofertas": ofertas}, {"fuentes": st}, today=pronto)
+    assert {o["titulo"] for o in ofertas3} >= {"Internship in cataloguing"}
+    sin_fecha = [o for o in ofertas3 if o["titulo"] == "Internship in cataloguing"][0]
+    assert sin_fecha["primera_vez"] == HOY.isoformat() and sin_fecha["ultima_vez"] == pronto.isoformat()
 
 
 def test_ultimo_dia_de_plazo_sigue_vigente():

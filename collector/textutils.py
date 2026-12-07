@@ -539,7 +539,7 @@ _TIPO_RX = [
     (
         "beca",
         re.compile(
-            r"\b(becas?|beques?|ayudas? (?:de|para) (?:formacion|practicas|colaboracion)|scholarships?|"
+            r"\b(becas?|beques?|ayudas? (?:de|para) (?:formacion|practicas|colaboracion)|(?<!digital )(?<!open )(?<!academic )scholarships?(?! librarian| communication)|"
             r"studentships?|fellowships?|bursar(?:y|ies)|grants? for students?|plazas? de formacion|"
             r"programa de formacion|programa de formacio)\b",
             re.I,

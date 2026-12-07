@@ -50,7 +50,8 @@ ROOT = Path(__file__).resolve().parent.parent
 UBICACIONES = {"cataluna", "espana", "internacional"}
 TIPOS_FUENTE = set(ADAPTERS) | {"boe"}
 DIAS_MAX_SIN_FECHA_ACUMULATIVA = 60   # BOE: ofertas sin fecha, desde que se vieron por primera vez
-DIAS_MAX_SIN_FECHA_OTRAS = 45         # resto: desde la última vez que la fuente las listó
+DIAS_MAX_SIN_FECHA_OTRAS = 45         # resto: desde la primera vez que se vieron (una oferta sin fecha que sigue
+                                      # listada meses después suele ser antigua)
 MARGEN_FECHA_APROX = 3                # días extra de gracia si la fecha se calculó (festivos locales)
 DIAS_CACHE_DESCARTADAS = 30
 PAUSA_FALLOS = 7                      # tras tantos fallos seguidos, la fuente se pausa…
@@ -178,7 +179,30 @@ def es_internacional_reconocida(texto: str) -> bool:
 
 
 # súbelo cuando cambien las reglas de descarte: invalida la caché de descartadas
-REGLAS_VERSION = "6"
+REGLAS_VERSION = "7"
+
+
+_GRADUATE_SCHEME = re.compile(r"\bgraduate (?:trainee|training|scheme|programme|program)\b", re.I)
+# áreas afines que se aceptan en el título de las instituciones de primer nivel
+_ADYACENTE = re.compile(
+    r"\binformation\b|informacion|informatic|\bdata\b|datos|\bdigital\b|document|\brecords?\b|archiv|librar|bibliot|knowledge|"
+    r"conocimiento|administrat|publications?\b|\bweb\b|content|metadata|repositor|curat|open science|\bit\b|"
+    r"information technolog|software|communication tools",
+    re.I,
+)
+_PALABRAS_INDICE = {
+    "paid", "unpaid", "internship", "internships", "traineeship", "traineeships", "trainee", "trainees", "job", "jobs",
+    "listing", "listings", "residency", "residencies", "opportunities", "opportunity", "vacancies", "vacancy", "new",
+    "programme", "programmes", "program", "programs", "student", "students", "and", "or", "of", "the", "for", "in", "at",
+    "beca", "becas", "practicas", "ofertas", "oferta", "stage", "stages", "placement", "placements", "all", "view",
+    "search", "find", "apply", "careers", "career", "work", "with", "us", "fellowship", "fellowships", "short", "term",
+}
+
+
+def es_titulo_generico(titulo: str) -> bool:
+    """True si el título no dice nada más que «prácticas», «trainees», «ofertas»… (índices y menús)."""
+    palabras = [w for w in re.findall(r"[a-z0-9]+", fold(titulo).lower()) if w not in _PALABRAS_INDICE]
+    return len(palabras) == 0
 
 
 def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str]:
@@ -186,17 +210,28 @@ def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str
     titulo, url, texto = c["titulo"], c["url"], c.get("texto", "")
     full = f"{titulo} {texto}"
 
-    tipo = detect_tipo(titulo, texto) or src.get("tipo_por_defecto")
+    if _GRADUATE_SCHEME.search(fold(titulo)):
+        return None, "exige_titulo"  # «graduate trainee/scheme/programme»: piden título terminado
+    # en listados de enlaces (html/rss/página) el TÍTULO debe decir que es una práctica/beca:
+    # si no, se cuelan menús, portales de empleo y puestos normales
+    if src["tipo"] in ("html", "rss", "pagina"):
+        tipo = detect_tipo(titulo)
+    else:
+        tipo = detect_tipo(titulo, texto) or src.get("tipo_por_defecto")
     if not tipo:
         return None, "tipo"
+    if es_titulo_generico(titulo):
+        return None, "tipo"  # «Paid internships», «Trainees»…: es un índice, no una oferta
     if src.get("tipo_por_defecto") and detect_tipo(titulo) is None and fold(titulo).strip() and _excluded_title(titulo):
         return None, "tipo"
 
-    ambitos = detect_ambitos(full)
+    # el ámbito se busca en el título y el arranque del texto (no en menús ni pies de página)
+    ambitos = detect_ambitos(f"{titulo} {texto[:700]}")
     reconocida = bool(c.get("_reconocida"))
     # para decidir si es de Cataluña solo se mira el título, la institución y el arranque del texto
     lugar_txt = f"{titulo} {c.get('institucion') or ''} {c.get('lugar') or ''} {texto[:600]}"
     if src["tipo"] == "boe":
+        ambitos = detect_ambitos(full)
         if reconocida:
             ambitos = ambitos or ["General (revisar modalidades)"]
         elif not (ambitos and mentions_catalonia(lugar_txt)):
@@ -204,10 +239,10 @@ def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str
     elif not ambitos:
         if src.get("ambito_por_defecto"):
             ambitos = list(src["ambito_por_defecto"])
-        elif src.get("prioritaria"):
-            # instituciones de primer nivel: se muestran todas sus prácticas, aunque no
-            # mencionen archivos/bibliotecas (p. ej. «Short Term Internship - Administration»)
-            ambitos = ["General (revisar si encaja)"]
+        elif src.get("prioritaria") and _ADYACENTE.search(fold(titulo)):
+            # instituciones de primer nivel: además de archivos/bibliotecas/datos se aceptan
+            # áreas afines en el título (administración, informática, información, digital…)
+            ambitos = ["Áreas afines (administración, TI, información)"]
         else:
             return None, "ambito"
 
@@ -234,7 +269,7 @@ def process_candidate(c: dict, src: dict, today: date) -> tuple[dict | None, str
     rolling = is_rolling(full) or bool(src.get("abierta_todo_el_ano"))
     if deadline and vencida(deadline.isoformat(), aprox, today):
         return None, "caducada"
-    if not deadline and src.get("requiere_fecha") and not rolling:
+    if not deadline and (src.get("requiere_fecha") or src["tipo"] == "pagina") and not rolling:
         return None, "sin_fecha"
     if deadline:
         fecha_estado = "fecha"
@@ -295,6 +330,8 @@ def now_iso() -> str:
 def run(cfg: dict, prev_ofertas: dict, prev_estado: dict, http: Http, today: date, solo: set[str] | None = None,
         cache: dict | None = None):
     prev_list = prev_ofertas.get("ofertas", []) if isinstance(prev_ofertas, dict) else []
+    if prev_list and prev_ofertas.get("reglas") != REGLAS_VERSION:
+        prev_list = []  # las reglas cambiaron: todo se reevalúa desde cero con las reglas nuevas
     prev_by_src: dict[str, list[dict]] = defaultdict(list)
     for o in prev_list:
         prev_by_src[o.get("fuente", "")].append(o)
@@ -424,7 +461,7 @@ def run(cfg: dict, prev_ofertas: dict, prev_estado: dict, http: Http, today: dat
                 if sid in acumulativas:
                     ref, limite = o.get("primera_vez"), DIAS_MAX_SIN_FECHA_ACUMULATIVA
                 else:
-                    ref, limite = o.get("ultima_vez") or o.get("primera_vez"), DIAS_MAX_SIN_FECHA_OTRAS
+                    ref, limite = o.get("primera_vez") or o.get("ultima_vez"), DIAS_MAX_SIN_FECHA_OTRAS
                 if ref and (today - date.fromisoformat(ref)).days > limite:
                     continue
             key = (fold(o["titulo"]).strip(), fold(o["institucion"]).strip(), fold(o.get("lugar", "")).strip())
@@ -439,7 +476,7 @@ def run(cfg: dict, prev_ofertas: dict, prev_estado: dict, http: Http, today: dat
 
 def build_outputs(cfg, ofertas, statuses, today):
     gen = now_iso()
-    out_ofertas = {"generado": gen, "fecha": today.isoformat(), "total": len(ofertas), "ofertas": ofertas}
+    out_ofertas = {"generado": gen, "fecha": today.isoformat(), "reglas": REGLAS_VERSION, "total": len(ofertas), "ofertas": ofertas}
     ok = sum(1 for s in statuses if s["estado"] == "ok")
     err = sum(1 for s in statuses if s["estado"] == "error")
     sin = sum(1 for s in statuses if s["estado"] == "sin_resultados")

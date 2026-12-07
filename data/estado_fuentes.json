@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-07T02:35:04+01:00",
+ "generado": "2026-12-07T14:02:50+01:00",
  "fecha": "2026-12-07",
  "resumen": {
-  "ofertas": 63,
+  "ofertas": 7,
   "fuentes_ok": 75,
-  "fuentes_error": 1,
+  "fuentes_error": 0,
   "fuentes_sin_resultados": 0,
-  "fuentes_total": 76
+  "fuentes_total": 75
  },
  "fuentes": [
   {
@@ -18,14 +18,14 @@
    "tipo": "boe",
    "nota": "Cubre las convocatorias de organismos estatales reconocidos (Cortes, CSIC, INE, Ministerio de Cultura, museos nacionales…). API de datos abiertos; sin comprobar en vivo.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
    "validas": 0,
    "descartadas": {},
-   "ultimo_dia_leido": "2026-12-06"
+   "ultimo_dia_leido": "2026-12-07"
   },
   {
    "id": "cern_sr",
@@ -36,14 +36,15 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
-   "encontradas": 64,
-   "validas": 17,
+   "encontradas": 60,
+   "validas": 3,
    "descartadas": {
-    "en_cache": 47
+    "tipo": 43,
+    "ambito": 14
    }
   },
   {
@@ -55,14 +56,15 @@
    "tipo": "smartrecruiters",
    "nota": "Identificador de empresa sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
-   "encontradas": 21,
+   "encontradas": 22,
    "validas": 0,
    "descartadas": {
-    "en_cache": 21
+    "tipo": 21,
+    "ambito": 1
    }
   },
   {
@@ -74,14 +76,14 @@
    "tipo": "html",
    "nota": "La web tiene protección anti-bots; puede fallar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 36,
    "validas": 0,
    "descartadas": {
-    "en_cache": 36
+    "tipo": 36
    }
   },
   {
@@ -93,32 +95,16 @@
    "tipo": "wp_json",
    "nota": "Mezcla ofertas cerradas; solo se aceptan las que tienen fecha futura.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 150,
    "validas": 0,
    "descartadas": {
-    "en_cache": 150
+    "tipo": 149,
+    "ambito": 1
    }
-  },
-  {
-   "id": "ema",
-   "nombre": "EMA · traineeships",
-   "institucion": "Agencia Europea de Medicamentos (EMA)",
-   "ubicacion": "internacional",
-   "url": "https://careers.ema.europa.eu/content/Traineeship/",
-   "tipo": "html",
-   "nota": "Portal con JavaScript; puede no devolver enlaces.",
-   "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
-   "fallos_consecutivos": 0,
-   "error": null,
-   "encontradas": 24,
-   "validas": 24,
-   "descartadas": {}
   },
   {
    "id": "ecb",
@@ -129,14 +115,15 @@
    "tipo": "html",
    "nota": "Portal posiblemente con JavaScript.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 11,
    "validas": 0,
    "descartadas": {
-    "en_cache": 11
+    "tipo": 9,
+    "exige_titulo": 2
    }
   },
   {
@@ -148,14 +135,14 @@
    "tipo": "html",
    "nota": "",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 2,
    "validas": 1,
    "descartadas": {
-    "en_cache": 1
+    "idioma": 1
    }
   },
   {
@@ -167,14 +154,14 @@
    "tipo": "xml",
    "nota": "Endpoint documentado en datos.gob.es; estructura sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 2,
    "validas": 0,
    "descartadas": {
-    "en_cache": 2
+    "tipo": 2
    }
   },
   {
@@ -186,14 +173,16 @@
    "tipo": "html",
    "nota": "Agregador: solo se aceptan ofertas de instituciones internacionales de primer nivel. Dirección del listado sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
-   "encontradas": 33,
-   "validas": 2,
+   "encontradas": 35,
+   "validas": 0,
    "descartadas": {
-    "en_cache": 31
+    "ambito": 29,
+    "no_reconocida": 2,
+    "tipo": 4
    }
   },
   {
@@ -205,14 +194,16 @@
    "tipo": "html",
    "nota": "Agregador con JavaScript: puede no devolver enlaces. Solo instituciones de primer nivel.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 40,
-   "validas": 2,
+   "validas": 0,
    "descartadas": {
-    "en_cache": 38
+    "idioma": 1,
+    "ambito": 38,
+    "no_reconocida": 1
    }
   },
   {
@@ -224,14 +215,14 @@
    "tipo": "html",
    "nota": "Solo se leen enlaces que mencionan «beca». Dirección sin verificar; si no devuelve nada, revisa la web.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
    "validas": 0,
    "descartadas": {
-    "en_cache": 1
+    "exige_titulo": 1
    }
   },
   {
@@ -239,18 +230,20 @@
    "nombre": "Docuweb · becas",
    "institucion": "Docuweb",
    "ubicacion": "espana",
-   "url": "http://www.docuweb.es",
-   "tipo": "html",
-   "nota": "Solo se leen enlaces que mencionan «beca». Dirección sin verificar; si no devuelve nada, revisa la web.",
+   "url": "https://www.docuweb.es",
+   "tipo": "wp_json",
+   "nota": "WordPress: se leen las últimas entradas y pasan las que son becas/prácticas. Si falla, aparecerá en Fuentes.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
-   "encontradas": 1,
-   "validas": 0,
+   "encontradas": 150,
+   "validas": 1,
    "descartadas": {
-    "en_cache": 1
+    "tipo": 146,
+    "caducada": 1,
+    "exige_titulo": 2
    }
   },
   {
@@ -262,14 +255,15 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 77,
-   "validas": 1,
+   "validas": 0,
    "descartadas": {
-    "en_cache": 76
+    "tipo": 74,
+    "no_reconocida": 3
    }
   },
   {
@@ -281,8 +275,8 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -298,14 +292,14 @@
    "tipo": "html",
    "nota": "Dirección corregida el 2026-12-07 (la anterior daba 404). Sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 32,
    "validas": 0,
    "descartadas": {
-    "en_cache": 32
+    "tipo": 32
    }
   },
   {
@@ -317,14 +311,16 @@
    "tipo": "html",
    "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 50,
    "validas": 0,
    "descartadas": {
-    "en_cache": 50
+    "tipo": 48,
+    "ambito": 1,
+    "exige_titulo": 1
    }
   },
   {
@@ -336,14 +332,16 @@
    "tipo": "html",
    "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes. Puede requerir JavaScript.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 20,
    "validas": 0,
    "descartadas": {
-    "en_cache": 20
+    "no_reconocida": 1,
+    "ambito": 9,
+    "tipo": 10
    }
   },
   {
@@ -355,8 +353,8 @@
    "tipo": "html",
    "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -372,8 +370,8 @@
    "tipo": "html",
    "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -389,14 +387,14 @@
    "tipo": "html",
    "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 5,
-   "validas": 1,
+   "validas": 0,
    "descartadas": {
-    "en_cache": 4
+    "tipo": 5
    }
   },
   {
@@ -408,14 +406,17 @@
    "tipo": "html",
    "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 9,
    "validas": 0,
    "descartadas": {
-    "en_cache": 9
+    "tipo": 1,
+    "ambito": 2,
+    "no_reconocida": 5,
+    "idioma": 1
    }
   },
   {
@@ -427,14 +428,14 @@
    "tipo": "html",
    "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
    "validas": 0,
    "descartadas": {
-    "en_cache": 1
+    "tipo": 1
    }
   },
   {
@@ -446,8 +447,8 @@
    "tipo": "html",
    "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
@@ -463,14 +464,14 @@
    "tipo": "html",
    "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 2,
-   "validas": 1,
+   "validas": 0,
    "descartadas": {
-    "en_cache": 1
+    "exige_titulo": 2
    }
   },
   {
@@ -482,8 +483,8 @@
    "tipo": "html",
    "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -499,8 +500,8 @@
    "tipo": "html",
    "nota": "Sin verificar (añadida 2026-12-07): si falla, mira el error en Fuentes.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -516,13 +517,15 @@
    "tipo": "pagina",
    "nota": "Página de programa vigilada cada día. Admite último curso universitario. Dos convocatorias al año (fechas orientativas).",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
-   "validas": 1,
-   "descartadas": {}
+   "validas": 0,
+   "descartadas": {
+    "ambito": 1
+   }
   },
   {
    "id": "pg_ompi",
@@ -533,13 +536,15 @@
    "tipo": "pagina",
    "nota": "Página de programa vigilada cada día. Categoría I admite estudiantes de 3.º o 4.º curso. Revisión continua.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
-   "validas": 1,
-   "descartadas": {}
+   "validas": 0,
+   "descartadas": {
+    "ambito": 1
+   }
   },
   {
    "id": "pg_bm",
@@ -550,13 +555,15 @@
    "tipo": "pagina",
    "nota": "Página de programa vigilada cada día. Pide último año de grado o máster/doctorado en curso. Ciclo primavera-verano: enero-febrero.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
-   "validas": 1,
-   "descartadas": {}
+   "validas": 0,
+   "descartadas": {
+    "ambito": 1
+   }
   },
   {
    "id": "pg_unicef",
@@ -567,13 +574,15 @@
    "tipo": "pagina",
    "nota": "Página de programa vigilada cada día. Todo el año, de 6 a 26 semanas. Importe no verificado.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
-   "validas": 1,
-   "descartadas": {}
+   "validas": 0,
+   "descartadas": {
+    "ambito": 1
+   }
   },
   {
    "id": "pg_fao",
@@ -584,13 +593,15 @@
    "tipo": "pagina",
    "nota": "Página de programa vigilada cada día. Menor de 31 años y estudiante universitario. Convocatorias por oferta.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
-   "validas": 1,
-   "descartadas": {}
+   "validas": 0,
+   "descartadas": {
+    "ambito": 1
+   }
   },
   {
    "id": "pg_cern",
@@ -601,13 +612,15 @@
    "tipo": "pagina",
    "nota": "Página de programa vigilada cada día. Estudiante a tiempo completo con 18 meses de estudios en el campo. El CERN tiene biblioteca, archivo y repositorio de datos. Sin plazas abiertas en la última comprobación.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
-   "validas": 1,
-   "descartadas": {}
+   "validas": 0,
+   "descartadas": {
+    "sin_fecha": 1
+   }
   },
   {
    "id": "pg_cdr",
@@ -617,14 +630,16 @@
    "url": "https://cor.europa.eu/en/about/work-us/traineeships",
    "tipo": "pagina",
    "nota": "Página de programa vigilada cada día. Admite haber completado al menos el 3.er año. Sesión de otoño: 6 ene-31 mar; sesión de primavera: 1 jul-1 oct.",
-   "estado": "error",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:03:21+01:00",
-   "fallos_consecutivos": 1,
-   "error": "FetchError: HTTP 429",
-   "encontradas": 0,
+   "estado": "ok",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
+   "fallos_consecutivos": 0,
+   "error": null,
+   "encontradas": 1,
    "validas": 0,
-   "descartadas": {}
+   "descartadas": {
+    "ambito": 1
+   }
   },
   {
    "id": "pg_ub",
@@ -635,13 +650,15 @@
    "tipo": "pagina",
    "nota": "Página de programa vigilada cada día. Matrícula en grado con 30 ECTS superados. Solicitudes habituales en abril-mayo.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
-   "validas": 1,
-   "descartadas": {}
+   "validas": 0,
+   "descartadas": {
+    "ambito": 1
+   }
   },
   {
    "id": "pg_cern_sti",
@@ -652,13 +669,15 @@
    "tipo": "pagina",
    "nota": "Página de programa vigilada cada día. De 1 a 6 meses. Exige estar matriculado en un grado (técnico, grado o máster). Se publican ofertas por área (Administración, Recursos Humanos, Data Science…); el recopilador lee las ofertas del CERN y esta ficha sirve de recordatorio.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
-   "validas": 1,
-   "descartadas": {}
+   "validas": 0,
+   "descartadas": {
+    "ambito": 1
+   }
   },
   {
    "id": "unjobnet",
@@ -669,8 +688,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -686,14 +705,16 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 4,
-   "validas": 1,
+   "validas": 0,
    "descartadas": {
-    "en_cache": 3
+    "tipo": 1,
+    "ambito": 2,
+    "idioma": 1
    }
   },
   {
@@ -705,8 +726,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -722,14 +743,14 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 4,
    "validas": 0,
    "descartadas": {
-    "en_cache": 4
+    "ambito": 4
    }
   },
   {
@@ -741,15 +762,13 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
-   "encontradas": 1,
+   "encontradas": 0,
    "validas": 0,
-   "descartadas": {
-    "en_cache": 1
-   }
+   "descartadas": {}
   },
   {
    "id": "erala",
@@ -760,14 +779,14 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
    "validas": 0,
    "descartadas": {
-    "en_cache": 1
+    "tipo": 1
    }
   },
   {
@@ -779,8 +798,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -796,13 +815,15 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
-   "encontradas": 0,
+   "encontradas": 1,
    "validas": 0,
-   "descartadas": {}
+   "descartadas": {
+    "ambito": 1
+   }
   },
   {
    "id": "eurosciencejobs",
@@ -813,8 +834,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -830,8 +851,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -847,8 +868,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -864,8 +885,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -881,8 +902,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -898,8 +919,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -915,14 +936,16 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 3,
-   "validas": 1,
+   "validas": 0,
    "descartadas": {
-    "en_cache": 2
+    "tipo": 1,
+    "exige_titulo": 1,
+    "idioma": 1
    }
   },
   {
@@ -934,14 +957,14 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
    "validas": 0,
    "descartadas": {
-    "en_cache": 1
+    "ambito": 1
    }
   },
   {
@@ -953,8 +976,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -970,8 +993,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -987,14 +1010,14 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 2,
    "validas": 0,
    "descartadas": {
-    "en_cache": 2
+    "tipo": 2
    }
   },
   {
@@ -1006,14 +1029,14 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 3,
    "validas": 0,
    "descartadas": {
-    "en_cache": 3
+    "no_reconocida": 3
    }
   },
   {
@@ -1025,8 +1048,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -1042,8 +1065,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -1059,14 +1082,14 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
    "validas": 0,
    "descartadas": {
-    "en_cache": 1
+    "ambito": 1
    }
   },
   {
@@ -1078,8 +1101,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -1095,8 +1118,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -1112,8 +1135,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -1129,8 +1152,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -1146,8 +1169,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -1163,14 +1186,15 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 22,
-   "validas": 0,
+   "validas": 1,
    "descartadas": {
-    "en_cache": 22
+    "no_reconocida": 3,
+    "ambito": 18
    }
   },
   {
@@ -1182,14 +1206,14 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 31,
    "validas": 0,
    "descartadas": {
-    "en_cache": 31
+    "tipo": 31
    }
   },
   {
@@ -1201,14 +1225,15 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 9,
    "validas": 0,
    "descartadas": {
-    "en_cache": 9
+    "tipo": 6,
+    "no_remunerada": 3
    }
   },
   {
@@ -1220,8 +1245,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -1237,14 +1262,14 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
    "validas": 0,
    "descartadas": {
-    "en_cache": 1
+    "tipo": 1
    }
   },
   {
@@ -1256,8 +1281,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -1273,14 +1298,14 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 25,
    "validas": 0,
    "descartadas": {
-    "en_cache": 25
+    "tipo": 25
    }
   },
   {
@@ -1292,14 +1317,14 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
    "validas": 0,
    "descartadas": {
-    "en_cache": 1
+    "no_reconocida": 1
    }
   },
   {
@@ -1311,8 +1336,8 @@
    "tipo": "html",
    "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,
@@ -1328,14 +1353,15 @@
    "tipo": "html",
    "nota": "Convocatoria anual (mayo-junio); requisitos en el BOPB. Pasada de manual a automática el 2026-12-07; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 7,
-   "validas": 3,
+   "validas": 0,
    "descartadas": {
-    "caducada": 4
+    "caducada": 4,
+    "sin_fecha": 3
    }
   },
   {
@@ -1347,13 +1373,15 @@
    "tipo": "pagina",
    "nota": "Se solicitan a través de la oficina de relaciones internacionales de tu universidad; incluye recién titulados. Pasada de manual a automática el 2026-12-07; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 1,
-   "validas": 1,
-   "descartadas": {}
+   "validas": 0,
+   "descartadas": {
+    "ambito": 1
+   }
   },
   {
    "id": "ifla_libjobs",
@@ -1364,8 +1392,8 @@
    "tipo": "html",
    "nota": "Archivo de la lista de correo. Pasada de manual a automática el 2026-12-07; dirección sin verificar.",
    "estado": "ok",
-   "ultima_lectura": "2026-12-07T02:32:55+01:00",
-   "ultimo_ok": "2026-12-07T02:32:55+01:00",
+   "ultima_lectura": "2026-12-07T13:55:28+01:00",
+   "ultimo_ok": "2026-12-07T13:55:28+01:00",
    "fallos_consecutivos": 0,
    "error": null,
    "encontradas": 0,

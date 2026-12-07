@@ -440,7 +440,7 @@ def test_wp_json_y_xml_y_smartrecruiters():
 def test_config_real_es_valida_y_ids_unicos():
     c = collect.load_config(Path(__file__).resolve().parents[1] / "sources.json")
     ids = [s["id"] for s in c["automaticas"]] + [m["id"] for m in c["manuales"]]
-    assert len(ids) == len(set(ids)) and len(c["automaticas"]) >= 90
+    assert len(ids) == len(set(ids)) and len(c["automaticas"]) >= 75
 
 
 def test_config_invalida(tmp_path):

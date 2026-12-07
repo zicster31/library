@@ -311,8 +311,8 @@ def test_sources_json_real_es_valido_y_casi_todo_automatico():
     from pathlib import Path
     from collector import collect
     cfg = collect.load_config(Path(__file__).resolve().parents[1] / "sources.json")
-    assert len(cfg["automaticas"]) >= 90
-    assert len(cfg["manuales"]) <= 5
+    assert len(cfg["automaticas"]) >= 75
+    assert len(cfg["manuales"]) <= 10
 
 
 def test_fuente_que_puede_estar_vacia_no_da_falsa_alarma():

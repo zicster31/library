@@ -3,70 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portal de prácticas</title>
+  <title>Radar de prácticas</title>
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#4b57b8">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234b57b8'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23e6c35c' stroke='%231f2236' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234b57b8'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23e6c35c' stroke='%23232639' stroke-width='2.5'/%3E%3C/svg%3E">
   <script>
-    /* Aplica el tema antes de pintar para evitar el parpadeo. */
-    (function () {
-      try {
-        var t = localStorage.getItem('portal-practicas-theme');
-        if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', t);
-      } catch (e) {}
-    })();
+    (function () { try { var t = localStorage.getItem('portal-practicas-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {} })();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body data-root="./" data-page="home">
-  <a class="skip" href="#main">Saltar al contenido</a>
-  <div class="shell">
-    <div id="site-header">
-      <header class="site-header">
-        <div class="hero-top">
-          <span class="hero-kicker"><i aria-hidden="true"></i>Rastreo diario</span>
-          <div class="controls">
-            <button class="icon-btn" id="theme-btn" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
-              </svg>
-            </button>
-          </div>
-        </div>
-        <div class="hero-body">
-          <a class="brand" href="#nuevas">
-            <span class="brand-title">Portal de <em>prácticas</em>
-              <small>Gestión de la Información y Documentación Digital</small>
-            </span>
-          </a>
-          <div class="hero-sticker" id="hero-sticker" aria-live="polite" hidden></div>
-        </div>
-      </header>
-      <nav class="nav" id="nav" aria-label="Secciones"></nav>
-    </div>
-    <div class="frame">
-      <main id="main" tabindex="-1">
-        <noscript><p class="notice">Esta página necesita JavaScript para mostrar las ofertas.</p></noscript>
-        <p class="lead" id="lead"></p>
-        <div id="view"><p class="meta-line">Cargando…</p></div>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
 
-        <h2>Copia de seguridad</h2>
-        <p>Tus marcas (guardadas, aplicadas y descartadas) se guardan solo en este navegador. Descárgalas de vez en cuando por si borras los datos del navegador, o para pasarlas a otro equipo.</p>
-        <div class="backup-row">
-          <button class="btn secondary" id="export-btn" type="button">Exportar mis marcas</button>
-          <button class="btn secondary" id="import-btn" type="button">Importar marcas</button>
-          <input class="visually-hidden" id="import-file" type="file" accept="application/json,.json" tabindex="-1" aria-label="Archivo de marcas a importar">
-        </div>
-      </main>
+
+<header class="top">
+  <div class="top-in">
+    <div class="bar">
+      <div class="mark"><i></i><span id="live">Actualizado</span></div>
+      <div class="tools">
+        <button class="chip-btn" id="btn-marks" type="button">Mis marcas</button>
+        <button class="chip-btn" id="btn-theme" type="button" aria-label="Cambiar entre claro y oscuro">Tema</button>
+      </div>
     </div>
-    <div id="site-footer"><footer class="site-footer" id="footer"></footer></div>
+    <div class="hero">
+      <div>
+        <h1>Radar de <em>prácticas</em></h1>
+        <p>Prácticas, becas y traineeships remunerados para quien estudia Información y Documentación. Se rastrean cada día; tú solo decides.</p>
+      </div>
+      <div class="sticker" id="sticker" aria-live="polite"></div>
+    </div>
   </div>
-  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-  <script src="assets/js/app.js"></script>
+</header>
+
+
+<nav class="nav" aria-label="Secciones"><div class="nav-in" id="nav"></div></nav>
+
+
+<main id="main" tabindex="-1">
+  <div id="view"></div>
+</main>
+
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-in" role="dialog" aria-modal="true" aria-labelledby="sheet-t">
+    <h2 class="h" id="sheet-t">Mis marcas</h2>
+    <p class="sub" style="margin:0">Se guardan solo en este navegador. Copia el texto para llevarlo a otro equipo, o pega aquí el de otro y pulsa Importar.</p>
+    <label for="marks-text" class="sub" style="margin:0">Marcas en formato JSON</label>
+    <textarea id="marks-text" spellcheck="false"></textarea>
+    <div class="row">
+      <button class="b go" id="marks-copy" type="button">Copiar</button>
+      <button class="b" id="marks-import" type="button">Importar</button>
+      <button class="b" id="marks-close" type="button" style="margin-left:auto">Cerrar</button>
+    </div>
+    <p class="sub" id="marks-msg" style="margin:0" aria-live="polite"></p>
+  </div>
+</div>
+
+
+
+<script src="assets/js/app.js"></script>
 </body>
 </html>

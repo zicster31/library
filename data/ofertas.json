@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-07T01:12:21+01:00",
+ "generado": "2026-12-07T01:43:15+01:00",
  "fecha": "2026-12-07",
- "total": 59,
+ "total": 63,
  "ofertas": [
   {
    "id": "83eaae71abbb",
@@ -784,6 +784,60 @@
    "ultima_vez": "2026-12-07"
   },
   {
+   "id": "ca77ac1c09f5",
+   "titulo": "Convocatòria de la 10a Beca de Recerca Local del Masnou",
+   "url": "https://xam.diba.cat/news/2024/02/21/convocatoria-de-10a-beca-de-recerca-local-del-masnou",
+   "institucion": "Diputació de Barcelona",
+   "lugar": "Malgrat de Mar, Sant Just Desvern…",
+   "ubicacion": "cataluna",
+   "tipo": "beca",
+   "ambitos": [
+    "Archivos",
+    "Documentación",
+    "Preservación digital",
+    "Patrimonio y museos"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": "3.000 €",
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Demana una contrasenya nova Inici Temes Accés i consulta Avaluació i Tria Beques i premis Descripció i instruments de descripció Digitalització e-Administració Exposicions Identificació i Classificació Ingrés de fons Instal·lacions d'arxiu Presentacions Restauració Comunitat de la Xarxa d'Arxius Municipals Inici…",
+   "fuente": "xam_diba",
+   "fuente_nombre": "Diputació de Barcelona · becas en archivos municipales (XAM)",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "31b374383b0b",
+   "titulo": "Convocatòria de la 9a Beca de Recerca Local del Masnou",
+   "url": "https://xam.diba.cat/news/2022/04/08/convocatoria-de-9a-beca-de-recerca-local-del-masnou",
+   "institucion": "Diputació de Barcelona",
+   "lugar": "Malgrat de Mar, Sant Just Desvern…",
+   "ubicacion": "cataluna",
+   "tipo": "beca",
+   "ambitos": [
+    "Archivos",
+    "Documentación",
+    "Preservación digital",
+    "Patrimonio y museos"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": "3.000 €",
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Demana una contrasenya nova Inici Temes Accés i consulta Avaluació i Tria Beques i premis Descripció i instruments de descripció Digitalització e-Administració Exposicions Identificació i Classificació Ingrés de fons Instal·lacions d'arxiu Presentacions Restauració Comunitat de la Xarxa d'Arxius Municipals Inici…",
+   "fuente": "xam_diba",
+   "fuente_nombre": "Diputació de Barcelona · becas en archivos municipales (XAM)",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
+  },
+  {
    "id": "1e4c9c676c52",
    "titulo": "Corporate support jobs",
    "url": "https://careers.ema.europa.eu/go/Corporate-support-jobs/4015001/",
@@ -906,6 +960,57 @@
    "fuente": "ema",
    "fuente_nombre": "EMA · traineeships",
    "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "b02634371054",
+   "titulo": "Erasmus+ · prácticas para estudiantes y recién titulados",
+   "url": "https://erasmus-plus.ec.europa.eu/es/opportunities/individuals/students/traineeships-abroad-for-students",
+   "institucion": "Erasmus+ / SEPIE / tu universidad",
+   "lugar": "Países participantes",
+   "ubicacion": "internacional",
+   "tipo": "practicas",
+   "ambitos": [
+    "General (revisar si encaja)"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "abierta",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Prácticas para estudiantes en el extranjero Visión general Erasmus+ apoya la realización de períodos de prácticas (laborales u otro tipo de formación) en el extranjero para los estudiantes de ciclo corto, grado, máster o doctorado matriculados en centros de enseñanza superior de los países del programa. También pueden…",
+   "fuente": "pg_erasmus_practicas",
+   "fuente_nombre": "Erasmus+ · prácticas para estudiantes y recién titulados",
+   "primera_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07"
+  },
+  {
+   "id": "065a19d6ffee",
+   "titulo": "Es reprenen les 2 beques de col·laboració per dos arxius de la Xarxa d’Arxius Municipals",
+   "url": "https://xam.diba.cat/news/2025/06/03/es-reprenen-les-2-beques-de-col-laboracio-per-dos-arxius-de-xarxa-d-arxius-municipal",
+   "institucion": "Diputació de Barcelona",
+   "lugar": "Malgrat de Mar, Sant Just Desvern…",
+   "ubicacion": "cataluna",
+   "tipo": "beca",
+   "ambitos": [
+    "Archivos",
+    "Documentación",
+    "Preservación digital",
+    "Patrimonio y museos"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Demana una contrasenya nova Inici Temes Accés i consulta Avaluació i Tria Beques i premis Descripció i instruments de descripció Digitalització e-Administració Exposicions Identificació i Classificació Ingrés de fons Instal·lacions d'arxiu Presentacions Restauració Comunitat de la Xarxa d'Arxius Municipals Inici…",
+   "fuente": "xam_diba",
+   "fuente_nombre": "Diputació de Barcelona · becas en archivos municipales (XAM)",
+   "primera_vez": "2026-12-07",
    "ultima_vez": "2026-12-07"
   },
   {

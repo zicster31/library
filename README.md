@@ -21,7 +21,8 @@ Cada oferta tiene tres botones: **Descartar**, **Guardar** y **Aplicado**. La of
 **Límites que conviene conocer**
 
 - No existe una fuente única con «todas» las ofertas. El recopilador combina el **BOE** (convocatorias de becas de una lista de organismos estatales reconocidos —Cortes, CSIC, INE, Ministerio de Cultura, museos nacionales…— y las que mencionan Cataluña), varios portales con API o web legible y una lista de **convocatorias manuales** (pestaña *Fuentes*) para las instituciones que no se pueden leer automáticamente.
-- Las fuentes se escribieron **sin poder probarlas en vivo** (el entorno donde se crearon no tenía acceso a esas webs). La primera ejecución dirá cuáles funcionan: la pestaña **Fuentes → «Fuentes que no se han podido leer»** muestra el error de cada una y, si fallan 3 días seguidos, avisa.
+- Hay unas **76 fuentes automáticas**, unas pocas **convocatorias manuales** y una lista de **portales** para consultar a mano (todo en la pestaña **Fuentes**). Algunas webs bloquean los servidores de GitHub (HTTP 403), prohíben a los robots en su `robots.txt` o necesitan JavaScript: esas no se pueden leer y por eso están como enlaces manuales. La pestaña **Fuentes → «Fuentes que no se han podido leer»** muestra el error de cada una y avisa si fallan 3 días seguidos.
+- **Pausa automática:** una fuente que falla 7 días seguidos se pausa y se reintenta solo una vez por semana (`python collector/collect.py --solo ID` la fuerza).
 - Cuando el plazo viene dado en «días hábiles» (BOE) o la fecha no trae año, se calcula y aparece con «≈» (con 3 días de gracia antes de retirarla, por festivos locales). Confírmala siempre en la convocatoria.
 - Si no se detecta ninguna fecha, la oferta muestra «No indicada»; «Sin fecha límite» se reserva para convocatorias abiertas todo el año.
 - `data/cache_descartadas.json` recuerda 30 días las páginas ya descartadas por reglas estables (no remunerada, exige título…) para no volver a descargarlas.
@@ -54,7 +55,7 @@ Son útiles, pero no se leen automáticamente (listan sobre todo empleo, tienen 
 
 1. Mira el mensaje en **Fuentes**. Los errores típicos: `HTTP 403` (la web bloquea bots), `sin resultados` (la web cambió de maquetación) o `robots.txt no permite…` (el recopilador respeta robots.txt).
 2. Abre la web de la fuente y comprueba si la dirección sigue siendo válida.
-3. Edita `collector/sources.json`: cambia la `url`, o añade `"activa": false` para apagarla, o muévela a `manuales`.
+3. Edita `collector/sources.json`: cambia la `url`, o añade `"activa": false` para apagarla, o muévela a `manuales` (convocatorias con su ventana de meses) o a `portales` (enlaces de búsqueda a mano, agrupados por categoría).
 4. Para depurar una sola fuente en tu ordenador: `python collector/collect.py --solo bsc`.
 
 ## Añadir una fuente
@@ -75,15 +76,15 @@ En `collector/sources.json`, dentro de `automaticas`:
 }
 ```
 
-Tipos disponibles: `html` (listado de enlaces + página de detalle), `pagina` (vigila una página de programa y la analiza como una sola oferta), `rss`, `wp_json` (WordPress), `smartrecruiters` (campo `empresa`), `xml` y `boe`. Opciones útiles: `tipo_por_defecto`, `ambito_por_defecto`, `remunerada: true`, `abierta_todo_el_ano: true`, `requiere_fecha`, `max_detalle`.
+Tipos disponibles: `html` (listado de enlaces + página de detalle), `pagina` (vigila una página de programa y la analiza como una sola oferta), `rss`, `wp_json` (WordPress), `smartrecruiters` (campo `empresa`), `xml` y `boe`. Opciones útiles: `puede_estar_vacia` (lista de empleo que a veces no tiene prácticas: no da falsa alarma), `solo_reconocidas`, `prioritaria`, `tipo_por_defecto`, `ambito_por_defecto`, `remunerada: true`, `abierta_todo_el_ano: true`, `requiere_fecha`, `max_detalle`.
 `ubicacion` puede ser `cataluna`, `espana` o `internacional`.
 
 ## Estructura
 
 ```
-index.html, assets/        la web (estilo del Portal CORA)
+index.html, assets/        la web (estilo «neobrutalismo suave»: tipografías Bricolage Grotesque, Instrument Sans y DM Mono; paleta en variables CSS al principio de `assets/css/style.css`)
 data/ofertas.json          ofertas vigentes (lo escribe el recopilador)
-data/estado_fuentes.json   estado de las fuentes + convocatorias manuales
+data/estado_fuentes.json   estado de las fuentes + convocatorias manuales + portales
 collector/                 recopilador en Python, sources.json y pruebas
 .github/workflows/         ejecución diaria + despliegue en Pages
 ```

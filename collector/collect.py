@@ -53,6 +53,8 @@ DIAS_MAX_SIN_FECHA_ACUMULATIVA = 60   # BOE: ofertas sin fecha, desde que se vie
 DIAS_MAX_SIN_FECHA_OTRAS = 45         # resto: desde la última vez que la fuente las listó
 MARGEN_FECHA_APROX = 3                # días extra de gracia si la fecha se calculó (festivos locales)
 DIAS_CACHE_DESCARTADAS = 30
+PAUSA_FALLOS = 7                      # tras tantos fallos seguidos, la fuente se pausa…
+PAUSA_DIAS = 7                        # …y solo se reintenta una vez por semana (--solo la fuerza)
 MOTIVOS_CACHEABLES = {"exige_titulo", "no_remunerada", "idioma", "ambito", "tipo", "no_reconocida"}
 
 
@@ -326,6 +328,19 @@ def run(cfg: dict, prev_ofertas: dict, prev_estado: dict, http: Http, today: dat
                 statuses.append({**base, "estado": "desactivada", "ultima_lectura": None, "ultimo_ok": None, "fallos_consecutivos": 0,
                                  "error": None, "encontradas": 0, "validas": 0, "descartadas": {}})
             continue
+
+        # una fuente que lleva días caída no merece 3 reintentos diarios: se reintenta cada PAUSA_DIAS
+        if (not (solo and sid in solo) and old.get("ultima_lectura")
+                and int(old.get("fallos_consecutivos", 0)) >= PAUSA_FALLOS
+                and old.get("estado") in ("error", "sin_resultados")):
+            try:
+                ult = date.fromisoformat(str(old["ultima_lectura"])[:10])
+            except ValueError:
+                ult = None
+            if ult and 0 <= (today - ult).days < PAUSA_DIAS:
+                statuses.append({**old, **{k: base[k] for k in ("nombre", "institucion", "ubicacion", "url", "tipo", "nota")}})
+                kept[sid] = prev_by_src.get(sid, [])
+                continue
 
         known = {o["url"] for o in prev_by_src.get(sid, [])} | set(cache)
         prev_known = {o["url"]: o for o in prev_by_src.get(sid, [])}

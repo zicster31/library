@@ -327,3 +327,24 @@ def test_fuente_que_puede_estar_vacia_no_da_falsa_alarma():
     src2 = dict(src, puede_estar_vacia=False)
     _, estados2 = collect.run({"automaticas": [src2], "manuales": []}, {}, {}, http, date(2026, 12, 6))[:2]
     assert estados2[0]["estado"] == "sin_resultados"
+
+
+def test_fuente_caida_mucho_tiempo_se_pausa_y_se_reintenta_a_la_semana():
+    from datetime import date
+    from collector import collect
+    from collector.tests.test_collector import FakeHttp
+    src = _src_prio(id="caida", url="https://caida.test/")
+    cfg = {"automaticas": [src], "manuales": []}
+    old = {"fuentes": [{"id": "caida", "estado": "error", "fallos_consecutivos": 7, "error": "HTTP 403",
+                        "ultima_lectura": "2026-12-06T08:30:00+01:00", "ultimo_ok": None, "encontradas": 0, "validas": 0,
+                        "descartadas": {}}]}
+    http = FakeHttp({"caida.test": "<html></html>"})
+    _, estados = collect.run(cfg, {}, old, http, date(2026, 12, 7))[:2]
+    assert http.calls == []                               # pausada: ni se pide
+    assert estados[0]["fallos_consecutivos"] == 7         # y su historial no cambia
+    http2 = FakeHttp({"caida.test": "<html></html>"})
+    collect.run(cfg, {}, old, http2, date(2026, 12, 14))  # pasada una semana: se reintenta
+    assert http2.calls
+    http3 = FakeHttp({"caida.test": "<html></html>"})
+    collect.run(cfg, {}, old, http3, date(2026, 12, 7), {"caida"})  # --solo la fuerza
+    assert http3.calls

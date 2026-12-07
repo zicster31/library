@@ -677,6 +677,7 @@
   }
 
   function manualSection(st) {
+    if (!Array.isArray(st.manuales) || !st.manuales.length) return h('div');
     return h('div', null,
       h('h2', { text: 'Convocatorias a revisar manualmente' }),
       h('p', { text: 'Instituciones que no se pueden leer de forma automática (convocatorias anuales, portales cerrados). Las fechas son orientativas: confírmalas siempre en la web oficial.' }),

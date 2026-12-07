@@ -213,11 +213,11 @@
       "ubicacion": "internacional",
       "lugar": "Internacional",
       "tipo": "html",
-      "url": "https://sils.unc.edu/careers/jobs-internships",
+      "url": "https://sils.unc.edu/careers",
       "solo_reconocidas": true,
       "max_detalle": 30,
       "detalle_todos": false,
-      "nota": "Lista de empleo: solo se aceptan prácticas de instituciones/bibliotecas de primer nivel. Dirección sin verificar."
+      "nota": "Dirección corregida el 2026-12-07 (la anterior daba 404). Sin verificar."
     },
     {
       "id": "sla_jobs",
@@ -252,11 +252,11 @@
       "ubicacion": "internacional",
       "lugar": "Internacional",
       "tipo": "html",
-      "url": "https://eu-careers.europa.eu/en/job-opportunities",
+      "url": "https://eu-careers.europa.eu/en/trainee",
       "solo_reconocidas": true,
       "max_detalle": 30,
       "detalle_todos": false,
-      "nota": "Dirección actualizada el 2026-12-07 (la anterior daba 404). Sin verificar."
+      "nota": "Dirección corregida el 2026-12-07 (la anterior daba 404): sección de prácticas de EU Careers. Sin verificar."
     },
     {
       "id": "ufi_vacantes",
@@ -507,7 +507,7 @@
       "ubicacion": "internacional",
       "lugar": "Bruselas",
       "tipo": "pagina",
-      "url": "https://www.nato.int/cps/en/natohq/71194.htm",
+      "url": "https://www.nato.int/en/work-with-us/careers/internship-programme",
       "prioritaria": true,
       "tipo_por_defecto": "practicas",
       "nota": "Página de programa vigilada cada día. Una convocatoria al año (abril-mayo) para empezar en marzo o septiembre del año siguiente. Mín. 21 años; 2 años de universidad completados."
@@ -617,7 +617,7 @@
       "ubicacion": "internacional",
       "lugar": "Luxemburgo",
       "tipo": "pagina",
-      "url": "https://eu-careers.europa.eu/en/trainee/traineeships-court-auditors",
+      "url": "https://www.eca.europa.eu/en/traineeships",
       "prioritaria": true,
       "tipo_por_defecto": "practicas",
       "nota": "Página de programa vigilada cada día. Admite título o al menos 4 semestres cursados. Inicio el 1 de abril y el 1 de octubre; plazos no verificados."
@@ -952,7 +952,7 @@
       "ubicacion": "internacional",
       "lugar": "Nueva Zelanda",
       "tipo": "html",
-      "url": "https://lianza.org.nz/professional-development/opportunities/vacancies",
+      "url": "https://www.lianza.org.nz/vacancies/",
       "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
       "max_detalle": 10,
       "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
@@ -1436,67 +1436,84 @@
       "nota": "Fuente automática añadida a partir de la lista de portales; dirección sin verificar.",
       "solo_reconocidas": true,
       "puede_estar_vacia": true
-    }
-  ],
-  "manuales": [
+    },
     {
-      "id": "m_xam",
+      "id": "xam_diba",
       "nombre": "Diputació de Barcelona · becas en archivos municipales (XAM)",
       "institucion": "Diputació de Barcelona",
       "ubicacion": "cataluna",
       "lugar": "Malgrat de Mar, Sant Just Desvern…",
-      "url": "https://xam.diba.cat/",
-      "admite_estudiantes": "depende",
-      "remunerada": "Beca dotada (9 meses, 25 h/semana)",
-      "meses": [
-        5,
-        6
+      "tipo": "html",
+      "url": "https://xam.diba.cat/set/all/list?topic=1441",
+      "incluir_regex": "(?i)beca|beques|pr[aà]ctiques",
+      "ambito_por_defecto": [
+        "Archivos"
       ],
-      "idiomas": "No indicado",
-      "nota": "Convocatoria anual (mayo-junio). Requisitos en el BOPB: compruébalos."
+      "max_detalle": 15,
+      "puede_estar_vacia": true,
+      "nota": "Convocatoria anual (mayo-junio); requisitos en el BOPB. Pasada de manual a automática el 2026-12-07; dirección sin verificar."
     },
     {
-      "id": "m_erasmus_practicas",
+      "id": "pg_erasmus_practicas",
       "nombre": "Erasmus+ · prácticas para estudiantes y recién titulados",
-      "institucion": "SEPIE / tu universidad",
+      "institucion": "Erasmus+ / SEPIE / tu universidad",
       "ubicacion": "internacional",
       "lugar": "Países participantes",
-      "url": "https://sepie.es/",
-      "admite_estudiantes": "si",
-      "remunerada": "Ayuda mensual según país (importe no verificado)",
-      "meses": [],
-      "idiomas": "Según destino",
-      "nota": "Se solicitan a través de la oficina de relaciones internacionales de tu universidad. Permite hacer prácticas en bibliotecas, archivos y otras instituciones europeas, incluso tras graduarse. Dime tu universidad y añado su convocatoria."
+      "tipo": "pagina",
+      "url": "https://erasmus-plus.ec.europa.eu/es/opportunities/individuals/students/traineeships-abroad-for-students",
+      "prioritaria": true,
+      "tipo_por_defecto": "practicas",
+      "abierta_todo_el_ano": true,
+      "nota": "Se solicitan a través de la oficina de relaciones internacionales de tu universidad; incluye recién titulados. Pasada de manual a automática el 2026-12-07; dirección sin verificar."
+    },
+    {
+      "id": "ifla_libjobs",
+      "nombre": "IFLA · lista LIBJOBS (archivo)",
+      "institucion": "IFLA LIBJOBS",
+      "ubicacion": "internacional",
+      "lugar": "Internacional",
+      "tipo": "html",
+      "url": "https://mail.iflalists.org/wws/arc/libjobs/",
+      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
+      "max_detalle": 10,
+      "solo_reconocidas": true,
+      "puede_estar_vacia": true,
+      "nota": "Archivo de la lista de correo. Pasada de manual a automática el 2026-12-07; dirección sin verificar."
+    },
+    {
+      "id": "iwetel",
+      "nombre": "IWETEL · lista de correo (archivo)",
+      "institucion": "IWETEL (RedIRIS)",
+      "ubicacion": "espana",
+      "lugar": "España",
+      "tipo": "html",
+      "url": "https://listserv.rediris.es/cgi-bin/wa?A0=IWETEL",
+      "incluir_regex": "(?i)\\binterns?(?:hips?)?\\b|trainee|placement|fellowship|becari|\\bbecas?\\b|pr[aà]ctiques|pr[aá]cticas",
+      "ambito_por_defecto": [
+        "Documentación"
+      ],
+      "max_detalle": 10,
+      "puede_estar_vacia": true,
+      "nota": "Archivo de la lista de correo; puede exigir suscripción. Pasada de manual a automática el 2026-12-07; dirección sin verificar."
     }
   ],
+  "manuales": [],
   "portales": [
-    {
-      "id": "p_ifla_libjobs_lista_de_correo",
-      "nombre": "IFLA – LIBJOBS (lista de correo)",
-      "url": "https://mail.iflalists.org/wws/arc/libjobs/",
-      "categoria": "Bibliotecas y documentación",
-      "pais": "Internacional"
-    },
     {
       "id": "p_bak_jobinfo_lista_de_correo",
       "nombre": "BAK_jobinfo (lista de correo)",
       "url": "https://listserv.zib.de/mailman/listinfo/bak_jobinfo",
       "categoria": "Bibliotecas y documentación",
-      "pais": "Alemania (alemán)"
+      "pais": "Alemania (alemán)",
+      "nota": "Lista en alemán/sueco: el filtro de idioma descartaría casi todo."
     },
     {
       "id": "p_biblist_lista_de_correo",
       "nombre": "BIBLIST (lista de correo)",
       "url": "https://segate.sunet.se/cgi-bin/wa?A0=BIBLIST",
       "categoria": "Bibliotecas y documentación",
-      "pais": "Suecia"
-    },
-    {
-      "id": "p_iwetel_lista_de_correo",
-      "nombre": "IWETEL (lista de correo)",
-      "url": "https://www.rediris.es/list/info/iwetel.html.es",
-      "categoria": "España y Cataluña",
-      "pais": "España"
+      "pais": "Suecia",
+      "nota": "Lista en alemán/sueco: el filtro de idioma descartaría casi todo."
     }
   ]
 }

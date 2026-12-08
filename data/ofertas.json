@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-07T21:59:25+01:00",
- "fecha": "2026-12-07",
+ "generado": "2026-12-08T18:41:22+01:00",
+ "fecha": "2026-12-08",
  "reglas": "7",
  "total": 7,
  "ofertas": [
@@ -28,7 +28,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-07"
+   "ultima_vez": "2026-12-08"
   },
   {
    "id": "d9821915a1f8",
@@ -54,7 +54,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-07"
+   "ultima_vez": "2026-12-08"
   },
   {
    "id": "5d91c4952e24",
@@ -80,7 +80,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-07"
+   "ultima_vez": "2026-12-08"
   },
   {
    "id": "482a00e5adee",
@@ -105,7 +105,7 @@
    "fuente": "docuweb",
    "fuente_nombre": "Docuweb · becas",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-07"
+   "ultima_vez": "2026-12-08"
   },
   {
    "id": "29275702113d",
@@ -130,7 +130,7 @@
    "fuente": "dpc_jobs",
    "fuente_nombre": "Digital Preservation Coalition · vacantes",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-07"
+   "ultima_vez": "2026-12-08"
   },
   {
    "id": "969bad69acd8",
@@ -154,7 +154,7 @@
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-07"
+   "ultima_vez": "2026-12-08"
   },
   {
    "id": "28da4e70f67e",
@@ -180,7 +180,7 @@
    "fuente": "stage4eu",
    "fuente_nombre": "Stage4EU",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-07"
+   "ultima_vez": "2026-12-08"
   }
  ]
 }

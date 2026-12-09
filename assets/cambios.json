@@ -44,5 +44,24 @@
    "La web pasa a ser el Radar de prácticas: calendario, filtros, atajos de teclado, Mis marcas, Fuentes, Portales y esta pestaña Cambios",
    "Lee los datos de data/ y migra las marcas de la versión anterior"
   ]
+ },
+ {
+  "pr": "#9",
+  "titulo": "Precisión de las ofertas",
+  "items": [
+   "Solo cuentan anuncios concretos cuyo título dice práctica, beca o traineeship (fuera menús, portales e índices)",
+   "El ámbito se busca en el título y el arranque del texto; áreas afines en instituciones de primer nivel",
+   "Las páginas de programa solo cuentan con plazo futuro; fuera graduate schemes y EMA; Docuweb por WordPress",
+   "Al cambiar las reglas se reevalúa todo lo anterior"
+  ]
+ },
+ {
+  "pr": "#10",
+  "titulo": "Añadir oferta propia",
+  "items": [
+   "Nueva pestaña «+ Añadir oferta»: enlace, título, fecha límite con calendario, nacional/internacional y pagada o no",
+   "Al crearla pasa a Guardadas, sale en el Calendario y se puede exportar e importar con Mis marcas",
+   "Detecta enlaces repetidos y tiene botón Eliminar con Deshacer"
+  ]
  }
 ]

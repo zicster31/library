@@ -2,12 +2,12 @@
 function start(DATA){
 "use strict";
 var KEY="radar-practicas-v2", TH="portal-practicas-theme", OLD="portal-practicas-v1";
-var TIPO={practicas:"Prácticas",beca:"Beca",traineeship:"Traineeship",internship:"Internship"};
+var TIPO={practicas:"Prácticas",beca:"Beca",traineeship:"Traineeship",internship:"Internship",propia:"Añadida por ti"};
 var UBI={cataluna:"Cataluña",espana:"España",internacional:"Internacional"};
 var IDI={es:"Español",ca:"Catalán",en:"Inglés"};
 var MES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 var MESL=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
-var TABS=[["nuevas","Nuevas"],["guardadas","Guardadas"],["aplicadas","Aplicadas"],["descartadas","Descartadas"],["calendario","Calendario"],["fuentes","Fuentes"],["portales","Portales"],["cambios","Cambios"]];
+var TABS=[["nuevas","Nuevas"],["guardadas","Guardadas"],["aplicadas","Aplicadas"],["descartadas","Descartadas"],["anadir","+ Añadir oferta"],["calendario","Calendario"],["fuentes","Fuentes"],["portales","Portales"],["cambios","Cambios"]];
 var S={tab:"nuevas",q:"",f:{ambito:"",ubi:"",tipo:"",idioma:"",req:"",orden:"fecha"},chips:{},pq:"",pcat:"",focus:-1,marks:{},undo:null};
 
 function $(id){return document.getElementById(id)}
@@ -20,6 +20,7 @@ var NOW=new Date(), TODAY=new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate(
 function pd(iso){var p=iso.split("-");return new Date(+p[0],+p[1]-1,+p[2])}
 function days(o){if(!o.fecha_limite)return null;var d=Math.round((pd(o.fecha_limite)-TODAY)/864e5);return d}
 function expired(o){var d=days(o);if(d===null)return false;return d+(o.fecha_aprox?3:0)<0}
+function iso(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
 function fdate(iso){var d=pd(iso);return d.getDate()+" de "+MESL[d.getMonth()]+" de "+d.getFullYear()}
 
 /* ---------- marcas ---------- */
@@ -28,13 +29,22 @@ function load(){
     else{var old=JSON.parse(localStorage.getItem(OLD)||"null");
       if(old&&old.items)Object.keys(old.items).forEach(function(id){var it=old.items[id];if(it&&["guardada","aplicada","descartada"].indexOf(it.estado)>=0&&it.oferta)S.marks[id]={e:it.estado,t:Date.parse(it.fecha)||Date.now(),o:it.oferta}});
       if(Object.keys(S.marks).length)save()}}catch(e){}
-  /* una oferta marcada sigue visible aunque el robot ya no la encuentre */
+  restore();
+}
+/* una oferta marcada sigue visible aunque el robot ya no la encuentre */
+function restore(){
   var have={};OF.forEach(function(o){have[o.id]=1});
-  Object.keys(S.marks).forEach(function(id){var m=S.marks[id];if(m&&m.o&&!have[id])OF.push(m.o)});
+  Object.keys(S.marks).forEach(function(id){var m=S.marks[id];if(m&&m.o&&!have[id]){have[id]=1;OF.push(m.o)}});
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S.marks))}catch(e){}}
 function mark(id,estado){
   var prev=S.marks[id]?JSON.parse(JSON.stringify(S.marks[id])):null, cur=S.marks[id];
+  var own=OF.filter(function(x){return x.id===id})[0];
+  if(cur&&cur.e===estado&&own&&own.propia){
+    /* una oferta añadida por ti no tiene «Nuevas» a la que volver: vuelve a Guardadas */
+    if(estado==="guardada"){toast("Ya está en Guardadas");return}
+    S.marks[id]=Object.assign({},cur,{e:"guardada",t:Date.now()});save();render();
+    toast("Vuelve a Guardadas",function(){S.marks[id]=prev;save();render()});return}
   if(cur&&cur.e===estado){delete S.marks[id];toast("Vuelve a Nuevas",function(){S.marks[id]=prev;save();render()})}
   else{S.marks[id]=Object.assign({},cur||{},{e:estado,t:Date.now(),o:OF.filter(function(x){return x.id===id})[0]||(cur&&cur.o)});toast({guardada:"Guardada",aplicada:"Marcada como aplicada",descartada:"Descartada"}[estado],function(){if(prev)S.marks[id]=prev;else delete S.marks[id];save();render()})}
   save();render();
@@ -48,7 +58,7 @@ function listFor(tab){
   var est={guardadas:"guardada",aplicadas:"aplicada",descartadas:"descartada"}[tab];
   return OF.filter(function(o){
     var m=S.marks[o.id];
-    if(tab==="nuevas"){if(m||expired(o))return false}
+    if(tab==="nuevas"){if(m||expired(o)||o.propia)return false}
     else{if(!m||m.e!==est)return false}
     return true;
   });
@@ -101,7 +111,7 @@ function card(o,i){
   var due="";
   if(d!==null){var txt=ex?"Caducada":d<=0?"Cierra hoy":d===1?"Cierra mañana":"Quedan "+d+" d";due='<span class="due '+(ex?"":d<=7?"hot":d<=14?"soon":"")+'">'+txt+"</span>"}
   else if(o.fecha_estado==="abierta")due='<span class="due">Abierta</span>';
-  var pago=o.remunerada==="si"?(o.importe?esc(o.importe)+"<small>Remunerada</small>":"Remunerada"):"Sin confirmar<small>Importe sin comprobar</small>";
+  var pago=o.remunerada==="si"?(o.importe?esc(o.importe)+"<small>Remunerada</small>":"Remunerada"):o.remunerada==="no"?"No remunerada<small>Indicado por ti</small>":"Sin confirmar<small>Importe sin comprobar</small>";
   var req=o.admite_estudiantes==="si"?"Admite estudiantes":"Por comprobar<small>¿Exige título terminado?</small>";
   var plazo=o.fecha_limite?esc(fdate(o.fecha_limite))+(o.fecha_aprox?"<small>≈ fecha calculada</small>":""):o.fecha_estado==="abierta"?"Todo el año":"No indicada";
   var idi=(o.idiomas||[]).map(function(x){return IDI[x]||x}).join(", ")||"No indicado";
@@ -109,11 +119,12 @@ function card(o,i){
   var acts='<a class="b go" href="'+safe(o.url)+'" target="_blank" rel="noopener noreferrer">Abrir oferta</a>'+
    '<button class="b" type="button" data-id="'+o.id+'" data-m="guardada" aria-pressed="'+(m&&m.e==="guardada")+'">Guardar</button>'+
    '<button class="b" type="button" data-id="'+o.id+'" data-m="aplicada" aria-pressed="'+(m&&m.e==="aplicada")+'">Aplicado</button>'+
-   '<button class="b no" type="button" data-id="'+o.id+'" data-m="descartada" aria-pressed="'+(m&&m.e==="descartada")+'">Descartar</button>';
+   '<button class="b no" type="button" data-id="'+o.id+'" data-m="descartada" aria-pressed="'+(m&&m.e==="descartada")+'">Descartar</button>'+
+   (o.propia?'<button class="b" type="button" data-del="'+o.id+'">Eliminar</button>':"");
   var note=m&&m.e!=="descartada"?'<label class="sr" for="n-'+o.id+'" style="font:500 .66rem var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--muted)">Tu nota</label><textarea class="note" id="n-'+o.id+'" data-note="'+o.id+'" placeholder="Contacto, documentos que faltan, fecha de envío…">'+esc(m.n||"")+"</textarea>":"";
-  return '<li class="card'+(ex?" gone":"")+(S.focus===i?" is-focus":"")+'" data-i="'+i+'"><div class="tags"><span class="tag k">'+esc(TIPO[o.tipo]||o.tipo)+'</span><span class="tag">'+esc(UBI[o.ubicacion]||o.ubicacion)+"</span>"+(o.remunerada==="si"?'<span class="tag g">Pagada</span>':"")+due+"</div>"+
+  return '<li class="card'+(ex?" gone":"")+(S.focus===i?" is-focus":"")+'" data-i="'+i+'"><div class="tags"><span class="tag k">'+esc(TIPO[o.tipo]||o.tipo)+'</span><span class="tag">'+esc(UBI[o.ubicacion]||o.ubicacion)+"</span>"+(o.remunerada==="si"?'<span class="tag g">Pagada</span>':o.propia&&o.remunerada==="no"?'<span class="tag w">Sin pago</span>':"")+due+"</div>"+
    '<h3 class="title"><a href="'+safe(o.url)+'" target="_blank" rel="noopener noreferrer">'+esc(o.titulo)+"</a></h3><p class=\"inst\">"+esc(o.institucion)+(o.lugar?" · "+esc(o.lugar):"")+"</p>"+
-   '<dl class="facts"><div><dt>Plazo</dt><dd>'+plazo+"</dd></div><div><dt>Remuneración</dt><dd>"+pago+"</dd></div><div><dt>Idiomas</dt><dd>"+esc(idi)+"</dd></div><div><dt>Requisitos</dt><dd>"+req+"</dd></div></dl>"+
+   '<dl class="facts"><div><dt>Plazo</dt><dd>'+plazo+"</dd></div><div><dt>Remuneración</dt><dd>"+pago+"</dd></div>"+(o.propia?"":"<div><dt>Idiomas</dt><dd>"+esc(idi)+"</dd></div><div><dt>Requisitos</dt><dd>"+req+"</dd></div>")+"</dl>"+
    (areas?'<div class="areas">'+areas+"</div>":"")+
    (o.descripcion?'<details class="more"><summary>Extracto</summary><p>'+esc(o.descripcion)+"</p></details>":"")+note+'<div class="acts">'+acts+"</div></li>";
 }
@@ -138,6 +149,61 @@ function viewOffers(){
   else h+='<ul class="grid" id="grid">'+all.map(card).join("")+"</ul>";
   h+='<p class="keys"><kbd>j</kbd> <kbd>k</kbd> moverte · <kbd>g</kbd> guardar · <kbd>a</kbd> aplicado · <kbd>d</kbd> descartar · <kbd>/</kbd> buscar</p>';
   S._shown=all;return h;
+}
+
+/* ---------- añadir oferta propia ---------- */
+function normUrl(v){
+  v=String(v||"").trim();if(!v)return "";
+  if(!/^[a-z][a-z0-9+.-]*:/i.test(v))v="https://"+v;
+  try{var x=new URL(v);if(x.protocol!=="https:"&&x.protocol!=="http:")return "";if(x.hostname.indexOf(".")<0)return "";return x.href}catch(e){return ""}
+}
+function urlKey(u){try{var x=new URL(u);return (x.hostname.replace(/^www\./,"")+x.pathname.replace(/\/+$/,"")+x.search).toLowerCase()}catch(e){return String(u)}}
+function viewAdd(){
+  var h='<h2 class="h">Añadir oferta</h2><p class="sub">¿Has encontrado una vacante fuera de la web? Apúntala aquí. Al crearla pasa a Guardadas y se ve como cualquier otra oferta.</p>';
+  h+='<form class="filters add" id="add-form" novalidate>'+
+   '<label class="fld">Enlace de la oferta<input id="add-url" type="url" inputmode="url" autocomplete="off" placeholder="https://…" maxlength="1000"></label>'+
+   '<label class="fld">Título de la oferta<input id="add-title" type="text" autocomplete="off" maxlength="200" placeholder="Ej.: Prácticas en gestión documental"></label>'+
+   '<div class="two"><label class="fld">Fecha límite<input id="add-date" type="date" min="'+iso(TODAY)+'"></label>'+
+   '<label class="chk"><input id="add-open" type="checkbox"> Sin fecha límite (abierta todo el año)</label></div>'+
+   '<fieldset class="fld"><legend>Ubicación</legend><div class="opts"><label class="opt"><input type="radio" name="add-ubi" value="espana"> Nacional</label><label class="opt"><input type="radio" name="add-ubi" value="internacional"> Internacional</label></div></fieldset>'+
+   '<fieldset class="fld"><legend>¿Es pagada?</legend><div class="opts"><label class="opt"><input type="radio" name="add-pago" value="si"> Pagada</label><label class="opt"><input type="radio" name="add-pago" value="no"> No pagada</label></div></fieldset>'+
+   '<p class="msg" id="add-msg" role="alert"></p>'+
+   '<div class="row"><button class="b go" type="submit">Crear y guardar</button></div></form>';
+  return h;
+}
+function radio(n){var r=document.querySelector('input[name="'+n+'"]:checked');return r?r.value:""}
+function addOffer(){
+  var msg=$("add-msg"),url=normUrl($("add-url").value),title=$("add-title").value.replace(/\s+/g," ").trim(),open=$("add-open").checked,date=open?"":$("add-date").value,ubi=radio("add-ubi"),pago=radio("add-pago");
+  function bad(t,id){msg.textContent=t;var e=$(id);if(e)e.focus();return}
+  if(!url)return bad("Escribe un enlace válido que empiece por http o https.","add-url");
+  if(!title)return bad("Escribe el título de la oferta.","add-title");
+  if(date&&!/^\d{4}-\d{2}-\d{2}$/.test(date))return bad("La fecha límite no es válida.","add-date");
+  if(date&&date<iso(TODAY))return bad("La fecha límite ya ha pasado.","add-date");
+  if(!ubi)return bad("Indica si es nacional o internacional.","add-form");
+  if(!pago)return bad("Indica si es pagada o no.","add-form");
+  var k=urlKey(url),ex=OF.filter(function(o){return urlKey(o.url)===k})[0];
+  if(ex){
+    var cur=S.marks[ex.id];if(!cur)mark(ex.id,"guardada");
+    var dest=cur?{guardada:"guardadas",aplicada:"aplicadas",descartada:"descartadas"}[cur.e]:"guardadas";
+    S.q="";S.f={ambito:"",ubi:"",tipo:"",idioma:"",req:"",orden:"fecha"};S.chips={};
+    location.hash="#"+dest;toast("Esa oferta ya estaba en la web: la tienes en "+dest.charAt(0).toUpperCase()+dest.slice(1));return}
+  var id="m"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  var o={id:id,titulo:title.slice(0,200),url:url,institucion:new URL(url).hostname.replace(/^www\./,""),lugar:"",ubicacion:ubi,tipo:"propia",ambitos:[],
+    fecha_limite:date||null,fecha_estado:date?"fecha":open?"abierta":"no_detectada",fecha_aprox:false,remunerada:pago,importe:null,idiomas:[],admite_estudiantes:"verificar",
+    descripcion:"",fuente:"manual",fuente_nombre:"Añadida por ti",primera_vez:iso(TODAY),ultima_vez:iso(TODAY),propia:true};
+  OF.push(o);S.marks[id]={e:"guardada",t:Date.now(),o:o};save();
+  var ok=false;try{ok=(localStorage.getItem(KEY)||"").indexOf(id)>=0}catch(e){}
+  S.q="";S.f={ambito:"",ubi:"",tipo:"",idioma:"",req:"",orden:"fecha"};S.chips={};
+  location.hash="#guardadas";
+  toast(ok?"Oferta añadida a Guardadas":"Añadida, pero este navegador no permite guardarla: se perderá al cerrar la página",function(){delete S.marks[id];OF.splice(OF.indexOf(o),1);save();render()});
+}
+function cleanOwn(o,id){
+  if(!o||typeof o!=="object"||o.propia!==true||o.id!==id||!okUrl(o.url)||typeof o.titulo!=="string"||!o.titulo)return null;
+  var str=function(v,n){return typeof v==="string"?v.slice(0,n):""};
+  var f=typeof o.fecha_limite==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(o.fecha_limite)?o.fecha_limite:null;
+  return {id:id,titulo:o.titulo.slice(0,200),url:o.url,institucion:str(o.institucion,120)||"manual",lugar:"",ubicacion:o.ubicacion==="internacional"?"internacional":"espana",tipo:"propia",ambitos:[],
+    fecha_limite:f,fecha_estado:f?"fecha":o.fecha_estado==="abierta"?"abierta":"no_detectada",fecha_aprox:false,remunerada:o.remunerada==="si"?"si":"no",importe:null,idiomas:[],admite_estudiantes:"verificar",
+    descripcion:"",fuente:"manual",fuente_nombre:"Añadida por ti",primera_vez:str(o.primera_vez,10),ultima_vez:str(o.ultima_vez,10),propia:true};
 }
 
 /* ---------- calendario ---------- */
@@ -208,7 +274,7 @@ function viewChg(){
 function render(keep){
   paintTop();paintNav();
   var v=$("view"),ae=document.activeElement,id=ae&&ae.id,pos=ae&&ae.selectionStart;
-  var h=S.tab==="calendario"?viewCal():S.tab==="fuentes"?viewSrc():S.tab==="portales"?viewPor():S.tab==="cambios"?viewChg():viewOffers();
+  var h=S.tab==="anadir"?viewAdd():S.tab==="calendario"?viewCal():S.tab==="fuentes"?viewSrc():S.tab==="portales"?viewPor():S.tab==="cambios"?viewChg():viewOffers();
   v.innerHTML=h;
   if(id&&(id==="q"||id==="pq")){var e=$(id);if(e){e.focus();try{e.setSelectionRange(pos,pos)}catch(x){}}}
 }
@@ -218,6 +284,10 @@ function route(){var h=(location.hash||"").slice(1);S.tab=TABS.some(function(t){
 document.addEventListener("click",function(e){
   var t=e.target.closest("button");if(!t)return;
   if(t.dataset.m){mark(t.dataset.id,t.dataset.m)}
+  else if(t.dataset.del){
+    var id=t.dataset.del,i=OF.findIndex(function(x){return x.id===id}),o=OF[i],m=S.marks[id];if(i<0)return;
+    OF.splice(i,1);delete S.marks[id];save();render();
+    toast("Oferta eliminada",function(){OF.push(o);if(m)S.marks[id]=m;save();render()})}
   else if(t.dataset.chip){S.chips[t.dataset.chip]=!S.chips[t.dataset.chip];render()}
   else if(t.id==="clear"){S.q="";S.f={ambito:"",ubi:"",tipo:"",idioma:"",req:"",orden:"fecha"};S.chips={};render()}
 });
@@ -227,9 +297,11 @@ document.addEventListener("input",function(e){
   else if(t.id==="pq"){S.pq=t.value;render()}
   else if(t.dataset&&t.dataset.note){var m=S.marks[t.dataset.note];if(m){m.n=t.value;save()}}
 });
+document.addEventListener("submit",function(e){if(e.target.id==="add-form"){e.preventDefault();addOffer()}});
 document.addEventListener("change",function(e){
   var t=e.target;
-  if(t.dataset&&t.dataset.f){S.f[t.dataset.f]=t.value;render()}
+  if(t.id==="add-open"){var d=$("add-date");d.disabled=t.checked;if(t.checked)d.value=""}
+  else if(t.dataset&&t.dataset.f){S.f[t.dataset.f]=t.value;render()}
   else if(t.id==="pcat"){S.pcat=t.value;render()}
 });
 document.addEventListener("keydown",function(e){
@@ -248,7 +320,7 @@ $("btn-theme").onclick=function(){var r=document.documentElement,d=r.getAttribut
 $("btn-marks").onclick=function(){$("marks-text").value=JSON.stringify(S.marks,null,1);$("marks-msg").textContent="";$("sheet").hidden=false;$("marks-text").focus()};
 $("marks-close").onclick=function(){$("sheet").hidden=true};
 $("marks-copy").onclick=function(){var t=$("marks-text");t.select();var ok=false;try{ok=navigator.clipboard&&navigator.clipboard.writeText(t.value);if(ok&&ok.then)ok.then(function(){$("marks-msg").textContent="Copiado."},function(){$("marks-msg").textContent="Selecciona el texto y cópialo con Ctrl+C."});else $("marks-msg").textContent="Selecciona el texto y cópialo con Ctrl+C."}catch(e){$("marks-msg").textContent="Selecciona el texto y cópialo con Ctrl+C."}};
-$("marks-import").onclick=function(){try{var j=JSON.parse($("marks-text").value);if(!j||typeof j!=="object"||Array.isArray(j))throw 0;var n=0,ids={};OF.forEach(function(o){ids[o.id]=1});Object.keys(j).forEach(function(k){var m=j[k];if(m&&["guardada","aplicada","descartada"].indexOf(m.e)>=0&&/^[A-Za-z0-9_-]{1,64}$/.test(k)){S.marks[k]={e:m.e,n:typeof m.n==="string"?m.n.slice(0,2000):"",t:+m.t||Date.now()};n++}});save();render();$("marks-msg").textContent="Importadas "+n+" marcas."}catch(e){$("marks-msg").textContent="Ese texto no es un JSON de marcas válido."}};
+$("marks-import").onclick=function(){try{var j=JSON.parse($("marks-text").value);if(!j||typeof j!=="object"||Array.isArray(j))throw 0;var n=0,ids={};OF.forEach(function(o){ids[o.id]=1});Object.keys(j).forEach(function(k){var m=j[k];if(m&&["guardada","aplicada","descartada"].indexOf(m.e)>=0&&/^[A-Za-z0-9_-]{1,64}$/.test(k)){var own=cleanOwn(m.o,k),mk={e:m.e,n:typeof m.n==="string"?m.n.slice(0,2000):"",t:+m.t||Date.now()};if(own)mk.o=own;S.marks[k]=mk;n++}});restore();save();render();$("marks-msg").textContent="Importadas "+n+" marcas."}catch(e){$("marks-msg").textContent="Ese texto no es un JSON de marcas válido."}};
 
 try{var th=localStorage.getItem(TH);if(th)document.documentElement.setAttribute("data-theme",th)}catch(e){}
 load();route();

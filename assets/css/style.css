@@ -133,3 +133,17 @@ h3.cat{font:800 1.15rem var(--display);margin:1.4rem 0 0}
 .man{background:var(--card);border:2px solid var(--ink);padding:.8rem 1rem;margin:.6rem 0;display:grid;gap:.2rem}
 .man b a{text-decoration-thickness:2px}
 
+
+/* Añadir oferta propia */
+.add{max-width:42rem}
+.add .fld{display:grid;gap:.3rem;border:0;padding:0;margin:0;min-width:0;font:500 .66rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.add legend{padding:0;margin-bottom:.3rem}
+.add input[type=url],.add input[type=text],.add input[type=date]{width:100%;min-width:0;height:2.6rem;border:2px solid var(--ink);padding:0 .8rem;background:var(--soft);border-radius:0;font:500 .95rem var(--body);text-transform:none;letter-spacing:0;color:var(--ink)}
+.add input:disabled{opacity:.45}
+.add .opts{display:flex;gap:.6rem;flex-wrap:wrap}
+.add .opt{display:flex;gap:.45rem;align-items:center;border:2px solid var(--ink);background:var(--card);padding:.45rem .9rem;cursor:pointer;font:600 .88rem var(--body);text-transform:none;letter-spacing:0;color:var(--ink)}
+.add .opt:has(input:checked){background:var(--ink);color:var(--card)}
+.add .chk{display:flex;gap:.5rem;align-items:center;font:500 .85rem var(--body);text-transform:none;letter-spacing:0;color:var(--ink)}
+.add .msg{margin:0;min-height:1.3em;color:var(--red);font-weight:600}
+.add .two{display:grid;gap:.8rem}
+@media (min-width:640px){.add .two{grid-template-columns:1fr 1fr;align-items:end}}

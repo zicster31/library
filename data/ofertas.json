@@ -1,9 +1,35 @@
 {
- "generado": "2026-12-09T11:42:56+01:00",
+ "generado": "2026-12-09T23:46:11+01:00",
  "fecha": "2026-12-09",
  "reglas": "7",
- "total": 7,
+ "total": 8,
  "ofertas": [
+  {
+   "id": "06f6cd5bcbb6",
+   "titulo": "Technical Studentship - IT, Mathematics & Robotics 2027-2",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000166254249",
+   "institucion": "CERN",
+   "lugar": "Geneva, CH",
+   "ubicacion": "internacional",
+   "tipo": "beca",
+   "ambitos": [
+    "Áreas afines (administración, TI, información)"
+   ],
+   "fecha_limite": "2027-03-03",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "What you'll do You’ll join an environment where learning and discovery go hand in hand. As a Technical Student, you’ll gain hands-on experience while supporting projects in information technologies, mathematics or robotics. You’ll be part of a community where your curiosity and willingness to learn matter most. Your…",
+   "fuente": "cern_sr",
+   "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
+   "primera_vez": "2026-12-09",
+   "ultima_vez": "2026-12-09"
+  },
   {
    "id": "0c32df3805e3",
    "titulo": "Short Term Internship 2027 - Administration",
@@ -108,6 +134,32 @@
    "ultima_vez": "2026-12-09"
   },
   {
+   "id": "17022d1dd8d7",
+   "titulo": "European Organisation for Astronomical Research in the Southern Hemisphere, Engineering & Technology Internship",
+   "url": "https://www.stage4eu.it/offerte-di-stage/annuncio/44356-european-organisation-for-astronomical-research-in-the-southern-hemisphere-engineering-technology-internship",
+   "institucion": "Stage4EU",
+   "lugar": "Europa",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Datos"
+   ],
+   "fecha_limite": null,
+   "fecha_estado": "no_detectada",
+   "fecha_aprox": false,
+   "remunerada": "desconocida",
+   "importe": null,
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Organizzazione ESO - European Organisation for Astronomical Research in the Southern Hemisphere Sede Garching bei München, Germania Durata 5-6 mesi Indennità Retribuito Benefit Alloggio + Rimborso viaggio A/R L'offerta scade il 31/12/2026 Area professionale Informatica/ICT Engineering Statistica/Data Analysis Scienze…",
+   "fuente": "stage4eu",
+   "fuente_nombre": "Stage4EU",
+   "primera_vez": "2026-12-09",
+   "ultima_vez": "2026-12-09"
+  },
+  {
    "id": "29275702113d",
    "titulo": "Junior Fellowship Opportunity at the Library of Congress",
    "url": "https://www.dpconline.org/news/job-vacancies/vacancy-jnr-fellowship-loc",
@@ -153,32 +205,6 @@
    "descripcion": "",
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
-   "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-09"
-  },
-  {
-   "id": "28da4e70f67e",
-   "titulo": "UNCTAD, Science,Technology and Innovation for Development Intern",
-   "url": "https://www.stage4eu.it/offerte-di-stage/annuncio/44332-unctad-science-technology-and-innovation-for-development-intern",
-   "institucion": "Stage4EU",
-   "lugar": "Europa",
-   "ubicacion": "internacional",
-   "tipo": "internship",
-   "ambitos": [
-    "Datos"
-   ],
-   "fecha_limite": null,
-   "fecha_estado": "no_detectada",
-   "fecha_aprox": false,
-   "remunerada": "desconocida",
-   "importe": null,
-   "idiomas": [
-    "en"
-   ],
-   "admite_estudiantes": "verificar",
-   "descripcion": "Organizzazione UNCTAD - United Nations Conference on Trade and Development, Division on Technology and Logistics (DTL) Sede Geneva, Svizzera Durata 3 mesi (da febbraio), estendibili fino a 6 Indennità Non retribuito L'offerta scade il 17/12/2026 Area professionale Engineering Statistica/Data Analysis Scienze sociali e…",
-   "fuente": "stage4eu",
-   "fuente_nombre": "Stage4EU",
    "primera_vez": "2026-12-07",
    "ultima_vez": "2026-12-09"
   }

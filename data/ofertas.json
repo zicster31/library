@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-09T23:46:11+01:00",
- "fecha": "2026-12-09",
+ "generado": "2026-12-10T12:31:12+01:00",
+ "fecha": "2026-12-10",
  "reglas": "7",
  "total": 8,
  "ofertas": [
@@ -28,7 +28,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-09",
-   "ultima_vez": "2026-12-09"
+   "ultima_vez": "2026-12-10"
   },
   {
    "id": "0c32df3805e3",
@@ -54,7 +54,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-09"
+   "ultima_vez": "2026-12-10"
   },
   {
    "id": "d9821915a1f8",
@@ -80,7 +80,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-09"
+   "ultima_vez": "2026-12-10"
   },
   {
    "id": "5d91c4952e24",
@@ -106,7 +106,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-09"
+   "ultima_vez": "2026-12-10"
   },
   {
    "id": "482a00e5adee",
@@ -131,7 +131,7 @@
    "fuente": "docuweb",
    "fuente_nombre": "Docuweb · becas",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-09"
+   "ultima_vez": "2026-12-10"
   },
   {
    "id": "17022d1dd8d7",
@@ -157,7 +157,7 @@
    "fuente": "stage4eu",
    "fuente_nombre": "Stage4EU",
    "primera_vez": "2026-12-09",
-   "ultima_vez": "2026-12-09"
+   "ultima_vez": "2026-12-10"
   },
   {
    "id": "29275702113d",
@@ -182,7 +182,7 @@
    "fuente": "dpc_jobs",
    "fuente_nombre": "Digital Preservation Coalition · vacantes",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-09"
+   "ultima_vez": "2026-12-10"
   },
   {
    "id": "969bad69acd8",
@@ -206,7 +206,7 @@
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-09"
+   "ultima_vez": "2026-12-10"
   }
  ]
 }

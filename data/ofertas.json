@@ -1,9 +1,35 @@
 {
- "generado": "2026-12-10T12:31:12+01:00",
- "fecha": "2026-12-10",
+ "generado": "2026-12-11T01:36:54+01:00",
+ "fecha": "2026-12-11",
  "reglas": "7",
  "total": 8,
  "ofertas": [
+  {
+   "id": "fbea68294f26",
+   "titulo": "Intern - Department of People and Culture",
+   "url": "https://www.diplomatic.careers/jobs/gcf-intern-department-people-culture-incheon-3413",
+   "institucion": "Diplomatic Careers",
+   "lugar": "Internacional",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Documentación"
+   ],
+   "fecha_limite": "2027-01-03",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": "$1,600",
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Back to results GCF Internship Programme â Support HR projects, including HR systems enhancements, user guides, and training materials. Deadline Jan 3, 2027 Location Incheon Type Intern Stipend $1,600/month Apply on the employerâs website (opens in a new tab) â Browse open jobs Songdo Central Park Source What…",
+   "fuente": "diplomatic_careers",
+   "fuente_nombre": "Diplomatic Careers",
+   "primera_vez": "2026-12-11",
+   "ultima_vez": "2026-12-11"
+  },
   {
    "id": "06f6cd5bcbb6",
    "titulo": "Technical Studentship - IT, Mathematics & Robotics 2027-2",
@@ -28,7 +54,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-09",
-   "ultima_vez": "2026-12-10"
+   "ultima_vez": "2026-12-11"
   },
   {
    "id": "0c32df3805e3",
@@ -54,7 +80,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-10"
+   "ultima_vez": "2026-12-11"
   },
   {
    "id": "d9821915a1f8",
@@ -80,7 +106,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-10"
+   "ultima_vez": "2026-12-11"
   },
   {
    "id": "5d91c4952e24",
@@ -106,7 +132,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-10"
+   "ultima_vez": "2026-12-11"
   },
   {
    "id": "482a00e5adee",
@@ -131,33 +157,7 @@
    "fuente": "docuweb",
    "fuente_nombre": "Docuweb · becas",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-10"
-  },
-  {
-   "id": "17022d1dd8d7",
-   "titulo": "European Organisation for Astronomical Research in the Southern Hemisphere, Engineering & Technology Internship",
-   "url": "https://www.stage4eu.it/offerte-di-stage/annuncio/44356-european-organisation-for-astronomical-research-in-the-southern-hemisphere-engineering-technology-internship",
-   "institucion": "Stage4EU",
-   "lugar": "Europa",
-   "ubicacion": "internacional",
-   "tipo": "internship",
-   "ambitos": [
-    "Datos"
-   ],
-   "fecha_limite": null,
-   "fecha_estado": "no_detectada",
-   "fecha_aprox": false,
-   "remunerada": "desconocida",
-   "importe": null,
-   "idiomas": [
-    "en"
-   ],
-   "admite_estudiantes": "verificar",
-   "descripcion": "Organizzazione ESO - European Organisation for Astronomical Research in the Southern Hemisphere Sede Garching bei München, Germania Durata 5-6 mesi Indennità Retribuito Benefit Alloggio + Rimborso viaggio A/R L'offerta scade il 31/12/2026 Area professionale Informatica/ICT Engineering Statistica/Data Analysis Scienze…",
-   "fuente": "stage4eu",
-   "fuente_nombre": "Stage4EU",
-   "primera_vez": "2026-12-09",
-   "ultima_vez": "2026-12-10"
+   "ultima_vez": "2026-12-11"
   },
   {
    "id": "29275702113d",
@@ -182,7 +182,7 @@
    "fuente": "dpc_jobs",
    "fuente_nombre": "Digital Preservation Coalition · vacantes",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-10"
+   "ultima_vez": "2026-12-11"
   },
   {
    "id": "969bad69acd8",
@@ -206,7 +206,7 @@
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-10"
+   "ultima_vez": "2026-12-11"
   }
  ]
 }

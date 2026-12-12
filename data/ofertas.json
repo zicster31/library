@@ -1,9 +1,35 @@
 {
- "generado": "2026-12-12T01:49:16+01:00",
- "fecha": "2026-12-12",
+ "generado": "2026-12-13T00:27:43+01:00",
+ "fecha": "2026-12-13",
  "reglas": "7",
- "total": 10,
+ "total": 11,
  "ofertas": [
+  {
+   "id": "39906d16cd79",
+   "titulo": "Cloud Service Engineering Internship",
+   "url": "https://www.diplomatic.careers/jobs/undp-cloud-service-engineering-internship-copenhagen-38554",
+   "institucion": "Diplomatic Careers",
+   "lugar": "Internacional",
+   "ubicacion": "internacional",
+   "tipo": "internship",
+   "ambitos": [
+    "Documentación"
+   ],
+   "fecha_limite": "2026-12-30",
+   "fecha_estado": "fecha",
+   "fecha_aprox": false,
+   "remunerada": "si",
+   "importe": "$500",
+   "idiomas": [
+    "en"
+   ],
+   "admite_estudiantes": "verificar",
+   "descripcion": "Back to results UNDP Internship Programme â Support the provisioning and operation of core infrastructure and cloud services. Deadline Dec 30, 2026 Location Copenhagen Type Intern Estimated stipend $500/month Apply on the employerâs website (opens in a new tab) â Browse open jobs Midtown Manhattan Source What…",
+   "fuente": "diplomatic_careers",
+   "fuente_nombre": "Diplomatic Careers",
+   "primera_vez": "2026-12-13",
+   "ultima_vez": "2026-12-13"
+  },
   {
    "id": "51f59ab3af99",
    "titulo": "New job: Cloud Service Engineering Internship UNDP - United Nations Development Programme Copenhagen IN",
@@ -28,33 +54,31 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-12",
-   "ultima_vez": "2026-12-12"
+   "ultima_vez": "2026-12-13"
   },
   {
-   "id": "fbea68294f26",
-   "titulo": "Intern - Department of People and Culture",
-   "url": "https://www.diplomatic.careers/jobs/gcf-intern-department-people-culture-incheon-3413",
-   "institucion": "Diplomatic Careers",
+   "id": "21c2c7a4ab1c",
+   "titulo": "Internship: Virtual Reality visualization for Microscopy Images EMBL - European Molecular Biology Laboratory Heidelberg Internship - Internship",
+   "url": "https://www.impactpool.org/jobs/1252754",
+   "institucion": "Impactpool (agregador)",
    "lugar": "Internacional",
    "ubicacion": "internacional",
    "tipo": "internship",
    "ambitos": [
     "Documentación"
    ],
-   "fecha_limite": "2027-01-03",
+   "fecha_limite": "2027-01-22",
    "fecha_estado": "fecha",
    "fecha_aprox": false,
    "remunerada": "si",
-   "importe": "$1,600",
-   "idiomas": [
-    "en"
-   ],
+   "importe": "500 Euro per month",
+   "idiomas": [],
    "admite_estudiantes": "verificar",
-   "descripcion": "Back to results GCF Internship Programme â Support HR projects, including HR systems enhancements, user guides, and training materials. Deadline Jan 3, 2027 Location Incheon Type Intern Stipend $1,600/month Apply on the employerâs website (opens in a new tab) â Browse open jobs Songdo Central Park Source What…",
-   "fuente": "diplomatic_careers",
-   "fuente_nombre": "Diplomatic Careers",
-   "primera_vez": "2026-12-11",
-   "ultima_vez": "2026-12-12"
+   "descripcion": "Internship: Virtual Reality visualization for Microscopy Images EMBL - European Molecular Biology Laboratory Heidelberg International Internship level Application deadline: January 22, 2027 (about 1 month) Apply Summary by Impactpool The internship at EMBL focuses on developing virtual reality visualization software…",
+   "fuente": "impactpool",
+   "fuente_nombre": "Impactpool · internships",
+   "primera_vez": "2026-12-13",
+   "ultima_vez": "2026-12-13"
   },
   {
    "id": "06f6cd5bcbb6",
@@ -80,7 +104,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-09",
-   "ultima_vez": "2026-12-12"
+   "ultima_vez": "2026-12-13"
   },
   {
    "id": "0c32df3805e3",
@@ -106,7 +130,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-12"
+   "ultima_vez": "2026-12-13"
   },
   {
    "id": "d9821915a1f8",
@@ -132,7 +156,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-12"
+   "ultima_vez": "2026-12-13"
   },
   {
    "id": "5d91c4952e24",
@@ -158,7 +182,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-12"
+   "ultima_vez": "2026-12-13"
   },
   {
    "id": "482a00e5adee",
@@ -183,7 +207,7 @@
    "fuente": "docuweb",
    "fuente_nombre": "Docuweb · becas",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-12"
+   "ultima_vez": "2026-12-13"
   },
   {
    "id": "29275702113d",
@@ -208,7 +232,7 @@
    "fuente": "dpc_jobs",
    "fuente_nombre": "Digital Preservation Coalition · vacantes",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-12"
+   "ultima_vez": "2026-12-13"
   },
   {
    "id": "969bad69acd8",
@@ -232,7 +256,7 @@
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-12"
+   "ultima_vez": "2026-12-13"
   },
   {
    "id": "69539d1d77bb",

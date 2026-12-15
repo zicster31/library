@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-14T00:03:06+01:00",
- "fecha": "2026-12-14",
+ "generado": "2026-12-15T05:04:02+01:00",
+ "fecha": "2026-12-15",
  "reglas": "7",
  "total": 10,
  "ofertas": [
@@ -28,7 +28,7 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-12",
-   "ultima_vez": "2026-12-14"
+   "ultima_vez": "2026-12-15"
   },
   {
    "id": "21c2c7a4ab1c",
@@ -52,7 +52,7 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-13",
-   "ultima_vez": "2026-12-14"
+   "ultima_vez": "2026-12-15"
   },
   {
    "id": "06f6cd5bcbb6",
@@ -78,7 +78,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-09",
-   "ultima_vez": "2026-12-14"
+   "ultima_vez": "2026-12-15"
   },
   {
    "id": "0c32df3805e3",
@@ -104,7 +104,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-14"
+   "ultima_vez": "2026-12-15"
   },
   {
    "id": "d9821915a1f8",
@@ -130,7 +130,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-14"
+   "ultima_vez": "2026-12-15"
   },
   {
    "id": "5d91c4952e24",
@@ -156,7 +156,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-14"
+   "ultima_vez": "2026-12-15"
   },
   {
    "id": "482a00e5adee",
@@ -181,7 +181,7 @@
    "fuente": "docuweb",
    "fuente_nombre": "Docuweb · becas",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-14"
+   "ultima_vez": "2026-12-15"
   },
   {
    "id": "29275702113d",
@@ -206,7 +206,7 @@
    "fuente": "dpc_jobs",
    "fuente_nombre": "Digital Preservation Coalition · vacantes",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-14"
+   "ultima_vez": "2026-12-15"
   },
   {
    "id": "969bad69acd8",

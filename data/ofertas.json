@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T15:25:44+01:00",
- "fecha": "2026-12-18",
+ "generado": "2026-12-19T14:39:19+01:00",
+ "fecha": "2026-12-19",
  "reglas": "7",
  "total": 12,
  "ofertas": [
@@ -28,7 +28,7 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-12",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "e69f37c9e53b",
@@ -54,7 +54,7 @@
    "fuente": "diplomatic_careers",
    "fuente_nombre": "Diplomatic Careers",
    "primera_vez": "2026-12-17",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "21c2c7a4ab1c",
@@ -78,7 +78,7 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-13",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "06f6cd5bcbb6",
@@ -104,7 +104,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-09",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "375e7172d452",
@@ -129,7 +129,7 @@
    "fuente": "xam_diba",
    "fuente_nombre": "Diputació de Barcelona · becas en archivos municipales (XAM)",
    "primera_vez": "2026-12-18",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "0c32df3805e3",
@@ -155,7 +155,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "d9821915a1f8",
@@ -181,7 +181,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "5d91c4952e24",
@@ -207,7 +207,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "482a00e5adee",
@@ -232,7 +232,7 @@
    "fuente": "docuweb",
    "fuente_nombre": "Docuweb · becas",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "29275702113d",
@@ -257,7 +257,7 @@
    "fuente": "dpc_jobs",
    "fuente_nombre": "Digital Preservation Coalition · vacantes",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "969bad69acd8",
@@ -281,7 +281,7 @@
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-18"
+   "ultima_vez": "2026-12-19"
   },
   {
    "id": "69539d1d77bb",

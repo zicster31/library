@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-19T14:39:19+01:00",
- "fecha": "2026-12-19",
+ "generado": "2026-12-20T14:48:13+01:00",
+ "fecha": "2026-12-20",
  "reglas": "7",
- "total": 12,
+ "total": 11,
  "ofertas": [
   {
    "id": "51f59ab3af99",
@@ -28,33 +28,7 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-12",
-   "ultima_vez": "2026-12-19"
-  },
-  {
-   "id": "e69f37c9e53b",
-   "titulo": "Traineeship in the Prices and Costs Division",
-   "url": "https://www.diplomatic.careers/jobs/ecb-traineeship-prices-costs-division-frankfurt-15657",
-   "institucion": "Diplomatic Careers",
-   "lugar": "Internacional",
-   "ubicacion": "internacional",
-   "tipo": "traineeship",
-   "ambitos": [
-    "Datos"
-   ],
-   "fecha_limite": "2027-01-04",
-   "fecha_estado": "fecha",
-   "fecha_aprox": false,
-   "remunerada": "si",
-   "importe": "EUR 1,170",
-   "idiomas": [
-    "en"
-   ],
-   "admite_estudiantes": "verificar",
-   "descripcion": "Back to results European Central Bank ECB Traineeships â Support the Prices and Costs Division in monitoring and assessing euro area inflationary pressures through empirical analysis and data management. Location Frankfurt Type Intern Stipend â¬1,170/month Deadline Jan 4, 2027 Apply by Jan 4 Browse open jobs Save…",
-   "fuente": "diplomatic_careers",
-   "fuente_nombre": "Diplomatic Careers",
-   "primera_vez": "2026-12-17",
-   "ultima_vez": "2026-12-19"
+   "ultima_vez": "2026-12-20"
   },
   {
    "id": "21c2c7a4ab1c",
@@ -78,7 +52,7 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-13",
-   "ultima_vez": "2026-12-19"
+   "ultima_vez": "2026-12-20"
   },
   {
    "id": "06f6cd5bcbb6",
@@ -104,7 +78,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-09",
-   "ultima_vez": "2026-12-19"
+   "ultima_vez": "2026-12-20"
   },
   {
    "id": "375e7172d452",
@@ -129,7 +103,7 @@
    "fuente": "xam_diba",
    "fuente_nombre": "Diputació de Barcelona · becas en archivos municipales (XAM)",
    "primera_vez": "2026-12-18",
-   "ultima_vez": "2026-12-19"
+   "ultima_vez": "2026-12-20"
   },
   {
    "id": "0c32df3805e3",
@@ -155,7 +129,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-19"
+   "ultima_vez": "2026-12-20"
   },
   {
    "id": "d9821915a1f8",
@@ -181,7 +155,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-19"
+   "ultima_vez": "2026-12-20"
   },
   {
    "id": "5d91c4952e24",
@@ -207,7 +181,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-19"
+   "ultima_vez": "2026-12-20"
   },
   {
    "id": "482a00e5adee",
@@ -232,7 +206,7 @@
    "fuente": "docuweb",
    "fuente_nombre": "Docuweb · becas",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-19"
+   "ultima_vez": "2026-12-20"
   },
   {
    "id": "29275702113d",
@@ -257,7 +231,7 @@
    "fuente": "dpc_jobs",
    "fuente_nombre": "Digital Preservation Coalition · vacantes",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-19"
+   "ultima_vez": "2026-12-20"
   },
   {
    "id": "969bad69acd8",
@@ -281,7 +255,7 @@
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-19"
+   "ultima_vez": "2026-12-20"
   },
   {
    "id": "69539d1d77bb",

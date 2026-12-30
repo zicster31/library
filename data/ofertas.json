@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T16:59:42+01:00",
- "fecha": "2026-12-29",
+ "generado": "2026-12-30T16:35:08+01:00",
+ "fecha": "2026-12-30",
  "reglas": "7",
  "total": 13,
  "ofertas": [
@@ -28,7 +28,7 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-12",
-   "ultima_vez": "2026-12-29"
+   "ultima_vez": "2026-12-30"
   },
   {
    "id": "eb5a1f5ab8a6",
@@ -55,7 +55,7 @@
    "fuente": "diplomatic_careers",
    "fuente_nombre": "Diplomatic Careers",
    "primera_vez": "2026-12-25",
-   "ultima_vez": "2026-12-29"
+   "ultima_vez": "2026-12-30"
   },
   {
    "id": "21c2c7a4ab1c",
@@ -79,7 +79,7 @@
    "fuente": "impactpool",
    "fuente_nombre": "Impactpool · internships",
    "primera_vez": "2026-12-29",
-   "ultima_vez": "2026-12-29"
+   "ultima_vez": "2026-12-30"
   },
   {
    "id": "06f6cd5bcbb6",
@@ -105,7 +105,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-09",
-   "ultima_vez": "2026-12-29"
+   "ultima_vez": "2026-12-30"
   },
   {
    "id": "375e7172d452",
@@ -156,7 +156,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-29"
+   "ultima_vez": "2026-12-30"
   },
   {
    "id": "d9821915a1f8",
@@ -182,7 +182,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-29"
+   "ultima_vez": "2026-12-30"
   },
   {
    "id": "5d91c4952e24",
@@ -208,7 +208,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-29"
+   "ultima_vez": "2026-12-30"
   },
   {
    "id": "55d59d89d69d",
@@ -257,7 +257,7 @@
    "fuente": "docuweb",
    "fuente_nombre": "Docuweb · becas",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-29"
+   "ultima_vez": "2026-12-30"
   },
   {
    "id": "29275702113d",
@@ -282,7 +282,7 @@
    "fuente": "dpc_jobs",
    "fuente_nombre": "Digital Preservation Coalition · vacantes",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-29"
+   "ultima_vez": "2026-12-30"
   },
   {
    "id": "969bad69acd8",
@@ -306,7 +306,7 @@
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-29"
+   "ultima_vez": "2026-12-30"
   },
   {
    "id": "69539d1d77bb",

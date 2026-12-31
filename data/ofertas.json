@@ -1,35 +1,9 @@
 {
- "generado": "2026-12-30T16:35:08+01:00",
- "fecha": "2026-12-30",
+ "generado": "2026-12-31T16:43:39+01:00",
+ "fecha": "2026-12-31",
  "reglas": "7",
- "total": 13,
+ "total": 11,
  "ofertas": [
-  {
-   "id": "51f59ab3af99",
-   "titulo": "New job: Cloud Service Engineering Internship UNDP - United Nations Development Programme Copenhagen IN",
-   "url": "https://www.impactpool.org/jobs/1252755",
-   "institucion": "Impactpool (agregador)",
-   "lugar": "Internacional",
-   "ubicacion": "internacional",
-   "tipo": "internship",
-   "ambitos": [
-    "Documentación"
-   ],
-   "fecha_limite": "2026-12-30",
-   "fecha_estado": "fecha",
-   "fecha_aprox": false,
-   "remunerada": "si",
-   "importe": null,
-   "idiomas": [
-    "en"
-   ],
-   "admite_estudiantes": "verificar",
-   "descripcion": "Cloud Service Engineering Internship UNDP - United Nations Development Programme Copenhagen Both national and international IN level Speaks English First degree (Bachelor level) or higher Application deadline: December 30, 2026 (18 days) Apply Summary by Impactpool The UNDP Cloud Service Engineering Internship offers…",
-   "fuente": "impactpool",
-   "fuente_nombre": "Impactpool · internships",
-   "primera_vez": "2026-12-12",
-   "ultima_vez": "2026-12-30"
-  },
   {
    "id": "eb5a1f5ab8a6",
    "titulo": "Communications, Social Media and Graphic Design Intern",
@@ -55,31 +29,7 @@
    "fuente": "diplomatic_careers",
    "fuente_nombre": "Diplomatic Careers",
    "primera_vez": "2026-12-25",
-   "ultima_vez": "2026-12-30"
-  },
-  {
-   "id": "21c2c7a4ab1c",
-   "titulo": "Internship: Virtual Reality visualization for Microscopy Images EMBL - European Molecular Biology Laboratory Heidelberg Internship - Internship",
-   "url": "https://www.impactpool.org/jobs/1252754",
-   "institucion": "Impactpool (agregador)",
-   "lugar": "Internacional",
-   "ubicacion": "internacional",
-   "tipo": "internship",
-   "ambitos": [
-    "Documentación"
-   ],
-   "fecha_limite": "2027-01-22",
-   "fecha_estado": "fecha",
-   "fecha_aprox": false,
-   "remunerada": "si",
-   "importe": "500 Euro per month",
-   "idiomas": [],
-   "admite_estudiantes": "verificar",
-   "descripcion": "Internship: Virtual Reality visualization for Microscopy Images EMBL - European Molecular Biology Laboratory Heidelberg International Internship level Application deadline: January 22, 2027 (24 days) Apply Summary by Impactpool The internship at EMBL focuses on developing virtual reality visualization software for…",
-   "fuente": "impactpool",
-   "fuente_nombre": "Impactpool · internships",
-   "primera_vez": "2026-12-29",
-   "ultima_vez": "2026-12-30"
+   "ultima_vez": "2026-12-31"
   },
   {
    "id": "06f6cd5bcbb6",
@@ -105,7 +55,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-09",
-   "ultima_vez": "2026-12-30"
+   "ultima_vez": "2026-12-31"
   },
   {
    "id": "375e7172d452",
@@ -156,7 +106,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-30"
+   "ultima_vez": "2026-12-31"
   },
   {
    "id": "d9821915a1f8",
@@ -182,7 +132,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-30"
+   "ultima_vez": "2026-12-31"
   },
   {
    "id": "5d91c4952e24",
@@ -208,7 +158,7 @@
    "fuente": "cern_sr",
    "fuente_nombre": "CERN · ofertas (SmartRecruiters)",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-30"
+   "ultima_vez": "2026-12-31"
   },
   {
    "id": "55d59d89d69d",
@@ -257,7 +207,7 @@
    "fuente": "docuweb",
    "fuente_nombre": "Docuweb · becas",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-30"
+   "ultima_vez": "2026-12-31"
   },
   {
    "id": "29275702113d",
@@ -282,7 +232,7 @@
    "fuente": "dpc_jobs",
    "fuente_nombre": "Digital Preservation Coalition · vacantes",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-30"
+   "ultima_vez": "2026-12-31"
   },
   {
    "id": "969bad69acd8",
@@ -306,7 +256,7 @@
    "fuente": "parlament",
    "fuente_nombre": "Parlament de Catalunya · concursos y pràctiques",
    "primera_vez": "2026-12-07",
-   "ultima_vez": "2026-12-30"
+   "ultima_vez": "2026-12-31"
   },
   {
    "id": "69539d1d77bb",
